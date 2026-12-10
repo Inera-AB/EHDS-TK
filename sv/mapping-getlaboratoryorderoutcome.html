@@ -6,7 +6,7 @@
 <html xml:lang="sv" xmlns="http://www.w3.org/1999/xhtml" lang="sv" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>GetLaboratoryOrderOutcome – Provsvar - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0</title>
+    <title>GetLaboratoryOrderOutcome – Provsvar - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -64,7 +64,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Inera EHDS Tjänstekontrakt – FHIR Implementation Guide</span>
             <br/>
-            <span style="display:inline-block;">0.12.0 - ci-build
+            <span style="display:inline-block;">0.13.0 - ci-build
 
 
 
@@ -186,7 +186,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Inera EHDS Tjänstekontrakt – FHIR Implementation Guide - Lokal utvecklingsbygge (v0.12.0) byggt av FHIR (HL7® FHIR® Standard) Build Tools. Se <a href='https://fhir.inera.se/ig/ehds-tk/history.html'>katalogen över publicerade versioner</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">Inera EHDS Tjänstekontrakt – FHIR Implementation Guide - Lokal utvecklingsbygge (v0.13.0) byggt av FHIR (HL7® FHIR® Standard) Build Tools. Se <a href='https://fhir.inera.se/ig/ehds-tk/history.html'>katalogen över publicerade versioner</a></p><!--EndReleaseHeader-->
   <h2>GetLaboratoryOrderOutcome – Provsvar</h2>
   
 
@@ -206,6 +206,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#resurshierarki" id="markdown-toc-resurshierarki">Resurshierarki</a></li>
+  <li><a href="#dokumentsparet" id="markdown-toc-dokumentsparet">Dokumentspåret</a></li>
+  <li><a href="#mappningstabell--dokumentet-och-dess-metadata" id="markdown-toc-mappningstabell--dokumentet-och-dess-metadata">Mappningstabell – dokumentet och dess metadata</a></li>
   <li><a href="#mappningstabell--seehdsdiagnosticreportlab" id="markdown-toc-mappningstabell--seehdsdiagnosticreportlab">Mappningstabell – SEEHDSDiagnosticReportLab</a></li>
   <li><a href="#mappningstabell--groupofanalyses-metadata" id="markdown-toc-mappningstabell--groupofanalyses-metadata">Mappningstabell – groupOfAnalyses-metadata</a></li>
   <li><a href="#mappningstabell--seehdsobservationlab-per-analysis" id="markdown-toc-mappningstabell--seehdsobservationlab-per-analysis">Mappningstabell – SEEHDSObservationLab (per analysis)</a></li>
@@ -221,10 +223,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 </div>
 <p><strong>Tjänstekontrakt:</strong> <code class="language-plaintext highlighter-rouge">clinicalprocess:healthcond:actoutcome</code> GetLaboratoryOrderOutcome v4.2, v4.1 och v3.1<br />
-<strong>FHIR-profiler:</strong> <a href="StructureDefinition-SEEHDSDiagnosticReportLab.html">SEEHDSDiagnosticReportLab</a> | <a href="StructureDefinition-SEEHDSObservationLab.html">SEEHDSObservationLab</a><br />
+<strong>FHIR-profiler:</strong> <a href="StructureDefinition-SEEHDSBundleLab.html">SEEHDSBundleLab</a> | <a href="StructureDefinition-SEEHDSCompositionLab.html">SEEHDSCompositionLab</a> | <a href="StructureDefinition-SEEHDSDiagnosticReportLab.html">SEEHDSDiagnosticReportLab</a> | <a href="StructureDefinition-SEEHDSObservationLab.html">SEEHDSObservationLab</a> | <a href="StructureDefinition-SEEHDSDocumentReferenceLab.html">SEEHDSDocumentReferenceLab</a><br />
+<strong>API:</strong> dokument enligt <a href="CapabilityStatement-SEEHDSDocumentAccessProvider.html">SEEHDSDocumentAccessProvider</a> (MHD), och resurser enligt <a href="CapabilityStatement-SEEHDSResourceAccessProvider.html">SEEHDSResourceAccessProvider</a><br />
 <strong>Logiska modeller:</strong> <a href="StructureDefinition-SEEHDSLMLaboratoryOrderOutcome.html">SEEHDSLMLaboratoryOrderOutcome</a> (v4.2) | <a href="StructureDefinition-SEEHDSLMLaboratoryOrderOutcomeV41.html">SEEHDSLMLaboratoryOrderOutcomeV41</a> (v4.1, se <a href="#version-4-1">Övriga aktiva versioner</a>) | <a href="StructureDefinition-SEEHDSLMLaboratoryOrderOutcomeV31.html">SEEHDSLMLaboratoryOrderOutcomeV31</a> (v3.1, se <a href="#version-3-1">Övriga aktiva versioner</a>)<br />
 <strong>Krävs för NPÖ:</strong> Ja (v3.1, 4.1) | <strong>Krävs för 1177 Journal:</strong> Ja (v3.1, 4.2)<br />
-<strong>EHDS-koppling:</strong> Medical test results – laboratorie- och diagnostiska resultat</p>
+<strong>EHDS-koppling:</strong> Medical test results – laboratorie- och diagnostiska resultat. EURIDICE anger dokumentspåret (Document Exchange, MHD) med HL7 Europe Laboratory Report som innehålls-IG.</p>
 
 <hr />
 
@@ -240,12 +243,201 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>laboratoryOrderOutcome 0..*
 │
-SEEHDSDiagnosticReportLab  (1 per laboratoryOrderOutcome)
-  └── SEEHDSObservationLab (1 per groupOfAnalyses.analysis)
-        └── Specimen        (0..* per analysis.specimen)
+SEEHDSDocumentReferenceLab       (1 per laboratoryOrderOutcome – metadata, MHD ITI-67)
+  └── SEEHDSBundleLab            (dokumentet, type = document – MHD ITI-68)
+        ├── SEEHDSCompositionLab       (1 – en sektion per groupOfAnalyses)
+        ├── SEEHDSDiagnosticReportLab  (1 – pekar på Composition)
+        │     └── SEEHDSObservationLab (1 per groupOfAnalyses.analysis)
+        │           └── Specimen       (0..* per analysis.specimen)
+        └── Patient, Organization, PractitionerRole
 </code></pre></div></div>
 
-<p>En <code class="language-plaintext highlighter-rouge">laboratoryOrderOutcome</code> representerar en beställning (order) med tillhörande analysresultat. Varje analys inom <code class="language-plaintext highlighter-rouge">groupOfAnalyses.analysis</code> mappas till en separat <code class="language-plaintext highlighter-rouge">SEEHDSObservationLab</code>. Provrör/specimen kopplas till respektive <code class="language-plaintext highlighter-rouge">Observation</code> och kan delas mellan analyser med samma specimen-identifierare.</p>
+<p>En <code class="language-plaintext highlighter-rouge">laboratoryOrderOutcome</code> representerar en beställning (order) med tillhörande analysresultat och blir ett dokument. Varje analys inom <code class="language-plaintext highlighter-rouge">groupOfAnalyses.analysis</code> mappas till en separat <code class="language-plaintext highlighter-rouge">SEEHDSObservationLab</code>. Provrör/specimen kopplas till respektive <code class="language-plaintext highlighter-rouge">Observation</code> och kan delas mellan analyser med samma specimen-identifierare.</p>
+
+<h3 id="dokumentsparet">Dokumentspåret</h3>
+
+<p>EURIDICE (EU Health Data API) placerar Medical Test Results i dokumentspåret, Document Exchange med IHE MHD, och anger HL7 Europe Laboratory Report (EU Lab) som innehålls-IG. I EU Lab måste en DiagnosticReport alltid peka på en Composition, och dokumentet måste innehålla både Composition och DiagnosticReport. Därför är ett provsvar i IG:n ett dokument. Beslutet är LAB-005 i <a href="mapping-issues.html">Mappningsissues</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Steg</th>
+      <th>Transaktion</th>
+      <th>Resurs</th>
+      <th>Kommentar</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Hitta provsvar</td>
+      <td>MHD ITI-67</td>
+      <td><a href="StructureDefinition-SEEHDSDocumentReferenceLab.html">SEEHDSDocumentReferenceLab</a></td>
+      <td><code class="language-plaintext highlighter-rouge">GET /DocumentReference?patient=…&amp;type=http://loinc.org|11502-2</code>. Med <code class="language-plaintext highlighter-rouge">_revinclude=Provenance:target</code> följer informationsägarskapet med.</td>
+    </tr>
+    <tr>
+      <td>Hämta provsvaret</td>
+      <td>MHD ITI-68</td>
+      <td><a href="StructureDefinition-SEEHDSBundleLab.html">SEEHDSBundleLab</a></td>
+      <td>Från <code class="language-plaintext highlighter-rouge">DocumentReference.content.attachment.url</code>.</td>
+    </tr>
+    <tr>
+      <td>Söka enskilda analyser</td>
+      <td>Resursåtkomst</td>
+      <td><a href="StructureDefinition-SEEHDSDiagnosticReportLab.html">SEEHDSDiagnosticReportLab</a>, <a href="StructureDefinition-SEEHDSObservationLab.html">SEEHDSObservationLab</a></td>
+      <td>Komplement, t.ex. för att visa en analys över tid. Resurserna är samma instanser som i dokumentet.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Lagkrav och säkerhet (PDL) hålls i metadataskiktet, skilt från dokumentets kliniska innehåll:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Uppgift</th>
+      <th>Plats</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Vårdgivare (<code class="language-plaintext highlighter-rouge">accountableCareGiver</code>)</td>
+      <td><code class="language-plaintext highlighter-rouge">DocumentReference.custodian</code>, <code class="language-plaintext highlighter-rouge">Composition.custodian</code> och <code class="language-plaintext highlighter-rouge">Provenance.agent[custodian]</code></td>
+    </tr>
+    <tr>
+      <td>Vårdenhet (<code class="language-plaintext highlighter-rouge">accountableCareUnit</code>)</td>
+      <td><code class="language-plaintext highlighter-rouge">Provenance.agent[author].onBehalfOf</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">approvedForPatient = false</code></td>
+      <td><code class="language-plaintext highlighter-rouge">meta.security</code> <code class="language-plaintext highlighter-rouge">NOPAT</code> på DocumentReference och på resurserna i dokumentet</td>
+    </tr>
+    <tr>
+      <td>Signering (<code class="language-plaintext highlighter-rouge">header.signature</code>)</td>
+      <td><code class="language-plaintext highlighter-rouge">Composition.attester[legalAuthenticator]</code> och <code class="language-plaintext highlighter-rouge">DocumentReference.authenticator</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Provenance ligger utanför dokumentet och pekar på DocumentReference (och på DiagnosticReport vid resursåtkomst). Se exemplen <a href="Bundle-SEEHDSBundleLabExample.html">SEEHDSBundleLabExample</a>, <a href="DocumentReference-SEEHDSDocumentReferenceLabExample.html">SEEHDSDocumentReferenceLabExample</a> och <a href="Provenance-SEEHDSProvenanceLabExample.html">SEEHDSProvenanceLabExample</a>.</p>
+
+<h3 id="mappningstabell--dokumentet-och-dess-metadata">Mappningstabell – dokumentet och dess metadata</h3>
+
+<p>Raderna gäller 4.2 och 4.1. För 3.1, se <a href="#version-3-1">GetLaboratoryOrderOutcome 3.1</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>RIVTA-element</th>
+      <th>Kard.</th>
+      <th>FHIR-element</th>
+      <th>Kommentar</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">header.record.id</code></td>
+      <td>1..1</td>
+      <td><code class="language-plaintext highlighter-rouge">Composition.identifier</code>, <code class="language-plaintext highlighter-rouge">DocumentReference.identifier</code></td>
+      <td>Samma värde som <code class="language-plaintext highlighter-rouge">DiagnosticReport.identifier[record]</code>, vilket EU Lab kräver (<code class="language-plaintext highlighter-rouge">dr-comp-identifier</code>)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">header.record.timestamp</code></td>
+      <td>1..1</td>
+      <td><code class="language-plaintext highlighter-rouge">Composition.date</code>, <code class="language-plaintext highlighter-rouge">DocumentReference.date</code></td>
+      <td>Samma som <code class="language-plaintext highlighter-rouge">DiagnosticReport.issued</code></td>
+    </tr>
+    <tr>
+      <td>(härledd)</td>
+      <td>–</td>
+      <td><code class="language-plaintext highlighter-rouge">Bundle.identifier</code>, <code class="language-plaintext highlighter-rouge">DocumentReference.masterIdentifier</code></td>
+      <td>Dokumentinstansens id. Rekommendation: urn:uuid som härleds från <code class="language-plaintext highlighter-rouge">header.sourceSystemId</code>, <code class="language-plaintext highlighter-rouge">header.record.id</code> och <code class="language-plaintext highlighter-rouge">header.record.timestamp</code></td>
+    </tr>
+    <tr>
+      <td>(fast)</td>
+      <td>–</td>
+      <td><code class="language-plaintext highlighter-rouge">Composition.type</code>, <code class="language-plaintext highlighter-rouge">DocumentReference.type</code>, <code class="language-plaintext highlighter-rouge">DiagnosticReport.code.coding[reportType]</code></td>
+      <td>LOINC <code class="language-plaintext highlighter-rouge">11502-2</code> Laboratory report</td>
+    </tr>
+    <tr>
+      <td>(fast)</td>
+      <td>–</td>
+      <td><code class="language-plaintext highlighter-rouge">DocumentReference.category</code></td>
+      <td>EURIDICE:s prioriterade kategori <code class="language-plaintext highlighter-rouge">Laboratory-Reports</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">header.accessControlHeader.patientId</code></td>
+      <td>1..1</td>
+      <td><code class="language-plaintext highlighter-rouge">Composition.subject</code>, <code class="language-plaintext highlighter-rouge">DocumentReference.subject</code></td>
+      <td>Samma patient som <code class="language-plaintext highlighter-rouge">DiagnosticReport.subject</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">header.accessControlHeader.accountableCareGiver</code></td>
+      <td>1..1</td>
+      <td><code class="language-plaintext highlighter-rouge">Composition.custodian</code>, <code class="language-plaintext highlighter-rouge">DocumentReference.custodian</code></td>
+      <td>Vårdgivaren som SEEHDSOrganization; också <code class="language-plaintext highlighter-rouge">Provenance.agent[custodian]</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">header.author</code></td>
+      <td>0..1</td>
+      <td><code class="language-plaintext highlighter-rouge">Composition.author</code>, <code class="language-plaintext highlighter-rouge">DocumentReference.author</code></td>
+      <td>PractitionerRole. Saknas den anges vårdenheten (<code class="language-plaintext highlighter-rouge">accountableCareUnit</code>) som Organization</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">header.signature.timestamp</code></td>
+      <td>1..1</td>
+      <td><code class="language-plaintext highlighter-rouge">Composition.attester[legalAuthenticator].time</code></td>
+      <td><code class="language-plaintext highlighter-rouge">mode = legal</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">header.signature.id</code>, <code class="language-plaintext highlighter-rouge">.name</code></td>
+      <td>0..1</td>
+      <td><code class="language-plaintext highlighter-rouge">Composition.attester[legalAuthenticator].party</code> och <code class="language-plaintext highlighter-rouge">DocumentReference.authenticator</code></td>
+      <td>PractitionerRole med HSA-id i <code class="language-plaintext highlighter-rouge">identifier</code> och namnet i <code class="language-plaintext highlighter-rouge">practitioner.display</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">header.signature.byRole</code></td>
+      <td>0..1</td>
+      <td>Signatärens <code class="language-plaintext highlighter-rouge">PractitionerRole.code</code></td>
+      <td>LAB-004</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">header.signature.orgUnit</code></td>
+      <td>0..1</td>
+      <td>Signatärens <code class="language-plaintext highlighter-rouge">PractitionerRole.organization</code></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">body.groupOfAnalyses</code></td>
+      <td>1..*</td>
+      <td><code class="language-plaintext highlighter-rouge">Composition.section</code></td>
+      <td>En sektion per grupp: <code class="language-plaintext highlighter-rouge">title</code> = <code class="language-plaintext highlighter-rouge">name</code>, <code class="language-plaintext highlighter-rouge">code</code> = <code class="language-plaintext highlighter-rouge">code</code> (annars studietyp, t.ex. LOINC <code class="language-plaintext highlighter-rouge">18719-5</code>), <code class="language-plaintext highlighter-rouge">entry</code> = gruppens Observation och <code class="language-plaintext highlighter-rouge">text</code> = genererat narrativ</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">header.approvedForPatient</code></td>
+      <td>1..1</td>
+      <td><code class="language-plaintext highlighter-rouge">meta.security[nopat]</code> på DocumentReference, Composition och resurserna</td>
+      <td>PDL-001</td>
+    </tr>
+    <tr>
+      <td>(härledd)</td>
+      <td>–</td>
+      <td><code class="language-plaintext highlighter-rouge">Composition.status</code></td>
+      <td>Från <code class="language-plaintext highlighter-rouge">DiagnosticReport.status</code>: <code class="language-plaintext highlighter-rouge">final</code> → <code class="language-plaintext highlighter-rouge">final</code>; <code class="language-plaintext highlighter-rouge">registered</code>, <code class="language-plaintext highlighter-rouge">partial</code> och <code class="language-plaintext highlighter-rouge">preliminary</code> → <code class="language-plaintext highlighter-rouge">preliminary</code>; <code class="language-plaintext highlighter-rouge">amended</code> och <code class="language-plaintext highlighter-rouge">corrected</code> → <code class="language-plaintext highlighter-rouge">amended</code></td>
+    </tr>
+    <tr>
+      <td>(härledd)</td>
+      <td>–</td>
+      <td><code class="language-plaintext highlighter-rouge">DocumentReference.context.period</code></td>
+      <td>Tidigaste och senaste <code class="language-plaintext highlighter-rouge">analysis.specimen.timestamp</code></td>
+    </tr>
+    <tr>
+      <td>(härledd)</td>
+      <td>–</td>
+      <td><code class="language-plaintext highlighter-rouge">DiagnosticReport.extension[DiagnosticReportCompositionR5]</code></td>
+      <td>Referens till dokumentets Composition. Krävs av EU Lab, också när DiagnosticReport hämtas som resurs</td>
+    </tr>
+  </tbody>
+</table>
 
 <hr />
 
@@ -402,6 +594,8 @@ SEEHDSDiagnosticReportLab  (1 per laboratoryOrderOutcome)
 
 <h4 id="header--signature-signatär">Header – signature (signatär)</h4>
 
+<p>Signeringen hör till dokumentet och ligger i <code class="language-plaintext highlighter-rouge">Composition.attester[legalAuthenticator]</code>, inte på DiagnosticReport. Vid resursåtkomst nås den via DiagnosticReports referens till Composition.</p>
+
 <table>
   <thead>
     <tr>
@@ -415,37 +609,37 @@ SEEHDSDiagnosticReportLab  (1 per laboratoryOrderOutcome)
     <tr>
       <td><code class="language-plaintext highlighter-rouge">header.signature.id</code></td>
       <td>0..1</td>
-      <td><code class="language-plaintext highlighter-rouge">DiagnosticReport.extension[signatureId]</code></td>
-      <td>Signatärens HSA-id; kräver lokal extension om ej finns</td>
+      <td><code class="language-plaintext highlighter-rouge">Composition.attester[legalAuthenticator].party</code> → <code class="language-plaintext highlighter-rouge">PractitionerRole.identifier[hsaid]</code></td>
+      <td>Signatärens HSA-id; samma PractitionerRole i <code class="language-plaintext highlighter-rouge">DocumentReference.authenticator</code></td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">header.signature.name</code></td>
       <td>0..1</td>
-      <td>Ej mappad</td>
-      <td>Signatärens namn i klartext; HSA-id räcker för logisk referens</td>
+      <td><code class="language-plaintext highlighter-rouge">PractitionerRole.practitioner.display</code></td>
+      <td>Signatärens namn i klartext</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">header.signature.timestamp</code></td>
       <td>1..1</td>
-      <td><code class="language-plaintext highlighter-rouge">DiagnosticReport.extension[signatureTime]</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Composition.attester[legalAuthenticator].time</code></td>
       <td>Signeringstidpunkt; YYYYMMDDHHMMSS → ISO 8601</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">header.signature.byRole</code></td>
       <td>0..1</td>
-      <td>Ej mappad</td>
-      <td>Yrkesroll vid signering; ingen standardiserad motpart på DiagnosticReport; kan inkluderas i signatärens PractitionerRole om den skapas</td>
+      <td><code class="language-plaintext highlighter-rouge">PractitionerRole.code</code></td>
+      <td>Yrkesroll vid signering (LAB-004)</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">header.signature.orgUnit.id</code></td>
       <td>0..1</td>
-      <td>Ej mappad</td>
+      <td><code class="language-plaintext highlighter-rouge">PractitionerRole.organization.identifier</code></td>
       <td>Signatärens organisationsenhet (HSA-id)</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">header.signature.orgUnit.name</code></td>
       <td>1..1 (om orgUnit)</td>
-      <td>Ej mappad</td>
+      <td><code class="language-plaintext highlighter-rouge">PractitionerRole.organization.display</code></td>
       <td>Signatärens organisationsenhet (namn)</td>
     </tr>
   </tbody>
@@ -479,7 +673,7 @@ SEEHDSDiagnosticReportLab  (1 per laboratoryOrderOutcome)
       <td><code class="language-plaintext highlighter-rouge">body.type</code></td>
       <td>1..1</td>
       <td><code class="language-plaintext highlighter-rouge">DiagnosticReport.code</code></td>
-      <td>Typ av laboratoriebeställning (NPU/LOINC/lokalt)</td>
+      <td>Typ av laboratoriebeställning (NPU/LOINC/lokalt), som en coding vid sidan av LOINC <code class="language-plaintext highlighter-rouge">11502-2</code> i <code class="language-plaintext highlighter-rouge">code.coding[reportType]</code></td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">body.text</code></td>
@@ -755,7 +949,7 @@ SEEHDSDiagnosticReportLab  (1 per laboratoryOrderOutcome)
       <td><code class="language-plaintext highlighter-rouge">groupOfAnalyses.analysis.accredited</code></td>
       <td>0..1</td>
       <td><code class="language-plaintext highlighter-rouge">Observation.extension[accredited]</code></td>
-      <td>Boolean; ackrediteringsstatus för analysen</td>
+      <td>Boolean; EU Lab:s extension <code class="language-plaintext highlighter-rouge">laboratory-accredited</code></td>
     </tr>
   </tbody>
 </table>
@@ -848,7 +1042,7 @@ SEEHDSDiagnosticReportLab  (1 per laboratoryOrderOutcome)
       <td><code class="language-plaintext highlighter-rouge">groupOfAnalyses.analysis.result.performerSignature.id</code></td>
       <td>0..1</td>
       <td><code class="language-plaintext highlighter-rouge">Observation.performer.identifier</code></td>
-      <td>Utförarens HSA-id; via Reference(PractitionerRole)</td>
+      <td>Utförarens HSA-id; via Reference(PractitionerRole). EU Lab kräver <code class="language-plaintext highlighter-rouge">performer</code>: saknas utföraren anges laboratoriets enhet (<code class="language-plaintext highlighter-rouge">header.author.orgUnit</code>) som Organization</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">groupOfAnalyses.analysis.result.performerSignature.name</code></td>
@@ -1213,7 +1407,7 @@ SEEHDSDiagnosticReportLab  (1 per laboratoryOrderOutcome)
 
 <p>Saknas personens HSA-id anges namnet i <code class="language-plaintext highlighter-rouge">agent[author].who.display</code>. Saknas både HSA-id och namn anges <code class="language-plaintext highlighter-rouge">agent[author].who</code> med extensionen <code class="language-plaintext highlighter-rouge">data-absent-reason</code> (<code class="language-plaintext highlighter-rouge">unknown</code>). Vårdenheten anges alltid i <code class="language-plaintext highlighter-rouge">agent[author].onBehalfOf</code>, se <a href="mappings.html#provenance-agenter">Provenance-agenter (GENERAL-003)</a>.</p>
 
-<p><code class="language-plaintext highlighter-rouge">Provenance.target</code> refererar <code class="language-plaintext highlighter-rouge">DiagnosticReport</code> (och transitivt alla <code class="language-plaintext highlighter-rouge">Observation</code>-instanser) via <code class="language-plaintext highlighter-rouge">urn:uuid:{DiagnosticReport.id}</code>.<br />
+<p><code class="language-plaintext highlighter-rouge">Provenance.target</code> refererar <code class="language-plaintext highlighter-rouge">DocumentReference</code> i dokumentspåret, och <code class="language-plaintext highlighter-rouge">DiagnosticReport</code> (och transitivt alla <code class="language-plaintext highlighter-rouge">Observation</code>-instanser) vid resursåtkomst. Provenance ligger inte i dokumentet.<br />
 <code class="language-plaintext highlighter-rouge">Provenance.recorded</code> = <code class="language-plaintext highlighter-rouge">header.record.timestamp</code> (ISO 8601).</p>
 
 <hr />
@@ -1524,7 +1718,7 @@ SEEHDSDiagnosticReportLab  (1 per laboratoryOrderOutcome)
   </tbody>
 </table>
 
-<p>Resurshierarkin är densamma som för 4.2: en <code class="language-plaintext highlighter-rouge">SEEHDSDiagnosticReportLab</code> per <code class="language-plaintext highlighter-rouge">laboratoryOrderOutcome</code> och en <code class="language-plaintext highlighter-rouge">SEEHDSObservationLab</code> per <code class="language-plaintext highlighter-rouge">analysis</code>.</p>
+<p>Resurshierarkin är densamma som för 4.2: ett dokument (<code class="language-plaintext highlighter-rouge">SEEHDSBundleLab</code>) med en <code class="language-plaintext highlighter-rouge">SEEHDSDiagnosticReportLab</code> per <code class="language-plaintext highlighter-rouge">laboratoryOrderOutcome</code> och en <code class="language-plaintext highlighter-rouge">SEEHDSObservationLab</code> per <code class="language-plaintext highlighter-rouge">analysis</code>. Composition har en enda sektion för hela svaret, med <code class="language-plaintext highlighter-rouge">code</code> LOINC <code class="language-plaintext highlighter-rouge">18719-5</code> (Chemistry studies), eftersom <code class="language-plaintext highlighter-rouge">discipline</code> alltid är klinisk kemi. Dokumentets fält tas från motsvarande 3.1-element: <code class="language-plaintext highlighter-rouge">documentId</code> → <code class="language-plaintext highlighter-rouge">Composition.identifier</code>, <code class="language-plaintext highlighter-rouge">documentTime</code> → <code class="language-plaintext highlighter-rouge">Composition.date</code>, <code class="language-plaintext highlighter-rouge">accountableHealthcareProfessional</code> → <code class="language-plaintext highlighter-rouge">Composition.author</code>, <code class="language-plaintext highlighter-rouge">healthcareProfessionalCareGiverHSAId</code> → <code class="language-plaintext highlighter-rouge">Composition.custodian</code> och <code class="language-plaintext highlighter-rouge">legalAuthenticator</code> → <code class="language-plaintext highlighter-rouge">Composition.attester[legalAuthenticator]</code>.</p>
 
 <h5 id="header-laboratoryorderoutcomeheader--diagnosticreport">Header (laboratoryOrderOutcomeHeader) → DiagnosticReport</h5>
 
@@ -1625,19 +1819,19 @@ SEEHDSDiagnosticReportLab  (1 per laboratoryOrderOutcome)
     <tr>
       <td><code class="language-plaintext highlighter-rouge">laboratoryOrderOutcomeHeader.legalAuthenticator.signatureTime</code></td>
       <td>1..1 (om legalAuthenticator)</td>
-      <td><code class="language-plaintext highlighter-rouge">DiagnosticReport.extension[signatureTime]</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Composition.attester[legalAuthenticator].time</code></td>
       <td>Motsvarar <code class="language-plaintext highlighter-rouge">header.signature.timestamp</code></td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">laboratoryOrderOutcomeHeader.legalAuthenticator.legalAuthenticatorHSAId</code></td>
       <td>0..1</td>
-      <td><code class="language-plaintext highlighter-rouge">DiagnosticReport.extension[signatureId]</code></td>
-      <td>Motsvarar <code class="language-plaintext highlighter-rouge">header.signature.id</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Composition.attester[legalAuthenticator].party</code> → <code class="language-plaintext highlighter-rouge">PractitionerRole.identifier[hsaid]</code></td>
+      <td>Motsvarar <code class="language-plaintext highlighter-rouge">header.signature.id</code>; också <code class="language-plaintext highlighter-rouge">DocumentReference.authenticator</code></td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">laboratoryOrderOutcomeHeader.legalAuthenticator.legalAuthenticatorName</code></td>
       <td>0..1</td>
-      <td>Ej mappad</td>
+      <td><code class="language-plaintext highlighter-rouge">PractitionerRole.practitioner.display</code></td>
       <td>Som <code class="language-plaintext highlighter-rouge">header.signature.name</code></td>
     </tr>
     <tr>
@@ -1927,6 +2121,14 @@ SEEHDSDiagnosticReportLab  (1 per laboratoryOrderOutcome)
   </thead>
   <tbody>
     <tr>
+      <td>LAB-004</td>
+      <td><strong>Beslutat:</strong> <code class="language-plaintext highlighter-rouge">header.signature.byRole</code> blir signatärens <code class="language-plaintext highlighter-rouge">PractitionerRole.code</code>, eftersom signeringen ligger i <code class="language-plaintext highlighter-rouge">Composition.attester[legalAuthenticator]</code>. Se <a href="mapping-issues.html#stangda-fragor">Mappningsissues</a>.</td>
+    </tr>
+    <tr>
+      <td>LAB-005</td>
+      <td><strong>Beslutat:</strong> provsvar är dokument enligt EURIDICE och EU Lab, och finns dessutom som resurser. Se <a href="#dokumentsparet">Dokumentspåret</a>.</td>
+    </tr>
+    <tr>
       <td>LAB-001</td>
       <td><strong>Beslutat:</strong> <code class="language-plaintext highlighter-rouge">cv</code> → <code class="language-plaintext highlighter-rouge">valueCodeableConcept</code>, <code class="language-plaintext highlighter-rouge">pq</code> → <code class="language-plaintext highlighter-rouge">valueQuantity</code>, <code class="language-plaintext highlighter-rouge">intervalPQ</code> → <code class="language-plaintext highlighter-rouge">valueRange</code>, <code class="language-plaintext highlighter-rouge">st</code> → <code class="language-plaintext highlighter-rouge">valueString</code>. Se <a href="mapping-issues.html#stangda-fragor">Mappningsissues</a>.</td>
     </tr>
@@ -1959,10 +2161,6 @@ SEEHDSDiagnosticReportLab  (1 per laboratoryOrderOutcome)
       <td>LAB-003</td>
       <td><strong><code class="language-plaintext highlighter-rouge">analysis.specimen.activity</code> saknar standard Specimen-element.</strong> <code class="language-plaintext highlighter-rouge">activity[i].code</code>, <code class="language-plaintext highlighter-rouge">activity[i].time</code> och <code class="language-plaintext highlighter-rouge">activity[i].method</code> (t.ex. fasta-aktivitet) har ingen direkt motpart i Specimen R4. Nuvarande förslag: lokal extension på <code class="language-plaintext highlighter-rouge">Specimen.collection</code>. Alternativ: <code class="language-plaintext highlighter-rouge">Specimen.collection.fastingStatusCodeableConcept</code> om aktiviteten avser fasta. Beslut behövs.</td>
     </tr>
-    <tr>
-      <td>LAB-004</td>
-      <td><strong><code class="language-plaintext highlighter-rouge">header.signature.byRole</code> – ingen standardiserad plats på DiagnosticReport.</strong> Signatärens yrkesroll vid signering kan ev. placeras i en PractitionerRole-resurs om signatären representeras som en separat Practitioner. I nuläget markerad som ej mappad. Behöver beslut om en lokal extension ska definieras.</td>
-    </tr>
   </tbody>
 </table>
 
@@ -1992,10 +2190,10 @@ SEEHDSDiagnosticReportLab  (1 per laboratoryOrderOutcome)
 
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.inera.se">Inera AB</a>.  
-          Paket inera.ehds.ehds-tk#0.12.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Paket inera.ehds.ehds-tk#0.13.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Genererad 
-  <span title="2026-11-18 20:53:00 +0000">
-    2026-11-18
+  <span title="2026-12-10 10:47:00 +0000">
+    2026-12-10
   </span>
 
           <br/>

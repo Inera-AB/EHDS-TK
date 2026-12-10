@@ -6,7 +6,7 @@
 <html xml:lang="sv" xmlns="http://www.w3.org/1999/xhtml" lang="sv" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Versionshistorik - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0</title>
+    <title>Versionshistorik - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -64,7 +64,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Inera EHDS Tjänstekontrakt – FHIR Implementation Guide</span>
             <br/>
-            <span style="display:inline-block;">0.12.0 - ci-build
+            <span style="display:inline-block;">0.13.0 - ci-build
 
 
 
@@ -186,7 +186,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Inera EHDS Tjänstekontrakt – FHIR Implementation Guide - Lokal utvecklingsbygge (v0.12.0) byggt av FHIR (HL7® FHIR® Standard) Build Tools. Se <a href='https://fhir.inera.se/ig/ehds-tk/history.html'>katalogen över publicerade versioner</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">Inera EHDS Tjänstekontrakt – FHIR Implementation Guide - Lokal utvecklingsbygge (v0.13.0) byggt av FHIR (HL7® FHIR® Standard) Build Tools. Se <a href='https://fhir.inera.se/ig/ehds-tk/history.html'>katalogen över publicerade versioner</a></p><!--EndReleaseHeader-->
   <h2>Versionshistorik</h2>
   
 
@@ -220,6 +220,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>0.13.0</td>
+      <td>2026-12-09</td>
+      <td>Draft</td>
+      <td>Provsvar (GetLaboratoryOrderOutcome) följer EURIDICE:s dokumentspår: ett dokument enligt HL7 Europe Laboratory Report per svar, som söks och hämtas med MHD. DiagnosticReport och Observation finns kvar som sökbara resurser.</td>
+    </tr>
     <tr>
       <td>0.12.0</td>
       <td>2026-11-18</td>
@@ -316,6 +322,28 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <hr />
 
 <h3 id="ändringslogg">Ändringslogg</h3>
+
+<h4 id="0130--2026-12-09-draft">0.13.0 — 2026-12-09 (Draft)</h4>
+
+<p><strong>Provsvar som dokument (LAB-005)</strong></p>
+
+<ul>
+  <li>EURIDICE placerar Medical Test Results i dokumentspåret (Document Exchange, IHE MHD) med HL7 Europe Laboratory Report (EU Lab) som innehålls-IG. I EU Lab måste DiagnosticReport peka på en Composition. Ett provsvar är därför nu ett dokument, och samma DiagnosticReport och Observation kan dessutom hämtas som resurser. Se <a href="mapping-getlaboratoryorderoutcome.html#dokumentsparet">Dokumentspåret</a>.</li>
+  <li>Nya profiler: <a href="StructureDefinition-SEEHDSBundleLab.html">SEEHDSBundleLab</a> (Bundle-eu-lab), <a href="StructureDefinition-SEEHDSCompositionLab.html">SEEHDSCompositionLab</a> (Composition-eu-lab) och <a href="StructureDefinition-SEEHDSDocumentReferenceLab.html">SEEHDSDocumentReferenceLab</a> (EURIDICE:s EehrxfMhdDocumentReference).</li>
+  <li><a href="StructureDefinition-SEEHDSDiagnosticReportLab.html">SEEHDSDiagnosticReportLab</a> ärver nu DiagnosticReport-eu-lab och <a href="StructureDefinition-SEEHDSObservationLab.html">SEEHDSObservationLab</a> ärver Observation-resultslab-eu-lab. DiagnosticReport pekar alltid på dokumentets Composition och har LOINC <code class="language-plaintext highlighter-rouge">11502-2</code> i <code class="language-plaintext highlighter-rouge">code</code>. Observation kräver <code class="language-plaintext highlighter-rouge">performer</code>, och saknas utföraren anges laboratoriets enhet.</li>
+  <li>Ny <a href="CapabilityStatement-SEEHDSDocumentAccessProvider.html">SEEHDSDocumentAccessProvider</a> enligt EURIDICE:s Document Access Provider (ITI-67 och ITI-68). <a href="CapabilityStatement-SEEHDSResourceAccessProvider.html">SEEHDSResourceAccessProvider</a> har fått Specimen och SEEHDSCompositionLab, och <code class="language-plaintext highlighter-rouge">instantiates</code> pekar nu på EURIDICE:s rätta url (<code class="language-plaintext highlighter-rouge">EEHRxF-ResourceAccessProvider</code>).</li>
+  <li>Signeringen (<code class="language-plaintext highlighter-rouge">header.signature</code> och <code class="language-plaintext highlighter-rouge">legalAuthenticator</code> i 3.1) ligger i <code class="language-plaintext highlighter-rouge">Composition.attester[legalAuthenticator]</code>. De lokala extensionerna <code class="language-plaintext highlighter-rouge">signatureId</code> och <code class="language-plaintext highlighter-rouge">signatureTime</code> på DiagnosticReport, som nämndes i mappningen men aldrig definierades, behövs inte. <code class="language-plaintext highlighter-rouge">signature.byRole</code> blir <code class="language-plaintext highlighter-rouge">PractitionerRole.code</code> (LAB-004 stängd).</li>
+  <li>PDL-skiktet ligger i dokumentets metadata: vårdgivaren i <code class="language-plaintext highlighter-rouge">DocumentReference.custodian</code>, <code class="language-plaintext highlighter-rouge">NOPAT</code> i <code class="language-plaintext highlighter-rouge">meta.security</code> och vårdenheten i Provenance, som pekar på DocumentReference och inte ligger i dokumentet.</li>
+  <li>Nya exempel: <a href="Bundle-SEEHDSBundleLabExample.html">SEEHDSBundleLabExample</a>, <a href="DocumentReference-SEEHDSDocumentReferenceLabExample.html">SEEHDSDocumentReferenceLabExample</a> och <a href="Provenance-SEEHDSProvenanceLabExample.html">SEEHDSProvenanceLabExample</a>.</li>
+</ul>
+
+<p><strong>Beroenden</strong></p>
+
+<ul>
+  <li>Nya: <code class="language-plaintext highlighter-rouge">hl7.fhir.eu.laboratory</code> 2.1.0, <code class="language-plaintext highlighter-rouge">ihe.iti.mhd</code> 4.2.5 och <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.xver-r5.r4</code> 0.1.0.</li>
+  <li><code class="language-plaintext highlighter-rouge">hl7.fhir.eu.base</code> 2.0.0-ballot → 2.0.1, eftersom EU Lab 2.1.0 kräver 2.0.1. <code class="language-plaintext highlighter-rouge">hl7.fhir.eu.health-data-api</code> 1.0.0-ballot beror fortfarande på 2.0.0-ballot. I 2.0.1 heter Flag-profilen <code class="language-plaintext highlighter-rouge">flag-patient-eu-core</code>, och <a href="StructureDefinition-SEEHDSFlag.html">SEEHDSFlag</a> ärver den.</li>
+  <li><code class="language-plaintext highlighter-rouge">DocumentReference.content.format</code> är inte fast i SEEHDSDocumentReferenceLab. FHIR-validatorn underkänner i dag EURIDICE:s format-kod för EU Lab mot IHE:s formatcode-värdemängd, också i EURIDICE:s eget exempel.</li>
+</ul>
 
 <h4 id="0120--2026-11-18-draft">0.12.0 — 2026-11-18 (Draft)</h4>
 
@@ -621,10 +649,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.inera.se">Inera AB</a>.  
-          Paket inera.ehds.ehds-tk#0.12.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Paket inera.ehds.ehds-tk#0.13.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Genererad 
-  <span title="2026-11-18 20:53:00 +0000">
-    2026-11-18
+  <span title="2026-12-10 10:47:00 +0000">
+    2026-12-10
   </span>
 
           <br/>

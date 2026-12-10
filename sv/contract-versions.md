@@ -1,4 +1,4 @@
-# Tjänstekontraktsversioner - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# Tjänstekontraktsversioner - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## Tjänstekontraktsversioner
 

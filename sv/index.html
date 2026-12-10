@@ -6,7 +6,7 @@
 <html xml:lang="sv" xmlns="http://www.w3.org/1999/xhtml" lang="sv" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Introduction - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0</title>
+    <title>Introduction - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -64,7 +64,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Inera EHDS Tjänstekontrakt – FHIR Implementation Guide</span>
             <br/>
-            <span style="display:inline-block;">0.12.0 - ci-build
+            <span style="display:inline-block;">0.13.0 - ci-build
 
 
 
@@ -186,7 +186,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Inera EHDS Tjänstekontrakt – FHIR Implementation Guide - Lokal utvecklingsbygge (v0.12.0) byggt av FHIR (HL7® FHIR® Standard) Build Tools. Se <a href='https://fhir.inera.se/ig/ehds-tk/history.html'>katalogen över publicerade versioner</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">Inera EHDS Tjänstekontrakt – FHIR Implementation Guide - Lokal utvecklingsbygge (v0.13.0) byggt av FHIR (HL7® FHIR® Standard) Build Tools. Se <a href='https://fhir.inera.se/ig/ehds-tk/history.html'>katalogen över publicerade versioner</a></p><!--EndReleaseHeader-->
   <h2>Introduction</h2>
   
 
@@ -199,7 +199,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td colspan="4"><i>Officiell URL</i>: <span class="copy-text">https://fhir.inera.se/ig/ehds-tk/ImplementationGuide/inera.ehds.ehds-tk<button title="Klicka för att kopiera URL" class="btn-copy" data-clipboard-text="https://fhir.inera.se/ig/ehds-tk/ImplementationGuide/inera.ehds.ehds-tk"/></span>
       </td>
       <td><i>Version</i>:
-      <span class="copy-text">0.12.0<button title="Klicka för att kopiera versionsspecificerad URL" class="btn-copy" data-clipboard-text="https://fhir.inera.se/ig/ehds-tk/ImplementationGuide/inera.ehds.ehds-tk|0.12.0"/></span>
+      <span class="copy-text">0.13.0<button title="Klicka för att kopiera versionsspecificerad URL" class="btn-copy" data-clipboard-text="https://fhir.inera.se/ig/ehds-tk/ImplementationGuide/inera.ehds.ehds-tk|0.13.0"/></span>
       </td>
       <td style="text-align: right;border-left-style: hidden" title="Aktivera detta för att se ändringar sedan den senaste officiella versionen">
         <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Markera textändringar?</label>
@@ -224,7 +224,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           
 
             per 
-2026-11-18
+2026-12-10
 
           
         
@@ -474,7 +474,12 @@ EPS-profiler i <code class="language-plaintext highlighter-rouge">meta.profile</
     <tr>
       <td>API och åtkomst</td>
       <td>EURIDICE (<code class="language-plaintext highlighter-rouge">hl7.fhir.eu.health-data-api</code>)</td>
-      <td>Resource Access Provider, patientavgränsade sökningar, MHD för dokument</td>
+      <td>Resource Access Provider och patientavgränsade sökningar; Document Access Provider (MHD) för dokument, i dag provsvar</td>
+    </tr>
+    <tr>
+      <td>Innehåll för provsvar</td>
+      <td>HL7 Europe Laboratory Report (<code class="language-plaintext highlighter-rouge">hl7.fhir.eu.laboratory</code>)</td>
+      <td>Parent för provsvarsdokumentet och lab-profilerna, enligt EURIDICE</td>
     </tr>
     <tr>
       <td>Datamodell</td>
@@ -515,7 +520,10 @@ Genom arvet uppfyller resursen även EU Core-profilen.</p>
 <p>Denna IG har beroenden till:</p>
 <ul>
   <li><strong>EURIDICE – EU Health Data API:</strong> <code class="language-plaintext highlighter-rouge">hl7.fhir.eu.health-data-api</code> 1.0.0-ballot</li>
-  <li><strong>HL7 Europe Core:</strong> <code class="language-plaintext highlighter-rouge">hl7.fhir.eu.base</code> 2.0.0-ballot</li>
+  <li><strong>HL7 Europe Core:</strong> <code class="language-plaintext highlighter-rouge">hl7.fhir.eu.base</code> 2.0.1</li>
+  <li><strong>HL7 Europe Laboratory Report:</strong> <code class="language-plaintext highlighter-rouge">hl7.fhir.eu.laboratory</code> 2.1.0</li>
+  <li><strong>IHE MHD:</strong> <code class="language-plaintext highlighter-rouge">ihe.iti.mhd</code> 4.2.5</li>
+  <li><strong>R5-extensions i R4:</strong> <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.xver-r5.r4</code> 0.1.0</li>
   <li><strong>IHE BALP:</strong> <code class="language-plaintext highlighter-rouge">ihe.iti.balp</code> 1.1.4</li>
   <li><strong>FHIR-extensions:</strong> <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.3.0</li>
 </ul>
@@ -611,10 +619,10 @@ Genom arvet uppfyller resursen även EU Core-profilen.</p>
 
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.inera.se">Inera AB</a>.  
-          Paket inera.ehds.ehds-tk#0.12.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Paket inera.ehds.ehds-tk#0.13.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Genererad 
-  <span title="2026-11-18 20:53:00 +0000">
-    2026-11-18
+  <span title="2026-12-10 10:47:00 +0000">
+    2026-12-10
   </span>
 
           <br/>

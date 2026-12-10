@@ -8,7 +8,7 @@
 <html xml:lang="sv" xmlns="http://www.w3.org/1999/xhtml" lang="sv" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>SE EHDS Provenance - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0</title>
+    <title>SE EHDS Provenance - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -51,8 +51,8 @@
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"29.112"}
-    h3,h4,h5,h6{--heading-prefix:"29.112"}</style>
+    <style type="text/css">h2{--heading-prefix:"29.116"}
+    h3,h4,h5,h6{--heading-prefix:"29.116"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -66,7 +66,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Inera EHDS Tjänstekontrakt – FHIR Implementation Guide</span>
             <br/>
-            <span style="display:inline-block;">0.12.0 - ci-build
+            <span style="display:inline-block;">0.13.0 - ci-build
 
 
 
@@ -182,7 +182,7 @@
 
 <!-- layouts\layout-profile -->
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Inera EHDS Tjänstekontrakt – FHIR Implementation Guide - Lokal utvecklingsbygge (v0.12.0) byggt av FHIR (HL7® FHIR® Standard) Build Tools. Se <a href='https://fhir.inera.se/ig/ehds-tk/history.html'>katalogen över publicerade versioner</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">Inera EHDS Tjänstekontrakt – FHIR Implementation Guide - Lokal utvecklingsbygge (v0.13.0) byggt av FHIR (HL7® FHIR® Standard) Build Tools. Se <a href='https://fhir.inera.se/ig/ehds-tk/history.html'>katalogen över publicerade versioner</a></p><!--EndReleaseHeader-->
   
 
 
@@ -268,7 +268,7 @@ SE EHDS Provenance
       <td colspan="4"><i>Officiell URL</i>: <span class="copy-text">https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSProvenance<button title="Klicka för att kopiera URL" class="btn-copy" data-clipboard-text="https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSProvenance"/></span>
       </td>
       <td><i>Version</i>:
-      <span class="copy-text">0.12.0<button title="Klicka för att kopiera versionsspecificerad URL" class="btn-copy" data-clipboard-text="https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSProvenance|0.12.0"/></span>
+      <span class="copy-text">0.13.0<button title="Klicka för att kopiera versionsspecificerad URL" class="btn-copy" data-clipboard-text="https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSProvenance|0.13.0"/></span>
       </td>
       <td style="text-align: right;border-left-style: hidden" title="Aktivera detta för att se ändringar sedan den senaste officiella versionen">
         <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Markera textändringar?</label>
@@ -293,7 +293,7 @@ SE EHDS Provenance
           
 
             per 
-2026-11-18
+2026-12-10
 
           
         
@@ -342,8 +342,9 @@ inkluderas i svaret — filtreringen sker då redan på servernivå.</p>
 
 <p><b>Användningar:</b></p>
 <ul>
- <li>Exempel för denna Profil: <a href="Provenance-SEEHDSProvenanceExample.html">Provenance/SEEHDSProvenanceExample</a></li>
- <li>CapabilityStatements som använder denna Profil: <a href="CapabilityStatement-SEEHDSResourceAccessProvider.html">SE EHDS Resource Access Provider</a></li>
+ <li>Använd denna Profil: <a href="StructureDefinition-SEEHDSBundleLab.html">SE EHDS Bundle – Provsvarsdokument (GetLaboratoryOrderOutcome)</a></li>
+ <li>Exempel för denna Profil: <a href="Provenance-SEEHDSProvenanceExample.html">Provenance/SEEHDSProvenanceExample</a> and <a href="Provenance-SEEHDSProvenanceLabExample.html">Provenance/SEEHDSProvenanceLabExample</a></li>
+ <li>CapabilityStatements som använder denna Profil: <a href="CapabilityStatement-SEEHDSDocumentAccessProvider.html">SE EHDS Document Access Provider</a> and <a href="CapabilityStatement-SEEHDSResourceAccessProvider.html">SE EHDS Resource Access Provider</a></li>
 </ul>
 <p>Du kan också kontrollera <a href="https://packages2.fhir.org/xig/resource/inera.ehds.ehds-tk|current/StructureDefinition/StructureDefinition-SEEHDSProvenance.json">användningar i FHIR IG-statistiken</a></p>
 
@@ -558,7 +559,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></td>
 <td style="" class="hierarchy xhtCellBorder0">The value that is unique<br/><span class="xhtPieceBold">Exempel General: </span><span class="xhtPieceDarkGreen">123456</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Förklaring för detta format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Dokumentation för detta format</a></td></tr><script type="text/javascript">  // c4990b83-4690-4386-afe0-12e6ec44b7ca
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Förklaring för detta format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Dokumentation för detta format</a></td></tr><script type="text/javascript">  // 683881e1-42ce-46bd-b32b-17d2eddb2498
 document.getElementById('cbSEEHDSProvenanceK-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
 filterDesc(document.getElementById('SEEHDSProvenanceK'), 'constraint', document.getElementById('cbSEEHDSProvenanceK-constraint').checked, document.getElementById('ppSEEHDSProvenanceK'));
 document.getElementById('cbSEEHDSProvenanceK-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
@@ -695,9 +696,9 @@ filterDesc(document.getElementById('SEEHDSProvenanceK'), 'obligation', document.
           <table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="SEEHDSProvenanceD" class="xhtTableBorder0" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Elementets logiska namn" data-no-external="true">Namn</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Information om användningen av elementet" data-no-external="true">Flaggor</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Lägsta och högsta antal gånger elementet kan förekomma i instansen" data-no-external="true">Kard.</a></th><th scope="col" style="; width: 100px" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Referens till elementets typ" data-no-external="true">Typ</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Ytterligare information om elementet" data-no-external="true">Beskrivning &amp; begränsningar</a>&nbsp;&nbsp;&nbsp;&nbsp;<span style="font-weight: normal">Filter: <input size="10" name="filter" style="border: 1px #F0F0F0 solid; background-color: rgb(254, 254, 231);" onInput="filterTree(document.getElementById('SEEHDSProvenanceD'), event.target.value)" type="text" aria-label="Filter"/> <button onClick="showPanel(this, document.getElementById('SEEHDSProvenanceD'), document.getElementById('ppSEEHDSProvenanceD'))" aria-controls="ppSEEHDSProvenanceD" style="background: none; border: 0; padding: 0; margin: 0; cursor: pointer" type="button" title="Filters" aria-label="Filters"><img src="tree-filter.png" alt=""/></button><div style="display: none; position: fixed; opacity : 1.0; background-color: rgb(254, 254, 231); border: 1px solid #ccc; padding: 10px; boxShadow: 0 2px 5px rgba(0,0,0,0.2); zIndex: 1000; borderRadius: 4px" id="ppSEEHDSProvenanceD"><label>Begränsningar <input onClick="filterDesc(document.getElementById('SEEHDSProvenanceD'), 'constraint',event.target.checked, document.getElementById('ppSEEHDSProvenanceD'))" size="1" name="constraint" checked="true" id="cbSEEHDSProvenanceD-constraint" type="checkbox" aria-label="constraint"/></label><br/><label>Bindningar <input onClick="filterDesc(document.getElementById('SEEHDSProvenanceD'), 'binding',event.target.checked, document.getElementById('ppSEEHDSProvenanceD'))" size="1" name="binding" checked="true" id="cbSEEHDSProvenanceD-binding" type="checkbox" aria-label="binding"/></label><br/><label>Skyldigheter <input onClick="filterDesc(document.getElementById('SEEHDSProvenanceD'), 'obligation',event.target.checked, document.getElementById('ppSEEHDSProvenanceD'))" size="1" name="obligation" checked="true" id="cbSEEHDSProvenanceD-obligation" type="checkbox" aria-label="obligation"/></label><br/></div></span><span style="float: right"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format" data-no-external="true"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" onLoad="fhirTableInit(this)" style="background-color: inherit"/></a></span></th></tr>
 <tr fhir="generated-heirarchy" id="a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resurs" class="hierarchy"/> <a no-external="true" href="StructureDefinition-SEEHDSProvenance-definitions.html#Provenance" data-no-external="true">Provenance</a><a name="Provenance"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
-<td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">0</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">*</span></td>
+<td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/provenance.html">Provenance</a></td>
-<td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">Who, What, When for a set of resources</span></td></tr>
+<td style="" class="hierarchy xhtCellBorder0"></td></tr>
 <tr fhir="generated-heirarchy" id="aa" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_element.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Element" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Provenance.</span><a no-external="true" href="StructureDefinition-SEEHDSProvenance-definitions.html#Provenance.target" data-no-external="true">target</a><a name="Provenance.target"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="Detta element måste stödjas">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> Detta element måste stödjas. </span></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">1</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">*</span></td>
@@ -809,7 +810,7 @@ filterDesc(document.getElementById('SEEHDSProvenanceK'), 'obligation', document.
 <td style="" class="hierarchy xhtCellBorder0">1..<span class="xhtPieceDeEmphasized">1</span></td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#string" class="xhtPieceDeEmphasized">string</a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">The value that is unique</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Förklaring för detta format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Dokumentation för detta format</a></td></tr><script type="text/javascript">  // c4990b83-4690-4386-afe0-12e6ec44b7ca
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Förklaring för detta format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Dokumentation för detta format</a></td></tr><script type="text/javascript">  // 683881e1-42ce-46bd-b32b-17d2eddb2498
 document.getElementById('cbSEEHDSProvenanceD-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
 filterDesc(document.getElementById('SEEHDSProvenanceD'), 'constraint', document.getElementById('cbSEEHDSProvenanceD-constraint').checked, document.getElementById('ppSEEHDSProvenanceD'));
 document.getElementById('cbSEEHDSProvenanceD-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
@@ -1290,7 +1291,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Signature">Signature</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Signature on target<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Förklaring för detta format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Dokumentation för detta format</a></td></tr><script type="text/javascript">  // c4990b83-4690-4386-afe0-12e6ec44b7ca
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Förklaring för detta format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Dokumentation för detta format</a></td></tr><script type="text/javascript">  // 683881e1-42ce-46bd-b32b-17d2eddb2498
 document.getElementById('cbSEEHDSProvenanceS-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
 filterDesc(document.getElementById('SEEHDSProvenanceS'), 'constraint', document.getElementById('cbSEEHDSProvenanceS-constraint').checked, document.getElementById('ppSEEHDSProvenanceS'));
 document.getElementById('cbSEEHDSProvenanceS-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
@@ -1934,7 +1935,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></td>
 <td style="" class="hierarchy xhtCellBorder0">The value that is unique<br/><span class="xhtPieceBold">Exempel General: </span><span class="xhtPieceDarkGreen">123456</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Förklaring för detta format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Dokumentation för detta format</a></td></tr><script type="text/javascript">  // c4990b83-4690-4386-afe0-12e6ec44b7ca
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Förklaring för detta format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Dokumentation för detta format</a></td></tr><script type="text/javascript">  // 683881e1-42ce-46bd-b32b-17d2eddb2498
 document.getElementById('cbSEEHDSProvenanceKA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
 filterDesc(document.getElementById('SEEHDSProvenanceKA'), 'constraint', document.getElementById('cbSEEHDSProvenanceKA-constraint').checked, document.getElementById('ppSEEHDSProvenanceKA'));
 document.getElementById('cbSEEHDSProvenanceKA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
@@ -2070,9 +2071,9 @@ filterDesc(document.getElementById('SEEHDSProvenanceKA'), 'obligation', document
           <table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="SEEHDSProvenanceDA" class="xhtTableBorder0" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Elementets logiska namn" data-no-external="true">Namn</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Information om användningen av elementet" data-no-external="true">Flaggor</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Lägsta och högsta antal gånger elementet kan förekomma i instansen" data-no-external="true">Kard.</a></th><th scope="col" style="; width: 100px" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Referens till elementets typ" data-no-external="true">Typ</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Ytterligare information om elementet" data-no-external="true">Beskrivning &amp; begränsningar</a>&nbsp;&nbsp;&nbsp;&nbsp;<span style="font-weight: normal">Filter: <input size="10" name="filter" style="border: 1px #F0F0F0 solid; background-color: rgb(254, 254, 231);" onInput="filterTree(document.getElementById('SEEHDSProvenanceDA'), event.target.value)" type="text" aria-label="Filter"/> <button onClick="showPanel(this, document.getElementById('SEEHDSProvenanceDA'), document.getElementById('ppSEEHDSProvenanceDA'))" aria-controls="ppSEEHDSProvenanceDA" style="background: none; border: 0; padding: 0; margin: 0; cursor: pointer" type="button" title="Filters" aria-label="Filters"><img src="tree-filter.png" alt=""/></button><div style="display: none; position: fixed; opacity : 1.0; background-color: rgb(254, 254, 231); border: 1px solid #ccc; padding: 10px; boxShadow: 0 2px 5px rgba(0,0,0,0.2); zIndex: 1000; borderRadius: 4px" id="ppSEEHDSProvenanceDA"><label>Begränsningar <input onClick="filterDesc(document.getElementById('SEEHDSProvenanceDA'), 'constraint',event.target.checked, document.getElementById('ppSEEHDSProvenanceDA'))" size="1" name="constraint" checked="true" id="cbSEEHDSProvenanceDA-constraint" type="checkbox" aria-label="constraint"/></label><br/><label>Bindningar <input onClick="filterDesc(document.getElementById('SEEHDSProvenanceDA'), 'binding',event.target.checked, document.getElementById('ppSEEHDSProvenanceDA'))" size="1" name="binding" checked="true" id="cbSEEHDSProvenanceDA-binding" type="checkbox" aria-label="binding"/></label><br/><label>Skyldigheter <input onClick="filterDesc(document.getElementById('SEEHDSProvenanceDA'), 'obligation',event.target.checked, document.getElementById('ppSEEHDSProvenanceDA'))" size="1" name="obligation" checked="true" id="cbSEEHDSProvenanceDA-obligation" type="checkbox" aria-label="obligation"/></label><br/></div></span><span style="float: right"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format" data-no-external="true"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" onLoad="fhirTableInit(this)" style="background-color: inherit"/></a></span></th></tr>
 <tr fhir="generated-heirarchy" id="a-a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resurs" class="hierarchy"/> <a no-external="true" href="StructureDefinition-SEEHDSProvenance-definitions.html#Provenance" data-no-external="true">Provenance</a><a name="a-Provenance"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
-<td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">0</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">*</span></td>
+<td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/provenance.html">Provenance</a></td>
-<td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">Who, What, When for a set of resources</span></td></tr>
+<td style="" class="hierarchy xhtCellBorder0"></td></tr>
 <tr fhir="generated-heirarchy" id="a-aa" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_element.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Element" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Provenance.</span><a no-external="true" href="StructureDefinition-SEEHDSProvenance-definitions.html#Provenance.target" data-no-external="true">target</a><a name="a-Provenance.target"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="Detta element måste stödjas">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> Detta element måste stödjas. </span></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">1</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">*</span></td>
@@ -2184,7 +2185,7 @@ filterDesc(document.getElementById('SEEHDSProvenanceKA'), 'obligation', document
 <td style="" class="hierarchy xhtCellBorder0">1..<span class="xhtPieceDeEmphasized">1</span></td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#string" class="xhtPieceDeEmphasized">string</a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">The value that is unique</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Förklaring för detta format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Dokumentation för detta format</a></td></tr><script type="text/javascript">  // c4990b83-4690-4386-afe0-12e6ec44b7ca
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Förklaring för detta format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Dokumentation för detta format</a></td></tr><script type="text/javascript">  // 683881e1-42ce-46bd-b32b-17d2eddb2498
 document.getElementById('cbSEEHDSProvenanceDA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
 filterDesc(document.getElementById('SEEHDSProvenanceDA'), 'constraint', document.getElementById('cbSEEHDSProvenanceDA-constraint').checked, document.getElementById('ppSEEHDSProvenanceDA'));
 document.getElementById('cbSEEHDSProvenanceDA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
@@ -2662,7 +2663,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Signature">Signature</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Signature on target<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Förklaring för detta format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Dokumentation för detta format</a></td></tr><script type="text/javascript">  // c4990b83-4690-4386-afe0-12e6ec44b7ca
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Förklaring för detta format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Dokumentation för detta format</a></td></tr><script type="text/javascript">  // 683881e1-42ce-46bd-b32b-17d2eddb2498
 document.getElementById('cbSEEHDSProvenanceSA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
 filterDesc(document.getElementById('SEEHDSProvenanceSA'), 'constraint', document.getElementById('cbSEEHDSProvenanceSA-constraint').checked, document.getElementById('ppSEEHDSProvenanceSA'));
 document.getElementById('cbSEEHDSProvenanceSA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
@@ -3166,10 +3167,10 @@ Sammanfattning
 
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.inera.se">Inera AB</a>.  
-          Paket inera.ehds.ehds-tk#0.12.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Paket inera.ehds.ehds-tk#0.13.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Genererad 
-  <span title="2026-11-18 20:53:00 +0000">
-    2026-11-18
+  <span title="2026-12-10 10:47:00 +0000">
+    2026-12-10
   </span>
 
           <br/>

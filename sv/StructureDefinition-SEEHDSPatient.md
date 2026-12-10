@@ -1,10 +1,11 @@
-# SE EHDS Patient - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# SE EHDS Patient - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## Resursprofil: SE EHDS Patient 
 
 **Användningar:**
 
-* Referera till denna Profil: [SE EHDS AllergyIntolerance – Allergi/överkänslighet (GetAlertInformation)](StructureDefinition-SEEHDSAllergyIntolerance.md), [SE EHDS AuditEvent – Sökning och träfflista med patient (BALP PatientQuery)](StructureDefinition-SEEHDSAuditEventPatientQuery.md), [SE EHDS AuditEvent – Innehållshämtning med patient (BALP PatientRead)](StructureDefinition-SEEHDSAuditEventPatientRead.md), [SE EHDS AuditEvent – Läsning av åtkomstloggar (GetAccessLogForPatient)](StructureDefinition-SEEHDSAuditEventReadAccessLog.md)... Show 18 more, [SE EHDS CarePlan – Vårdplan (GetCarePlans)](StructureDefinition-SEEHDSCarePlan.md), [SE EHDS Composition – Strukturerad journalanteckning från DocBook (GetCareDocumentation)](StructureDefinition-SEEHDSCompositionCareDocumentation.md), [SE EHDS Condition – Diagnos (GetDiagnosis)](StructureDefinition-SEEHDSConditionDiagnosis.md), [SE EHDS Condition – Funktionstillstånd och ADL (GetFunctionalStatus)](StructureDefinition-SEEHDSConditionFunctional.md), [SE EHDS DiagnosticReport – Bilddiagnostiskt utlåtande (GetImagingOutcome)](StructureDefinition-SEEHDSDiagnosticReportImaging.md), [SE EHDS DiagnosticReport – Provsvar (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSDiagnosticReportLab.md), [SE EHDS DiagnosticReport – Konsultationssvar (GetReferralOutcome)](StructureDefinition-SEEHDSDiagnosticReportReferral.md), [SE EHDS DocumentReference – Anteckningar (GetCareDocumentation)](StructureDefinition-SEEHDSDocumentReference.md), [SE EHDS Encounter – Vårdkontakter (GetCareContacts)](StructureDefinition-SEEHDSEncounter.md), [SE EHDS Flag – Uppmärksamhetsinformation (GetAlertInformation)](StructureDefinition-SEEHDSFlag.md), [SE EHDS ImagingStudy – Bilddiagnostik (GetImagingOutcome)](StructureDefinition-SEEHDSImagingStudy.md), [SE EHDS Immunization – Vaccinationer (GetVaccinationHistory)](StructureDefinition-SEEHDSImmunization.md), [SE EHDS MedicationStatement – Läkemedel (GetMedicationHistory)](StructureDefinition-SEEHDSMedicationStatement.md), [SE EHDS Observation Base – GetObservations](StructureDefinition-SEEHDSObservationBase.md), [SE EHDS Observation – Laboratoriesvar (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSObservationLab.md), [SE EHDS Observation – Mödravård (GetMaternityMedicalHistory)](StructureDefinition-SEEHDSObservationMaternity.md), [SE EHDS ServiceRequest – Konsultationsremiss (GetReferralOutcome)](StructureDefinition-SEEHDSServiceRequestReferral.md) and [SE EHDS Task – Remisstatus (GetRequestActivities)](StructureDefinition-SEEHDSTask.md)
+* Använd denna Profil: [SE EHDS Bundle – Provsvarsdokument (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSBundleLab.md)
+* Referera till denna Profil: [SE EHDS AllergyIntolerance – Allergi/överkänslighet (GetAlertInformation)](StructureDefinition-SEEHDSAllergyIntolerance.md), [SE EHDS AuditEvent – Sökning och träfflista med patient (BALP PatientQuery)](StructureDefinition-SEEHDSAuditEventPatientQuery.md), [SE EHDS AuditEvent – Innehållshämtning med patient (BALP PatientRead)](StructureDefinition-SEEHDSAuditEventPatientRead.md), [SE EHDS AuditEvent – Läsning av åtkomstloggar (GetAccessLogForPatient)](StructureDefinition-SEEHDSAuditEventReadAccessLog.md)... Show 20 more, [SE EHDS CarePlan – Vårdplan (GetCarePlans)](StructureDefinition-SEEHDSCarePlan.md), [SE EHDS Composition – Strukturerad journalanteckning från DocBook (GetCareDocumentation)](StructureDefinition-SEEHDSCompositionCareDocumentation.md), [SE EHDS Composition – Provsvarsdokument (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSCompositionLab.md), [SE EHDS Condition – Diagnos (GetDiagnosis)](StructureDefinition-SEEHDSConditionDiagnosis.md), [SE EHDS Condition – Funktionstillstånd och ADL (GetFunctionalStatus)](StructureDefinition-SEEHDSConditionFunctional.md), [SE EHDS DiagnosticReport – Bilddiagnostiskt utlåtande (GetImagingOutcome)](StructureDefinition-SEEHDSDiagnosticReportImaging.md), [SE EHDS DiagnosticReport – Provsvar (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSDiagnosticReportLab.md), [SE EHDS DiagnosticReport – Konsultationssvar (GetReferralOutcome)](StructureDefinition-SEEHDSDiagnosticReportReferral.md), [SE EHDS DocumentReference – Anteckningar (GetCareDocumentation)](StructureDefinition-SEEHDSDocumentReference.md), [SE EHDS DocumentReference – Provsvarsdokument (MHD)](StructureDefinition-SEEHDSDocumentReferenceLab.md), [SE EHDS Encounter – Vårdkontakter (GetCareContacts)](StructureDefinition-SEEHDSEncounter.md), [SE EHDS Flag – Uppmärksamhetsinformation (GetAlertInformation)](StructureDefinition-SEEHDSFlag.md), [SE EHDS ImagingStudy – Bilddiagnostik (GetImagingOutcome)](StructureDefinition-SEEHDSImagingStudy.md), [SE EHDS Immunization – Vaccinationer (GetVaccinationHistory)](StructureDefinition-SEEHDSImmunization.md), [SE EHDS MedicationStatement – Läkemedel (GetMedicationHistory)](StructureDefinition-SEEHDSMedicationStatement.md), [SE EHDS Observation Base – GetObservations](StructureDefinition-SEEHDSObservationBase.md), [SE EHDS Observation – Laboratoriesvar (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSObservationLab.md), [SE EHDS Observation – Mödravård (GetMaternityMedicalHistory)](StructureDefinition-SEEHDSObservationMaternity.md), [SE EHDS ServiceRequest – Konsultationsremiss (GetReferralOutcome)](StructureDefinition-SEEHDSServiceRequestReferral.md) and [SE EHDS Task – Remisstatus (GetRequestActivities)](StructureDefinition-SEEHDSTask.md)
 * Exempel för denna Profil: [Patient/SEEHDSPatientExample](Patient-SEEHDSPatientExample.md)
 * CapabilityStatements som använder denna Profil: [SE EHDS Resource Access Provider](CapabilityStatement-SEEHDSResourceAccessProvider.md)
 
@@ -24,13 +25,13 @@ Du kan också kontrollera [användningar i FHIR IG-statistiken](https://packages
 
 #### Begränsningar
 
-Denna struktur är härledd från [PatientEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-patient-eu-core.html) 
+Denna struktur är härledd från [PatientEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-patient-eu-core.html) 
 
 #### Terminologibindningar
 
 #### Begränsningar
 
-Denna struktur är härledd från [PatientEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-patient-eu-core.html) 
+Denna struktur är härledd från [PatientEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-patient-eu-core.html) 
 
  **Vy med nyckelelement** 
 
@@ -40,7 +41,7 @@ Denna struktur är härledd från [PatientEuCore](http://hl7.eu/fhir/base/2.0.0-
 
  **Differentialvy** 
 
-Denna struktur är härledd från [PatientEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-patient-eu-core.html) 
+Denna struktur är härledd från [PatientEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-patient-eu-core.html) 
 
  **ÖgonblicksbildsvyView** 
 
@@ -48,7 +49,7 @@ Denna struktur är härledd från [PatientEuCore](http://hl7.eu/fhir/base/2.0.0-
 
 #### Begränsningar
 
-Denna struktur är härledd från [PatientEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-patient-eu-core.html) 
+Denna struktur är härledd från [PatientEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-patient-eu-core.html) 
 
  
 
@@ -63,11 +64,11 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSPatient.c
   "resourceType" : "StructureDefinition",
   "id" : "SEEHDSPatient",
   "url" : "https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSPatient",
-  "version" : "0.12.0",
+  "version" : "0.13.0",
   "name" : "SEEHDSPatient",
   "title" : "SE EHDS Patient",
   "status" : "draft",
-  "date" : "2026-11-18T20:53:46+00:00",
+  "date" : "2026-12-10T10:47:20+00:00",
   "publisher" : "Inera AB",
   "contact" : [{
     "name" : "Inera AB",
@@ -113,14 +114,10 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSPatient.c
   "kind" : "resource",
   "abstract" : false,
   "type" : "Patient",
-  "baseDefinition" : "http://hl7.eu/fhir/base/StructureDefinition/patient-eu-core",
+  "baseDefinition" : "http://hl7.eu/fhir/base/StructureDefinition/patient-eu-core|2.0.1",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
-      "id" : "Patient",
-      "path" : "Patient"
-    },
-    {
       "id" : "Patient.identifier",
       "path" : "Patient.identifier",
       "slicing" : {

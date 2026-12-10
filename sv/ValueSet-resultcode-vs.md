@@ -1,4 +1,4 @@
-# ResultCode — ValueSet - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# ResultCode — ValueSet - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## ValueSet: ResultCode — ValueSet 
 
@@ -26,12 +26,12 @@
   "resourceType" : "ValueSet",
   "id" : "resultcode-vs",
   "url" : "https://fhir.inera.se/ig/ehds-tk/ValueSet/resultcode-vs",
-  "version" : "0.12.0",
+  "version" : "0.13.0",
   "name" : "ResultCodeVS",
   "title" : "ResultCode — ValueSet",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-18T20:53:46+00:00",
+  "date" : "2026-12-10T10:47:20+00:00",
   "publisher" : "Inera AB",
   "contact" : [{
     "name" : "Inera AB",

@@ -1,4 +1,4 @@
-# DocBook-mappning – clinicalDocumentNoteText och bilagor - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# DocBook-mappning – clinicalDocumentNoteText och bilagor - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## DocBook-mappning – clinicalDocumentNoteText och bilagor
 

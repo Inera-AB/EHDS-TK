@@ -1,12 +1,13 @@
-# GetLaboratoryOrderOutcome – Provsvar - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# GetLaboratoryOrderOutcome – Provsvar - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## GetLaboratoryOrderOutcome – Provsvar
 
 **Tjänstekontrakt:** `clinicalprocess:healthcond:actoutcome` GetLaboratoryOrderOutcome v4.2, v4.1 och v3.1
- **FHIR-profiler:** [SEEHDSDiagnosticReportLab](StructureDefinition-SEEHDSDiagnosticReportLab.md) | [SEEHDSObservationLab](StructureDefinition-SEEHDSObservationLab.md)
+ **FHIR-profiler:** [SEEHDSBundleLab](StructureDefinition-SEEHDSBundleLab.md) | [SEEHDSCompositionLab](StructureDefinition-SEEHDSCompositionLab.md) | [SEEHDSDiagnosticReportLab](StructureDefinition-SEEHDSDiagnosticReportLab.md) | [SEEHDSObservationLab](StructureDefinition-SEEHDSObservationLab.md) | [SEEHDSDocumentReferenceLab](StructureDefinition-SEEHDSDocumentReferenceLab.md)
+ **API:** dokument enligt [SEEHDSDocumentAccessProvider](CapabilityStatement-SEEHDSDocumentAccessProvider.md) (MHD), och resurser enligt [SEEHDSResourceAccessProvider](CapabilityStatement-SEEHDSResourceAccessProvider.md)
  **Logiska modeller:** [SEEHDSLMLaboratoryOrderOutcome](StructureDefinition-SEEHDSLMLaboratoryOrderOutcome.md) (v4.2) | [SEEHDSLMLaboratoryOrderOutcomeV41](StructureDefinition-SEEHDSLMLaboratoryOrderOutcomeV41.md) (v4.1, se [Övriga aktiva versioner](#version-4-1)) | [SEEHDSLMLaboratoryOrderOutcomeV31](StructureDefinition-SEEHDSLMLaboratoryOrderOutcomeV31.md) (v3.1, se [Övriga aktiva versioner](#version-3-1))
  **Krävs för NPÖ:** Ja (v3.1, 4.1) | **Krävs för 1177 Journal:** Ja (v3.1, 4.2)
- **EHDS-koppling:** Medical test results – laboratorie- och diagnostiska resultat
+ **EHDS-koppling:** Medical test results – laboratorie- och diagnostiska resultat. EURIDICE anger dokumentspåret (Document Exchange, MHD) med HL7 Europe Laboratory Report som innehålls-IG.
 
 -------
 
@@ -19,13 +20,62 @@
 ```
 laboratoryOrderOutcome 0..*
 │
-SEEHDSDiagnosticReportLab  (1 per laboratoryOrderOutcome)
-  └── SEEHDSObservationLab (1 per groupOfAnalyses.analysis)
-        └── Specimen        (0..* per analysis.specimen)
+SEEHDSDocumentReferenceLab       (1 per laboratoryOrderOutcome – metadata, MHD ITI-67)
+  └── SEEHDSBundleLab            (dokumentet, type = document – MHD ITI-68)
+        ├── SEEHDSCompositionLab       (1 – en sektion per groupOfAnalyses)
+        ├── SEEHDSDiagnosticReportLab  (1 – pekar på Composition)
+        │     └── SEEHDSObservationLab (1 per groupOfAnalyses.analysis)
+        │           └── Specimen       (0..* per analysis.specimen)
+        └── Patient, Organization, PractitionerRole
 
 ```
 
-En `laboratoryOrderOutcome` representerar en beställning (order) med tillhörande analysresultat. Varje analys inom `groupOfAnalyses.analysis` mappas till en separat `SEEHDSObservationLab`. Provrör/specimen kopplas till respektive `Observation` och kan delas mellan analyser med samma specimen-identifierare.
+En `laboratoryOrderOutcome` representerar en beställning (order) med tillhörande analysresultat och blir ett dokument. Varje analys inom `groupOfAnalyses.analysis` mappas till en separat `SEEHDSObservationLab`. Provrör/specimen kopplas till respektive `Observation` och kan delas mellan analyser med samma specimen-identifierare.
+
+### Dokumentspåret
+
+EURIDICE (EU Health Data API) placerar Medical Test Results i dokumentspåret, Document Exchange med IHE MHD, och anger HL7 Europe Laboratory Report (EU Lab) som innehålls-IG. I EU Lab måste en DiagnosticReport alltid peka på en Composition, och dokumentet måste innehålla både Composition och DiagnosticReport. Därför är ett provsvar i IG:n ett dokument. Beslutet är LAB-005 i [Mappningsissues](mapping-issues.md).
+
+| | | | |
+| :--- | :--- | :--- | :--- |
+| Hitta provsvar | MHD ITI-67 | [SEEHDSDocumentReferenceLab](StructureDefinition-SEEHDSDocumentReferenceLab.md) | `GET /DocumentReference?patient=…&type=http://loinc.org|11502-2`. Med`_revinclude=Provenance:target`följer informationsägarskapet med. |
+| Hämta provsvaret | MHD ITI-68 | [SEEHDSBundleLab](StructureDefinition-SEEHDSBundleLab.md) | Från`DocumentReference.content.attachment.url`. |
+| Söka enskilda analyser | Resursåtkomst | [SEEHDSDiagnosticReportLab](StructureDefinition-SEEHDSDiagnosticReportLab.md),[SEEHDSObservationLab](StructureDefinition-SEEHDSObservationLab.md) | Komplement, t.ex. för att visa en analys över tid. Resurserna är samma instanser som i dokumentet. |
+
+Lagkrav och säkerhet (PDL) hålls i metadataskiktet, skilt från dokumentets kliniska innehåll:
+
+| | |
+| :--- | :--- |
+| Vårdgivare (`accountableCareGiver`) | `DocumentReference.custodian`,`Composition.custodian`och`Provenance.agent[custodian]` |
+| Vårdenhet (`accountableCareUnit`) | `Provenance.agent[author].onBehalfOf` |
+| `approvedForPatient = false` | `meta.security``NOPAT`på DocumentReference och på resurserna i dokumentet |
+| Signering (`header.signature`) | `Composition.attester[legalAuthenticator]`och`DocumentReference.authenticator` |
+
+Provenance ligger utanför dokumentet och pekar på DocumentReference (och på DiagnosticReport vid resursåtkomst). Se exemplen [SEEHDSBundleLabExample](Bundle-SEEHDSBundleLabExample.md), [SEEHDSDocumentReferenceLabExample](DocumentReference-SEEHDSDocumentReferenceLabExample.md) och [SEEHDSProvenanceLabExample](Provenance-SEEHDSProvenanceLabExample.md).
+
+### Mappningstabell – dokumentet och dess metadata
+
+Raderna gäller 4.2 och 4.1. För 3.1, se [GetLaboratoryOrderOutcome 3.1](#version-3-1).
+
+| | | | |
+| :--- | :--- | :--- | :--- |
+| `header.record.id` | 1..1 | `Composition.identifier`,`DocumentReference.identifier` | Samma värde som`DiagnosticReport.identifier[record]`, vilket EU Lab kräver (`dr-comp-identifier`) |
+| `header.record.timestamp` | 1..1 | `Composition.date`,`DocumentReference.date` | Samma som`DiagnosticReport.issued` |
+| (härledd) | – | `Bundle.identifier`,`DocumentReference.masterIdentifier` | Dokumentinstansens id. Rekommendation: urn:uuid som härleds från`header.sourceSystemId`,`header.record.id`och`header.record.timestamp` |
+| (fast) | – | `Composition.type`,`DocumentReference.type`,`DiagnosticReport.code.coding[reportType]` | LOINC`11502-2`Laboratory report |
+| (fast) | – | `DocumentReference.category` | EURIDICE:s prioriterade kategori`Laboratory-Reports` |
+| `header.accessControlHeader.patientId` | 1..1 | `Composition.subject`,`DocumentReference.subject` | Samma patient som`DiagnosticReport.subject` |
+| `header.accessControlHeader.accountableCareGiver` | 1..1 | `Composition.custodian`,`DocumentReference.custodian` | Vårdgivaren som SEEHDSOrganization; också`Provenance.agent[custodian]` |
+| `header.author` | 0..1 | `Composition.author`,`DocumentReference.author` | PractitionerRole. Saknas den anges vårdenheten (`accountableCareUnit`) som Organization |
+| `header.signature.timestamp` | 1..1 | `Composition.attester[legalAuthenticator].time` | `mode = legal` |
+| `header.signature.id`,`.name` | 0..1 | `Composition.attester[legalAuthenticator].party`och`DocumentReference.authenticator` | PractitionerRole med HSA-id i`identifier`och namnet i`practitioner.display` |
+| `header.signature.byRole` | 0..1 | Signatärens`PractitionerRole.code` | LAB-004 |
+| `header.signature.orgUnit` | 0..1 | Signatärens`PractitionerRole.organization` |   |
+| `body.groupOfAnalyses` | 1..* | `Composition.section` | En sektion per grupp:`title`=`name`,`code`=`code`(annars studietyp, t.ex. LOINC`18719-5`),`entry`= gruppens Observation och`text`= genererat narrativ |
+| `header.approvedForPatient` | 1..1 | `meta.security[nopat]`på DocumentReference, Composition och resurserna | PDL-001 |
+| (härledd) | – | `Composition.status` | Från`DiagnosticReport.status`:`final`→`final`;`registered`,`partial`och`preliminary`→`preliminary`;`amended`och`corrected`→`amended` |
+| (härledd) | – | `DocumentReference.context.period` | Tidigaste och senaste`analysis.specimen.timestamp` |
+| (härledd) | – | `DiagnosticReport.extension[DiagnosticReportCompositionR5]` | Referens till dokumentets Composition. Krävs av EU Lab, också när DiagnosticReport hämtas som resurs |
 
 -------
 
@@ -67,14 +117,16 @@ Rotelementet `laboratoryOrderOutcome` (ett per svar) mappas till en DiagnosticRe
 
 #### Header – signature (signatär)
 
+Signeringen hör till dokumentet och ligger i `Composition.attester[legalAuthenticator]`, inte på DiagnosticReport. Vid resursåtkomst nås den via DiagnosticReports referens till Composition.
+
 | | | | |
 | :--- | :--- | :--- | :--- |
-| `header.signature.id` | 0..1 | `DiagnosticReport.extension[signatureId]` | Signatärens HSA-id; kräver lokal extension om ej finns |
-| `header.signature.name` | 0..1 | Ej mappad | Signatärens namn i klartext; HSA-id räcker för logisk referens |
-| `header.signature.timestamp` | 1..1 | `DiagnosticReport.extension[signatureTime]` | Signeringstidpunkt; YYYYMMDDHHMMSS → ISO 8601 |
-| `header.signature.byRole` | 0..1 | Ej mappad | Yrkesroll vid signering; ingen standardiserad motpart på DiagnosticReport; kan inkluderas i signatärens PractitionerRole om den skapas |
-| `header.signature.orgUnit.id` | 0..1 | Ej mappad | Signatärens organisationsenhet (HSA-id) |
-| `header.signature.orgUnit.name` | 1..1 (om orgUnit) | Ej mappad | Signatärens organisationsenhet (namn) |
+| `header.signature.id` | 0..1 | `Composition.attester[legalAuthenticator].party`→`PractitionerRole.identifier[hsaid]` | Signatärens HSA-id; samma PractitionerRole i`DocumentReference.authenticator` |
+| `header.signature.name` | 0..1 | `PractitionerRole.practitioner.display` | Signatärens namn i klartext |
+| `header.signature.timestamp` | 1..1 | `Composition.attester[legalAuthenticator].time` | Signeringstidpunkt; YYYYMMDDHHMMSS → ISO 8601 |
+| `header.signature.byRole` | 0..1 | `PractitionerRole.code` | Yrkesroll vid signering (LAB-004) |
+| `header.signature.orgUnit.id` | 0..1 | `PractitionerRole.organization.identifier` | Signatärens organisationsenhet (HSA-id) |
+| `header.signature.orgUnit.name` | 1..1 (om orgUnit) | `PractitionerRole.organization.display` | Signatärens organisationsenhet (namn) |
 
 #### Body – beställningsinformation
 
@@ -82,7 +134,7 @@ Rotelementet `laboratoryOrderOutcome` (ett per svar) mappas till en DiagnosticRe
 | :--- | :--- | :--- | :--- |
 | `body.identifier` | 1..1 | `DiagnosticReport.identifier[order]` | Beställnings-id (remiss-/ordernummer) |
 | `body.laboratoryIdentifier` | 0..1 | `DiagnosticReport.identifier[lab]` | Laboratoriets eget interna id |
-| `body.type` | 1..1 | `DiagnosticReport.code` | Typ av laboratoriebeställning (NPU/LOINC/lokalt) |
+| `body.type` | 1..1 | `DiagnosticReport.code` | Typ av laboratoriebeställning (NPU/LOINC/lokalt), som en coding vid sidan av LOINC`11502-2`i`code.coding[reportType]` |
 | `body.text` | 0..1 | `DiagnosticReport.conclusion` | Fritext-sammanfattning av beställningssvaret |
 
 #### Body – referral (kopplad remiss)
@@ -149,7 +201,7 @@ Varje element i `body.groupOfAnalyses[*].analysis[*]` mappas till en separat `SE
 | `groupOfAnalyses.analysis.method` | 0..1 | `Observation.method` | Analysmetod |
 | `groupOfAnalyses.analysis.status` | 0..1 | `Observation.status` | Se statusmappning nedan |
 | `groupOfAnalyses.analysis.comment` | 0..1 | `Observation.note[0].text` | Kommentar till analysen |
-| `groupOfAnalyses.analysis.accredited` | 0..1 | `Observation.extension[accredited]` | Boolean; ackrediteringsstatus för analysen |
+| `groupOfAnalyses.analysis.accredited` | 0..1 | `Observation.extension[accredited]` | Boolean; EU Lab:s extension`laboratory-accredited` |
 
 #### Resultat (analysis.result)
 
@@ -167,7 +219,7 @@ Varje element i `body.groupOfAnalyses[*].analysis[*]` mappas till en separat `SE
 | `groupOfAnalyses.analysis.result.recipientSignature.name` | 0..1 | Ej mappad | Mottagarkvittens namn; inget standardiserat FHIR-fält |
 | `groupOfAnalyses.analysis.result.recipientSignature.timestamp` | 1..1 | Ej mappad | Mottagarkvittenstidpunkt; inget standardiserat FHIR-fält |
 | `groupOfAnalyses.analysis.result.recipientSignature.byRole` | 0..1 | Ej mappad | Yrkesroll vid mottagarkvittens; inget standardiserat FHIR-fält |
-| `groupOfAnalyses.analysis.result.performerSignature.id` | 0..1 | `Observation.performer.identifier` | Utförarens HSA-id; via Reference(PractitionerRole) |
+| `groupOfAnalyses.analysis.result.performerSignature.id` | 0..1 | `Observation.performer.identifier` | Utförarens HSA-id; via Reference(PractitionerRole). EU Lab kräver`performer`: saknas utföraren anges laboratoriets enhet (`header.author.orgUnit`) som Organization |
 | `groupOfAnalyses.analysis.result.performerSignature.name` | 0..1 | `Observation.performer.display` | Utförarens namn |
 | `groupOfAnalyses.analysis.result.performerSignature.timestamp` | 1..1 | Ej mappad | Signeringstidpunkt för utförarens signatur; inget dedikerat fält i Observation; kan lagras i Provenance om kritiskt |
 | `groupOfAnalyses.analysis.result.performerSignature.byRole` | 0..1 | Ej mappad | Utförarens yrkesroll; ingår via PractitionerRole.code om performer-referens skapas |
@@ -290,7 +342,7 @@ Observera att `accountableCareGiver` och `accountableCareUnit` är direkt under 
 
 Saknas personens HSA-id anges namnet i `agent[author].who.display`. Saknas både HSA-id och namn anges `agent[author].who` med extensionen `data-absent-reason` (`unknown`). Vårdenheten anges alltid i `agent[author].onBehalfOf`, se [Provenance-agenter (GENERAL-003)](mappings.md#provenance-agenter).
 
-`Provenance.target` refererar `DiagnosticReport` (och transitivt alla `Observation`-instanser) via `urn:uuid:{DiagnosticReport.id}`.
+`Provenance.target` refererar `DocumentReference` i dokumentspåret, och `DiagnosticReport` (och transitivt alla `Observation`-instanser) vid resursåtkomst. Provenance ligger inte i dokumentet.
  `Provenance.recorded` = `header.record.timestamp` (ISO 8601).
 
 -------
@@ -360,7 +412,7 @@ Version 3.1 har PatientSummaryHeader (`laboratoryOrderOutcomeHeader`), en body m
 | `laboratoryOrderOutcome.laboratoryOrderOutcomeHeader` | 1..1 Backbone | `laboratoryOrderOutcome.header` | Bytt namn |
 | `laboratoryOrderOutcome.laboratoryOrderOutcomeBody` | 1..1 Backbone | `laboratoryOrderOutcome.body` | Bytt namn |
 
-Resurshierarkin är densamma som för 4.2: en `SEEHDSDiagnosticReportLab` per `laboratoryOrderOutcome` och en `SEEHDSObservationLab` per `analysis`.
+Resurshierarkin är densamma som för 4.2: ett dokument (`SEEHDSBundleLab`) med en `SEEHDSDiagnosticReportLab` per `laboratoryOrderOutcome` och en `SEEHDSObservationLab` per `analysis`. Composition har en enda sektion för hela svaret, med `code` LOINC `18719-5` (Chemistry studies), eftersom `discipline` alltid är klinisk kemi. Dokumentets fält tas från motsvarande 3.1-element: `documentId` → `Composition.identifier`, `documentTime` → `Composition.date`, `accountableHealthcareProfessional` → `Composition.author`, `healthcareProfessionalCareGiverHSAId` → `Composition.custodian` och `legalAuthenticator` → `Composition.attester[legalAuthenticator]`.
 
 ##### Header (laboratoryOrderOutcomeHeader) → DiagnosticReport
 
@@ -380,9 +432,9 @@ Resurshierarkin är densamma som för 4.2: en `SEEHDSDiagnosticReportLab` per `l
 | `….healthcareProfessionalOrgUnit.orgUnitTelecom/orgUnitEmail/orgUnitAddress/orgUnitLocation` | 0..1 | Ej mappad | Kontaktuppgifter på enhetsnivå, se[GENERAL-008](mappings.md#organisation) |
 | `….accountableHealthcareProfessional.healthcareProfessionalCareUnitHSAId` | 0..1 | `Provenance.agent[author].onBehalfOf.identifier` | Inre Sparr; motsvarar`accessControlHeader.accountableCareUnit` |
 | `….accountableHealthcareProfessional.healthcareProfessionalCareGiverHSAId` | 0..1 | `Provenance.agent[custodian].who.identifier` | Yttre Sparr; motsvarar`accessControlHeader.accountableCareGiver` |
-| `laboratoryOrderOutcomeHeader.legalAuthenticator.signatureTime` | 1..1 (om legalAuthenticator) | `DiagnosticReport.extension[signatureTime]` | Motsvarar`header.signature.timestamp` |
-| `laboratoryOrderOutcomeHeader.legalAuthenticator.legalAuthenticatorHSAId` | 0..1 | `DiagnosticReport.extension[signatureId]` | Motsvarar`header.signature.id` |
-| `laboratoryOrderOutcomeHeader.legalAuthenticator.legalAuthenticatorName` | 0..1 | Ej mappad | Som`header.signature.name` |
+| `laboratoryOrderOutcomeHeader.legalAuthenticator.signatureTime` | 1..1 (om legalAuthenticator) | `Composition.attester[legalAuthenticator].time` | Motsvarar`header.signature.timestamp` |
+| `laboratoryOrderOutcomeHeader.legalAuthenticator.legalAuthenticatorHSAId` | 0..1 | `Composition.attester[legalAuthenticator].party`→`PractitionerRole.identifier[hsaid]` | Motsvarar`header.signature.id`; också`DocumentReference.authenticator` |
+| `laboratoryOrderOutcomeHeader.legalAuthenticator.legalAuthenticatorName` | 0..1 | `PractitionerRole.practitioner.display` | Som`header.signature.name` |
 | `laboratoryOrderOutcomeHeader.approvedForPatient` | 1..1 | `DiagnosticReport.meta.security[nopat]` | `false`→ kod`NOPAT`(v3-ActCode),`true`→ ingen märkning. PDL-kontroll – se PDL-001 |
 | `laboratoryOrderOutcomeHeader.careContactId` | 0..1 | `DiagnosticReport.encounter.identifier.value` | Logisk referens till vårdkontakten |
 
@@ -450,6 +502,8 @@ OID:er utan känd URI-mappning bevaras som `urn:oid:{oid}`.
 
 | | |
 | :--- | :--- |
+| LAB-004 | **Beslutat:**`header.signature.byRole`blir signatärens`PractitionerRole.code`, eftersom signeringen ligger i`Composition.attester[legalAuthenticator]`. Se[Mappningsissues](mapping-issues.md#stangda-fragor). |
+| LAB-005 | **Beslutat:**provsvar är dokument enligt EURIDICE och EU Lab, och finns dessutom som resurser. Se[Dokumentspåret](#dokumentsparet). |
 | LAB-001 | **Beslutat:**`cv`→`valueCodeableConcept`,`pq`→`valueQuantity`,`intervalPQ`→`valueRange`,`st`→`valueString`. Se[Mappningsissues](mapping-issues.md#stangda-fragor). |
 | PDL-001 | **Beslutat:**`approvedForPatient = false`→`meta.security``v3-ActCode#NOPAT`. Se[Mappningsissues](mapping-issues.md#stangda-fragor). |
 | GENERAL-001 | **Beslutat – tidszon.**RIVTA-tidsstämplar tolkas som lokal tid i`Europe/Stockholm`(sommartid beaktas).`dateTime`får explicit offset (`+01:00`/`+02:00`);`instant`anger samma tidpunkt, helst med samma offset-form. Se[Tidsstämplar och tidszon](mappings.md#tidszon). |
@@ -460,5 +514,4 @@ OID:er utan känd URI-mappning bevaras som `urn:oid:{oid}`.
 | :--- | :--- |
 | LAB-002 | **`analysis.result.related 0..*` – relationstyp okänd.**Fältet anger relaterade analyser men TKB:n specificerar inte om relationen är "ingår i panel" (`Observation.hasMember`) eller "härledd från" (`Observation.derivedFrom`). Bryggan behöver en tolkningsregel. Behöver klarläggande från TKB-förvaltningen. |
 | LAB-003 | **`analysis.specimen.activity` saknar standard Specimen-element.**`activity[i].code`,`activity[i].time`och`activity[i].method`(t.ex. fasta-aktivitet) har ingen direkt motpart i Specimen R4. Nuvarande förslag: lokal extension på`Specimen.collection`. Alternativ:`Specimen.collection.fastingStatusCodeableConcept`om aktiviteten avser fasta. Beslut behövs. |
-| LAB-004 | **`header.signature.byRole` – ingen standardiserad plats på DiagnosticReport.**Signatärens yrkesroll vid signering kan ev. placeras i en PractitionerRole-resurs om signatären representeras som en separat Practitioner. I nuläget markerad som ej mappad. Behöver beslut om en lokal extension ska definieras. |
 

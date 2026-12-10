@@ -1,4 +1,4 @@
-# Mappings - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# Mappings - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## Mappings
 
@@ -25,7 +25,7 @@ Mappningarna spårar varje element i de logiska modellerna till det FHIR-profil-
 | GetCarePlans | [SEEHDSLMCarePlans](StructureDefinition-SEEHDSLMCarePlans.md) | [SEEHDSCarePlan](StructureDefinition-SEEHDSCarePlan.md) | [mapping-getcareplans](mapping-getcareplans.md) |
 | GetCareContacts | [SEEHDSLMCareContacts](StructureDefinition-SEEHDSLMCareContacts.md) | [SEEHDSEncounter](StructureDefinition-SEEHDSEncounter.md) | [mapping-getcarecontacts](mapping-getcarecontacts.md) |
 | GetCareDocumentation | [SEEHDSLMCareDocumentation](StructureDefinition-SEEHDSLMCareDocumentation.md) | [SEEHDSDocumentReference](StructureDefinition-SEEHDSDocumentReference.md) | [mapping-getcaredocumentation](mapping-getcaredocumentation.md) |
-| GetLaboratoryOrderOutcome | [SEEHDSLMLaboratoryOrderOutcome](StructureDefinition-SEEHDSLMLaboratoryOrderOutcome.md) | [SEEHDSDiagnosticReportLab](StructureDefinition-SEEHDSDiagnosticReportLab.md)+[SEEHDSObservationLab](StructureDefinition-SEEHDSObservationLab.md) | [mapping-getlaboratoryorderoutcome](mapping-getlaboratoryorderoutcome.md) |
+| GetLaboratoryOrderOutcome | [SEEHDSLMLaboratoryOrderOutcome](StructureDefinition-SEEHDSLMLaboratoryOrderOutcome.md) | [SEEHDSBundleLab](StructureDefinition-SEEHDSBundleLab.md)(dokument) med[SEEHDSCompositionLab](StructureDefinition-SEEHDSCompositionLab.md),[SEEHDSDiagnosticReportLab](StructureDefinition-SEEHDSDiagnosticReportLab.md)+[SEEHDSObservationLab](StructureDefinition-SEEHDSObservationLab.md) | [mapping-getlaboratoryorderoutcome](mapping-getlaboratoryorderoutcome.md) |
 | GetImagingOutcome | [SEEHDSLMImagingOutcome](StructureDefinition-SEEHDSLMImagingOutcome.md) | [SEEHDSImagingStudy](StructureDefinition-SEEHDSImagingStudy.md)+[SEEHDSDiagnosticReportImaging](StructureDefinition-SEEHDSDiagnosticReportImaging.md) | [mapping-getimagingoutcome](mapping-getimagingoutcome.md) |
 | GetReferralOutcome | [SEEHDSLMReferralOutcome](StructureDefinition-SEEHDSLMReferralOutcome.md) | [SEEHDSServiceRequestReferral](StructureDefinition-SEEHDSServiceRequestReferral.md)+[SEEHDSDiagnosticReportReferral](StructureDefinition-SEEHDSDiagnosticReportReferral.md) | [mapping-getreferraloutcome](mapping-getreferraloutcome.md) |
 | GetRequestActivities | [SEEHDSLMRequestActivities](StructureDefinition-SEEHDSLMRequestActivities.md) | [SEEHDSTask](StructureDefinition-SEEHDSTask.md) | [mapping-getrequestactivities](mapping-getrequestactivities.md) |

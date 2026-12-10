@@ -1,4 +1,4 @@
-# Exempel: patient med personnummer - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# Exempel: patient med personnummer - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## Exempel Patient: Exempel: patient med personnummer
 

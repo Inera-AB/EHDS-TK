@@ -1,4 +1,4 @@
-# GetDiagnosis – Diagnoser - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# GetDiagnosis – Diagnoser - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## GetDiagnosis – Diagnoser
 

@@ -1,10 +1,11 @@
-# SE EHDS Organization – Organisationsenhet - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# SE EHDS Organization – Organisationsenhet - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## Resursprofil: SE EHDS Organization – Organisationsenhet 
 
 **Användningar:**
 
-* Referera till denna Profil: [SE EHDS AuditEvent – Läsning av åtkomstloggar (GetAccessLogForPatient)](StructureDefinition-SEEHDSAuditEventReadAccessLog.md), [SE EHDS CarePlan – Vårdplan (GetCarePlans)](StructureDefinition-SEEHDSCarePlan.md), [SE EHDS Composition – Strukturerad journalanteckning från DocBook (GetCareDocumentation)](StructureDefinition-SEEHDSCompositionCareDocumentation.md), [SE EHDS DiagnosticReport – Bilddiagnostiskt utlåtande (GetImagingOutcome)](StructureDefinition-SEEHDSDiagnosticReportImaging.md)... Show 7 more, [SE EHDS DiagnosticReport – Provsvar (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSDiagnosticReportLab.md), [SE EHDS DiagnosticReport – Konsultationssvar (GetReferralOutcome)](StructureDefinition-SEEHDSDiagnosticReportReferral.md), [SE EHDS Encounter – Vårdkontakter (GetCareContacts)](StructureDefinition-SEEHDSEncounter.md), [SE EHDS Immunization – Vaccinationer (GetVaccinationHistory)](StructureDefinition-SEEHDSImmunization.md), [SE EHDS PractitionerRole – Hälso- och sjukvårdspersonal i uppdrag](StructureDefinition-SEEHDSPractitionerRole.md), [SE EHDS Provenance](StructureDefinition-SEEHDSProvenance.md) and [SE EHDS Task – Remisstatus (GetRequestActivities)](StructureDefinition-SEEHDSTask.md)
+* Använd denna Profil: [SE EHDS Bundle – Provsvarsdokument (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSBundleLab.md)
+* Referera till denna Profil: [SE EHDS AuditEvent – Läsning av åtkomstloggar (GetAccessLogForPatient)](StructureDefinition-SEEHDSAuditEventReadAccessLog.md), [SE EHDS CarePlan – Vårdplan (GetCarePlans)](StructureDefinition-SEEHDSCarePlan.md), [SE EHDS Composition – Strukturerad journalanteckning från DocBook (GetCareDocumentation)](StructureDefinition-SEEHDSCompositionCareDocumentation.md), [SE EHDS Composition – Provsvarsdokument (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSCompositionLab.md)... Show 10 more, [SE EHDS DiagnosticReport – Bilddiagnostiskt utlåtande (GetImagingOutcome)](StructureDefinition-SEEHDSDiagnosticReportImaging.md), [SE EHDS DiagnosticReport – Provsvar (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSDiagnosticReportLab.md), [SE EHDS DiagnosticReport – Konsultationssvar (GetReferralOutcome)](StructureDefinition-SEEHDSDiagnosticReportReferral.md), [SE EHDS DocumentReference – Provsvarsdokument (MHD)](StructureDefinition-SEEHDSDocumentReferenceLab.md), [SE EHDS Encounter – Vårdkontakter (GetCareContacts)](StructureDefinition-SEEHDSEncounter.md), [SE EHDS Immunization – Vaccinationer (GetVaccinationHistory)](StructureDefinition-SEEHDSImmunization.md), [SE EHDS Observation – Laboratoriesvar (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSObservationLab.md), [SE EHDS PractitionerRole – Hälso- och sjukvårdspersonal i uppdrag](StructureDefinition-SEEHDSPractitionerRole.md), [SE EHDS Provenance](StructureDefinition-SEEHDSProvenance.md) and [SE EHDS Task – Remisstatus (GetRequestActivities)](StructureDefinition-SEEHDSTask.md)
 
 Du kan också kontrollera [användningar i FHIR IG-statistiken](https://packages2.fhir.org/xig/resource/inera.ehds.ehds-tk|current/StructureDefinition/StructureDefinition-SEEHDSOrganization.json)
 
@@ -22,13 +23,13 @@ Du kan också kontrollera [användningar i FHIR IG-statistiken](https://packages
 
 #### Begränsningar
 
-Denna struktur är härledd från [OrganizationEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-organization-eu-core.html) 
+Denna struktur är härledd från [OrganizationEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-organization-eu-core.html) 
 
 #### Terminologibindningar
 
 #### Begränsningar
 
-Denna struktur är härledd från [OrganizationEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-organization-eu-core.html) 
+Denna struktur är härledd från [OrganizationEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-organization-eu-core.html) 
 
  **Vy med nyckelelement** 
 
@@ -38,7 +39,7 @@ Denna struktur är härledd från [OrganizationEuCore](http://hl7.eu/fhir/base/2
 
  **Differentialvy** 
 
-Denna struktur är härledd från [OrganizationEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-organization-eu-core.html) 
+Denna struktur är härledd från [OrganizationEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-organization-eu-core.html) 
 
  **ÖgonblicksbildsvyView** 
 
@@ -46,7 +47,7 @@ Denna struktur är härledd från [OrganizationEuCore](http://hl7.eu/fhir/base/2
 
 #### Begränsningar
 
-Denna struktur är härledd från [OrganizationEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-organization-eu-core.html) 
+Denna struktur är härledd från [OrganizationEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-organization-eu-core.html) 
 
  
 
@@ -60,16 +61,12 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSOrganizat
 {
   "resourceType" : "StructureDefinition",
   "id" : "SEEHDSOrganization",
-  "extension" : [{
-    "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-imposeProfile",
-    "valueCanonical" : "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips"
-  }],
   "url" : "https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSOrganization",
-  "version" : "0.12.0",
+  "version" : "0.13.0",
   "name" : "SEEHDSOrganization",
   "title" : "SE EHDS Organization – Organisationsenhet",
   "status" : "draft",
-  "date" : "2026-11-18T20:53:46+00:00",
+  "date" : "2026-12-10T10:47:20+00:00",
   "publisher" : "Inera AB",
   "contact" : [{
     "name" : "Inera AB",
@@ -110,14 +107,10 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSOrganizat
   "kind" : "resource",
   "abstract" : false,
   "type" : "Organization",
-  "baseDefinition" : "http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core",
+  "baseDefinition" : "http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core|2.0.1",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
-      "id" : "Organization",
-      "path" : "Organization"
-    },
-    {
       "id" : "Organization.identifier",
       "path" : "Organization.identifier",
       "slicing" : {

@@ -1,0 +1,313 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="sv" xmlns="http://www.w3.org/1999/xhtml" lang="sv" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Exempel: provsvar som dokument (GetLaboratoryOrderOutcome 4.2) - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<link href="assets/css/inera.css" rel="stylesheet"/>
+<link rel="icon" type="image/png" href="assets/images/inera-thumbnail.png"/>
+<link rel="shortcut icon" href="assets/images/inera-thumbnail.png"/>
+
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"29.180"}
+    h3,h4,h5,h6{--heading-prefix:"29.180"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <div id="inera-nav">
+  <a id="inera-logo" data-no-external="true" href="https://www.inera.se">
+    <img height="50" alt="Inera" src="assets/images/inera-logo-header.svg"/>
+  </a>
+</div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Inera EHDS Tjänstekontrakt – FHIR Implementation Guide</span>
+            <br/>
+            <span style="display:inline-block;">0.13.0 - ci-build
+
+
+
+  <img alt="Sweden flagga" src="../assets/images/swe.svg" height="16" title="Sweden"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <ul class="nav navbar-nav">
+  <li><a href="index.html">Hem</a></li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Bakgrund<b class="caret"> </b></a>
+    <ul class="dropdown-menu">
+      <li><a href="workflow.html">Workflow</a></li>
+      <li><a href="logical-models.html">Logiska modeller</a></li>
+    </ul>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Mappningar<b class="caret"> </b></a>
+    <ul class="dropdown-menu">
+      <li><a href="mappings.html">Översikt</a></li>
+      <li><a href="contract-versions.html">Tjänstekontraktsversioner</a></li>
+      <li role="separator" class="divider"></li>
+      <li class="dropdown-header">Patientöversikt</li>
+      <li><a href="mapping-getdiagnosis.html">GetDiagnosis – Diagnoser</a></li>
+      <li><a href="mapping-getalertinformation.html">GetAlertInformation – Uppmärksamhet</a></li>
+      <li><a href="mapping-getmedicationhistory.html">GetMedicationHistory – Läkemedel</a></li>
+      <li><a href="mapping-getvaccinationhistory.html">GetVaccinationHistory – Vaccinationer</a></li>
+      <li><a href="mapping-getfunctionalstatus.html">GetFunctionalStatus – Funktionstillstånd</a></li>
+      <li><a href="mapping-getmaternitymedicalhistory.html">GetMaternityMedicalHistory – Mödravård</a></li>
+      <li><a href="mapping-getcareplans.html">GetCarePlans – Vårdplan</a></li>
+      <li><a href="mapping-getcarecontacts.html">GetCareContacts – Vårdkontakter</a></li>
+      <li><a href="mapping-getcaredocumentation.html">GetCareDocumentation – Anteckningar</a></li>
+      <li><a href="guidance-docbook-narrative.html">&#160;&#160;&#8627; DocBook-mappning</a></li>
+      <li role="separator" class="divider"></li>
+      <li class="dropdown-header">Laboratorie och diagnostik</li>
+      <li><a href="mapping-getlaboratoryorderoutcome.html">GetLaboratoryOrderOutcome – Provsvar</a></li>
+      <li role="separator" class="divider"></li>
+      <li class="dropdown-header">Bilddiagnostik</li>
+      <li><a href="mapping-getimagingoutcome.html">GetImagingOutcome – Bilddiagnostik</a></li>
+      <li role="separator" class="divider"></li>
+      <li class="dropdown-header">Remiss och process</li>
+      <li><a href="mapping-getreferraloutcome.html">GetReferralOutcome – Remisser</a></li>
+      <li><a href="mapping-getrequestactivities.html">GetRequestActivities – Remisstatus</a></li>
+      <li role="separator" class="divider"></li>
+      <li class="dropdown-header">Tillväxtkurva barn</li>
+      <li><a href="mapping-getobservations.html">GetObservations – Tillväxtkurva</a></li>
+      <li role="separator" class="divider"></li>
+      <li class="dropdown-header">Logg</li>
+      <li><a href="mapping-getaccesslogforpatient.html">Åtkomstloggar och auditloggning</a></li>
+    </ul>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="#" class="dropdown-toggle">FHIR Artifacts<b class="caret"> </b></a>
+    <ul class="dropdown-menu">
+      <li><a href="profiles.html">Profiles</a></li>
+      <li><a href="terminology.html">Terminology</a></li>
+      <li><a href="examples.html">Examples</a></li>
+      <li><a href="artifacts.html">All Artifacts</a></li>
+    </ul>
+  </li>
+  <li><a href="search-parameters.html">Sökparametrar</a></li>
+  <li><a href="downloads.html">Downloads</a></li>
+  <li><a href="mapping-issues.html">Issues &amp; Beslut</a></li>
+  <li><a href="version-history.html">Versionshistorik</a></li>
+</ul>
+
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Sammanfattning av artefakter</b></a></li><li><b>Exempel: provsvar som dokument (GetLaboratoryOrderOutcome 4.2)</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-instance-base -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Inera EHDS Tjänstekontrakt – FHIR Implementation Guide - Lokal utvecklingsbygge (v0.13.0) byggt av FHIR (HL7® FHIR® Standard) Build Tools. Se <a href='https://fhir.inera.se/ig/ehds-tk/history.html'>katalogen över publicerade versioner</a></p><!--EndReleaseHeader-->
+
+
+  
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Berättande innehåll</a>
+  </li>
+
+
+
+  
+    <li>
+      <a href="Bundle-SEEHDSBundleLabExample.xml.html">XML</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="Bundle-SEEHDSBundleLabExample.json.html">JSON</a>
+    </li>
+  
+
+
+
+
+</ul>
+
+
+
+  <a name="root"> </a>
+
+
+
+  <h2 id="root">Exempel Bundle: Exempel: provsvar som dokument (GetLaboratoryOrderOutcome 4.2)</h2>
+
+
+  <p></p>
+
+
+
+
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <div data-fhir="generated"><div style="border: 1px solid maroon; padding: 10px; background-color: #f2faf9; min-height: 160px;"><p><b>Dokumentdetaljer</b></p><p class="res-header-id"/><a name="SEEHDSBundleLabExample"> </a><a name="hcSEEHDSBundleLabExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Språk: sv</p><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSBundleLab.html">SE EHDS Bundle – Provsvarsdokument (GetLaboratoryOrderOutcome)</a></p><p>Final Dokument vid 2026-12-01 09:40:00+0100 av <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e09">Lars Labbläkare at Klinisk kemi, Exempelsjukhuset (urn:oid:1.2.752.29.4.19#SE2321000016-LAB1) (urn:oid:1.2.752.29.4.19#SE2321000016-5678)</a> för <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e01">Tolvan Tolvansson  (inget angivet kön), Födelsedatum: 1912-12-12 ( http://electronichealth.se/identifier/personnummer#191212121212)</a> </p></div></div><hr/><div style="border: 1px solid maroon; padding: 10px; background-color: #f2faf9; min-height: 160px;"><p><b>Document Subject</b></p><p class="res-header-id"/><a name="SEEHDSBundleLabExample/SEEHDSLabPatientInline"> </a><a name="hcSEEHDSBundleLabExample/SEEHDSLabPatientInline"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Språk: sv</p><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSPatient.html">SE EHDS Patient</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Tolvan Tolvansson  (inget angivet kön), Födelsedatum: 1912-12-12 ( http://electronichealth.se/identifier/personnummer#191212121212)</p><hr/></div><hr/><div style="border: 1px solid maroon; padding: 10px; background-color: #f2faf9; min-height: 160px;"><p><b>Dokumentinnehåll</b></p><div><h3>Blodstatus och njurfunktion</h3></div><table><tr><th>Analys</th><th>Resultat</th></tr><tr><td>B-Hemoglobin</td><td>141 g/L</td></tr><tr><td>P-Kreatinin</td><td>118 µmol/L (H)</td></tr></table></div><hr/><h3>Ytterligare resurser inkluderade i dokumentet</h3><a name="urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e03"> </a><a name="DiagnosticReport_SEEHDSDiagnosticReportLabExample"> </a><a name="hcDiagnosticReport_SEEHDSDiagnosticReportLabExample"> </a><hr/><p>Post 2 - fullUrl = urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e03</p><p>Resurs DiagnosticReport:</p><blockquote><p class="res-header-id"/><a name="SEEHDSBundleLabExample/SEEHDSDiagnosticReportLabExample"> </a><a name="hcSEEHDSBundleLabExample/SEEHDSDiagnosticReportLabExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Språk: sv</p><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSDiagnosticReportLab.html">SE EHDS DiagnosticReport – Provsvar (GetLaboratoryOrderOutcome)</a></p></div><h4><span title="Koder:{http://loinc.org 11502-2}">Klinisk kemi</span> (<span title="Koder:{http://terminology.hl7.org/CodeSystem/v2-0074 CH}">Chemistry</span>) </h4><table class="grid"><tr><td>Subjekt</td><td>Tolvan Tolvansson  (inget angivet kön), Födelsedatum: 1912-12-12 ( http://electronichealth.se/identifier/personnummer#191212121212)</td></tr><tr><td>När för</td><td>2026-12-01 07:55:00+0100</td></tr><tr><td>Rapporterad</td><td>2026-12-01 09:40:00+0100</td></tr><tr><td>Utförare</td><td> <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e07">Klinisk kemi, Exempelsjukhuset (urn:oid:1.2.752.29.4.19#SE2321000016-LAB1)</a></td></tr><tr><td>Identifierare</td><td> <code>urn:oid:1.2.752.129.2.1.2.1</code>/LAB-2026-000123</td></tr></table><p><b>Rapportdetaljer</b></p><table class="grid"><tr><td><b>Kod</b></td><td><b>Värde</b></td><td><b>Referensintervall</b></td><td><b>Flaggor</b></td></tr><tr><td><a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e04"><span title="Koder:{http://npu-terminology.org NPU28309}">B-Hemoglobin</span></a></td><td>141 g/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodg/L = 'g/L')</span></td><td>117 g/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodg/L = 'g/L')</span> - 153 g/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodg/L = 'g/L')</span></td><td>Final</td></tr><tr><td><a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e05"><span title="Koder:{http://npu-terminology.org NPU04998}">P-Kreatinin</span></a></td><td>118 µmol/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodumol/L = 'umol/L')</span></td><td>45 µmol/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodumol/L = 'umol/L')</span> - 90 µmol/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodumol/L = 'umol/L')</span></td><td>Final, <span title="Koder:{http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation H}">High</span></td></tr></table></blockquote><a name="urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e04"> </a><a name="Observation_SEEHDSObservationLabHbExample"> </a><a name="hcObservation_SEEHDSObservationLabHbExample"> </a><hr/><p>Post 3 - fullUrl = urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e04</p><p>Resurs Observation:</p><blockquote><p class="res-header-id"/><a name="SEEHDSBundleLabExample/SEEHDSObservationLabHbExample"> </a><a name="hcSEEHDSBundleLabExample/SEEHDSObservationLabHbExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Språk: sv</p><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSObservationLab.html">SE EHDS Observation – Laboratoriesvar (GetLaboratoryOrderOutcome)</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Koder:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}">Laboratory</span></p><p><b>code</b>: <span title="Koder:{http://npu-terminology.org NPU28309}">B-Hemoglobin</span></p><p><b>subject</b>: <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e01">Tolvan Tolvansson  (inget angivet kön), Födelsedatum: 1912-12-12 ( http://electronichealth.se/identifier/personnummer#191212121212)</a></p><p><b>effective</b>: 2026-12-01 07:55:00+0100</p><p><b>performer</b>: <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e07">Klinisk kemi, Exempelsjukhuset (urn:oid:1.2.752.29.4.19#SE2321000016-LAB1)</a></p><p><b>value</b>: 141 g/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodg/L = 'g/L')</span></p><p><b>specimen</b>: <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e06">Specimen: identifier = urn:oid:1.2.752.129.2.1.2.1#PROV-778899; type = Venblod</a></p><h4>ReferenceRanges</h4><table class="grid"><tr><td style="display: none">-</td><td><b>Low</b></td><td><b>High</b></td></tr><tr><td style="display: none">*</td><td>117 g/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodg/L = 'g/L')</span></td><td>153 g/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodg/L = 'g/L')</span></td></tr></table></blockquote><a name="urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e05"> </a><a name="Observation_SEEHDSObservationLabKreaExample"> </a><a name="hcObservation_SEEHDSObservationLabKreaExample"> </a><hr/><p>Post 4 - fullUrl = urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e05</p><p>Resurs Observation:</p><blockquote><p class="res-header-id"/><a name="SEEHDSBundleLabExample/SEEHDSObservationLabKreaExample"> </a><a name="hcSEEHDSBundleLabExample/SEEHDSObservationLabKreaExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Språk: sv</p><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSObservationLab.html">SE EHDS Observation – Laboratoriesvar (GetLaboratoryOrderOutcome)</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Koder:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}">Laboratory</span></p><p><b>code</b>: <span title="Koder:{http://npu-terminology.org NPU04998}">P-Kreatinin</span></p><p><b>subject</b>: <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e01">Tolvan Tolvansson  (inget angivet kön), Födelsedatum: 1912-12-12 ( http://electronichealth.se/identifier/personnummer#191212121212)</a></p><p><b>effective</b>: 2026-12-01 07:55:00+0100</p><p><b>performer</b>: <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e07">Klinisk kemi, Exempelsjukhuset (urn:oid:1.2.752.29.4.19#SE2321000016-LAB1)</a></p><p><b>value</b>: 118 µmol/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodumol/L = 'umol/L')</span></p><p><b>interpretation</b>: <span title="Koder:{http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation H}">High</span></p><p><b>specimen</b>: <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e06">Specimen: identifier = urn:oid:1.2.752.129.2.1.2.1#PROV-778899; type = Venblod</a></p><h4>ReferenceRanges</h4><table class="grid"><tr><td style="display: none">-</td><td><b>Low</b></td><td><b>High</b></td></tr><tr><td style="display: none">*</td><td>45 µmol/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodumol/L = 'umol/L')</span></td><td>90 µmol/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodumol/L = 'umol/L')</span></td></tr></table></blockquote><a name="urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e01"> </a><a name="Patient_SEEHDSLabPatientInline"> </a><a name="hcPatient_SEEHDSLabPatientInline"> </a><hr/><p>Post 5 - fullUrl = urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e01</p><p>Resurs Patient:</p><blockquote><p class="res-header-id"/><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Språk: sv</p><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSPatient.html">SE EHDS Patient</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Tolvan Tolvansson  (inget angivet kön), Födelsedatum: 1912-12-12 ( http://electronichealth.se/identifier/personnummer#191212121212)</p><hr/></blockquote><a name="urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e06"> </a><a name="Specimen_SEEHDSLabSpecimenInline"> </a><a name="hcSpecimen_SEEHDSLabSpecimenInline"> </a><hr/><p>Post 6 - fullUrl = urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e06</p><p>Resurs Specimen:</p><blockquote><p class="res-header-id"/><a name="SEEHDSBundleLabExample/SEEHDSLabSpecimenInline"> </a><a name="hcSEEHDSBundleLabExample/SEEHDSLabSpecimenInline"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Språk: sv</p><p style="margin-bottom: 0px">Profil: <a href="http://hl7.eu/fhir/laboratory/2.1.0/StructureDefinition-Specimen-eu-lab.html">Specimen: Laboratory</a></p></div><p><b>identifier</b>: <code>urn:oid:1.2.752.129.2.1.2.1</code>/PROV-778899</p><p><b>type</b>: <span title="Koder:{http://snomed.info/sct 119297000}">Venblod</span></p><p><b>subject</b>: <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e01">Tolvan Tolvansson  (inget angivet kön), Födelsedatum: 1912-12-12 ( http://electronichealth.se/identifier/personnummer#191212121212)</a></p><h4>Collections</h4><table class="grid"><tr><td style="display: none">-</td><td><b>Collected[x]</b></td></tr><tr><td style="display: none">*</td><td>2026-12-01 07:55:00+0100</td></tr></table></blockquote><a name="urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e07"> </a><a name="Organization_SEEHDSLabOrgUnitInline"> </a><a name="hcOrganization_SEEHDSLabOrgUnitInline"> </a><hr/><p>Post 7 - fullUrl = urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e07</p><p>Resurs Organization:</p><blockquote><p class="res-header-id"/><a name="SEEHDSBundleLabExample/SEEHDSLabOrgUnitInline"> </a><a name="hcSEEHDSBundleLabExample/SEEHDSLabOrgUnitInline"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Språk: sv</p><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSOrganization.html">SE EHDS Organization – Organisationsenhet</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Klinisk kemi, Exempelsjukhuset (urn:oid:1.2.752.29.4.19#SE2321000016-LAB1)</p><hr/></blockquote><a name="urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e08"> </a><a name="Organization_SEEHDSLabCareProviderInline"> </a><a name="hcOrganization_SEEHDSLabCareProviderInline"> </a><hr/><p>Post 8 - fullUrl = urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e08</p><p>Resurs Organization:</p><blockquote><p class="res-header-id"/><a name="SEEHDSBundleLabExample/SEEHDSLabCareProviderInline"> </a><a name="hcSEEHDSBundleLabExample/SEEHDSLabCareProviderInline"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Språk: sv</p><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSOrganization.html">SE EHDS Organization – Organisationsenhet</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Exempelregionen (urn:oid:1.2.752.29.4.19#SE2321000016-15CQ)</p><hr/></blockquote><a name="urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e09"> </a><a name="PractitionerRole_SEEHDSLabSignerInline"> </a><a name="hcPractitionerRole_SEEHDSLabSignerInline"> </a><hr/><p>Post 9 - fullUrl = urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e09</p><p>Resurs PractitionerRole:</p><blockquote><p class="res-header-id"/><a name="SEEHDSBundleLabExample/SEEHDSLabSignerInline"> </a><a name="hcSEEHDSBundleLabExample/SEEHDSLabSignerInline"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Språk: sv</p><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSPractitionerRole.html">SE EHDS PractitionerRole – Hälso- och sjukvårdspersonal i uppdrag</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Lars Labbläkare at Klinisk kemi, Exempelsjukhuset (urn:oid:1.2.752.29.4.19#SE2321000016-LAB1) (urn:oid:1.2.752.29.4.19#SE2321000016-5678)</p><hr/><table class="grid" data-fhir="generated"><tr><td style="background-color: #f3f5da" title="The practitioner who is able to provide the services in this role">Practitioner:</td><td colspan="3">Lars Labbläkare</td></tr><tr><td style="background-color: #f3f5da" title="The organization where the practitioner performs the roles">Organization:</td><td colspan="3"><a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e07">Klinisk kemi, Exempelsjukhuset (urn:oid:1.2.752.29.4.19#SE2321000016-LAB1)</a></td></tr></table></blockquote></div>
+
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.inera.se">Inera AB</a>.  
+          Paket inera.ehds.ehds-tk#0.13.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Genererad 
+  <span title="2026-12-10 10:47:00 +0000">
+    2026-12-10
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Länkar: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Innehållsförteckning</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-rapport</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

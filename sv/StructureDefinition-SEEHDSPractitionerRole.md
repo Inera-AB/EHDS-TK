@@ -1,10 +1,11 @@
-# SE EHDS PractitionerRole – Hälso- och sjukvårdspersonal i uppdrag - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# SE EHDS PractitionerRole – Hälso- och sjukvårdspersonal i uppdrag - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## Resursprofil: SE EHDS PractitionerRole – Hälso- och sjukvårdspersonal i uppdrag 
 
 **Användningar:**
 
-* Referera till denna Profil: [SE EHDS AllergyIntolerance – Allergi/överkänslighet (GetAlertInformation)](StructureDefinition-SEEHDSAllergyIntolerance.md), [SE EHDS AuditEvent – Läsning av åtkomstloggar (GetAccessLogForPatient)](StructureDefinition-SEEHDSAuditEventReadAccessLog.md), [SE EHDS CarePlan – Vårdplan (GetCarePlans)](StructureDefinition-SEEHDSCarePlan.md), [SE EHDS Composition – Strukturerad journalanteckning från DocBook (GetCareDocumentation)](StructureDefinition-SEEHDSCompositionCareDocumentation.md)... Show 15 more, [SE EHDS Condition – Diagnos (GetDiagnosis)](StructureDefinition-SEEHDSConditionDiagnosis.md), [SE EHDS Condition – Funktionstillstånd och ADL (GetFunctionalStatus)](StructureDefinition-SEEHDSConditionFunctional.md), [SE EHDS DiagnosticReport – Bilddiagnostiskt utlåtande (GetImagingOutcome)](StructureDefinition-SEEHDSDiagnosticReportImaging.md), [SE EHDS DiagnosticReport – Provsvar (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSDiagnosticReportLab.md), [SE EHDS DiagnosticReport – Konsultationssvar (GetReferralOutcome)](StructureDefinition-SEEHDSDiagnosticReportReferral.md), [SE EHDS DocumentReference – Anteckningar (GetCareDocumentation)](StructureDefinition-SEEHDSDocumentReference.md), [SE EHDS Encounter – Vårdkontakter (GetCareContacts)](StructureDefinition-SEEHDSEncounter.md), [SE EHDS Flag – Uppmärksamhetsinformation (GetAlertInformation)](StructureDefinition-SEEHDSFlag.md), [SE EHDS ImagingStudy – Bilddiagnostik (GetImagingOutcome)](StructureDefinition-SEEHDSImagingStudy.md), [SE EHDS Immunization – Vaccinationer (GetVaccinationHistory)](StructureDefinition-SEEHDSImmunization.md), [SE EHDS MedicationStatement – Läkemedel (GetMedicationHistory)](StructureDefinition-SEEHDSMedicationStatement.md), [SE EHDS Provenance](StructureDefinition-SEEHDSProvenance.md), [SE EHDS ServiceRequest – Konsultationsremiss (GetReferralOutcome)](StructureDefinition-SEEHDSServiceRequestReferral.md), [SE EHDS Task – Remisstatus (GetRequestActivities)](StructureDefinition-SEEHDSTask.md) and [Juridisk äkthetsintygsgivare för uppmärksamhetssignal](StructureDefinition-alert-asserter.md)
+* Använd denna Profil: [SE EHDS Bundle – Provsvarsdokument (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSBundleLab.md)
+* Referera till denna Profil: [SE EHDS AllergyIntolerance – Allergi/överkänslighet (GetAlertInformation)](StructureDefinition-SEEHDSAllergyIntolerance.md), [SE EHDS AuditEvent – Läsning av åtkomstloggar (GetAccessLogForPatient)](StructureDefinition-SEEHDSAuditEventReadAccessLog.md), [SE EHDS CarePlan – Vårdplan (GetCarePlans)](StructureDefinition-SEEHDSCarePlan.md), [SE EHDS Composition – Strukturerad journalanteckning från DocBook (GetCareDocumentation)](StructureDefinition-SEEHDSCompositionCareDocumentation.md)... Show 18 more, [SE EHDS Composition – Provsvarsdokument (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSCompositionLab.md), [SE EHDS Condition – Diagnos (GetDiagnosis)](StructureDefinition-SEEHDSConditionDiagnosis.md), [SE EHDS Condition – Funktionstillstånd och ADL (GetFunctionalStatus)](StructureDefinition-SEEHDSConditionFunctional.md), [SE EHDS DiagnosticReport – Bilddiagnostiskt utlåtande (GetImagingOutcome)](StructureDefinition-SEEHDSDiagnosticReportImaging.md), [SE EHDS DiagnosticReport – Provsvar (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSDiagnosticReportLab.md), [SE EHDS DiagnosticReport – Konsultationssvar (GetReferralOutcome)](StructureDefinition-SEEHDSDiagnosticReportReferral.md), [SE EHDS DocumentReference – Anteckningar (GetCareDocumentation)](StructureDefinition-SEEHDSDocumentReference.md), [SE EHDS DocumentReference – Provsvarsdokument (MHD)](StructureDefinition-SEEHDSDocumentReferenceLab.md), [SE EHDS Encounter – Vårdkontakter (GetCareContacts)](StructureDefinition-SEEHDSEncounter.md), [SE EHDS Flag – Uppmärksamhetsinformation (GetAlertInformation)](StructureDefinition-SEEHDSFlag.md), [SE EHDS ImagingStudy – Bilddiagnostik (GetImagingOutcome)](StructureDefinition-SEEHDSImagingStudy.md), [SE EHDS Immunization – Vaccinationer (GetVaccinationHistory)](StructureDefinition-SEEHDSImmunization.md), [SE EHDS MedicationStatement – Läkemedel (GetMedicationHistory)](StructureDefinition-SEEHDSMedicationStatement.md), [SE EHDS Observation – Laboratoriesvar (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSObservationLab.md), [SE EHDS Provenance](StructureDefinition-SEEHDSProvenance.md), [SE EHDS ServiceRequest – Konsultationsremiss (GetReferralOutcome)](StructureDefinition-SEEHDSServiceRequestReferral.md), [SE EHDS Task – Remisstatus (GetRequestActivities)](StructureDefinition-SEEHDSTask.md) and [Juridisk äkthetsintygsgivare för uppmärksamhetssignal](StructureDefinition-alert-asserter.md)
 
 Du kan också kontrollera [användningar i FHIR IG-statistiken](https://packages2.fhir.org/xig/resource/inera.ehds.ehds-tk|current/StructureDefinition/StructureDefinition-SEEHDSPractitionerRole.json)
 
@@ -22,13 +23,13 @@ Du kan också kontrollera [användningar i FHIR IG-statistiken](https://packages
 
 #### Begränsningar
 
-Denna struktur är härledd från [PractitionerRoleEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-practitionerRole-eu-core.html) 
+Denna struktur är härledd från [PractitionerRoleEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-practitionerRole-eu-core.html) 
 
 #### Terminologibindningar
 
 #### Begränsningar
 
-Denna struktur är härledd från [PractitionerRoleEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-practitionerRole-eu-core.html) 
+Denna struktur är härledd från [PractitionerRoleEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-practitionerRole-eu-core.html) 
 
  **Vy med nyckelelement** 
 
@@ -38,7 +39,7 @@ Denna struktur är härledd från [PractitionerRoleEuCore](http://hl7.eu/fhir/ba
 
  **Differentialvy** 
 
-Denna struktur är härledd från [PractitionerRoleEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-practitionerRole-eu-core.html) 
+Denna struktur är härledd från [PractitionerRoleEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-practitionerRole-eu-core.html) 
 
  **ÖgonblicksbildsvyView** 
 
@@ -46,7 +47,7 @@ Denna struktur är härledd från [PractitionerRoleEuCore](http://hl7.eu/fhir/ba
 
 #### Begränsningar
 
-Denna struktur är härledd från [PractitionerRoleEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-practitionerRole-eu-core.html) 
+Denna struktur är härledd från [PractitionerRoleEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-practitionerRole-eu-core.html) 
 
  
 
@@ -60,16 +61,12 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSPractitio
 {
   "resourceType" : "StructureDefinition",
   "id" : "SEEHDSPractitionerRole",
-  "extension" : [{
-    "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-imposeProfile",
-    "valueCanonical" : "http://hl7.org/fhir/uv/ips/StructureDefinition/PractitionerRole-uv-ips"
-  }],
   "url" : "https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSPractitionerRole",
-  "version" : "0.12.0",
+  "version" : "0.13.0",
   "name" : "SEEHDSPractitionerRole",
   "title" : "SE EHDS PractitionerRole – Hälso- och sjukvårdspersonal i uppdrag",
   "status" : "draft",
-  "date" : "2026-11-18T20:53:46+00:00",
+  "date" : "2026-12-10T10:47:20+00:00",
   "publisher" : "Inera AB",
   "contact" : [{
     "name" : "Inera AB",
@@ -110,14 +107,10 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSPractitio
   "kind" : "resource",
   "abstract" : false,
   "type" : "PractitionerRole",
-  "baseDefinition" : "http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core",
+  "baseDefinition" : "http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core|2.0.1",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
-      "id" : "PractitionerRole",
-      "path" : "PractitionerRole"
-    },
-    {
       "id" : "PractitionerRole.identifier",
       "path" : "PractitionerRole.identifier",
       "slicing" : {

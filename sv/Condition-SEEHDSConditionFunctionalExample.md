@@ -1,4 +1,4 @@
-# Exempel: PADL-bedömning från GetFunctionalStatus - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# Exempel: PADL-bedömning från GetFunctionalStatus - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## Exempel Condition: Exempel: PADL-bedömning från GetFunctionalStatus
 

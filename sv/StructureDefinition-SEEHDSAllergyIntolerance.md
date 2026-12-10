@@ -1,4 +1,4 @@
-# SE EHDS AllergyIntolerance – Allergi/överkänslighet (GetAlertInformation) - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# SE EHDS AllergyIntolerance – Allergi/överkänslighet (GetAlertInformation) - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## Resursprofil: SE EHDS AllergyIntolerance – Allergi/överkänslighet (GetAlertInformation) 
 
@@ -23,13 +23,13 @@ Du kan också kontrollera [användningar i FHIR IG-statistiken](https://packages
 
 #### Begränsningar
 
-Denna struktur är härledd från [AllergyIntoleranceEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-allergyIntolerance-eu-core.html) 
+Denna struktur är härledd från [AllergyIntoleranceEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-allergyIntolerance-eu-core.html) 
 
 #### Terminologibindningar
 
 #### Begränsningar
 
-Denna struktur är härledd från [AllergyIntoleranceEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-allergyIntolerance-eu-core.html) 
+Denna struktur är härledd från [AllergyIntoleranceEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-allergyIntolerance-eu-core.html) 
 
  **Vy med nyckelelement** 
 
@@ -39,7 +39,7 @@ Denna struktur är härledd från [AllergyIntoleranceEuCore](http://hl7.eu/fhir/
 
  **Differentialvy** 
 
-Denna struktur är härledd från [AllergyIntoleranceEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-allergyIntolerance-eu-core.html) 
+Denna struktur är härledd från [AllergyIntoleranceEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-allergyIntolerance-eu-core.html) 
 
  **ÖgonblicksbildsvyView** 
 
@@ -47,7 +47,7 @@ Denna struktur är härledd från [AllergyIntoleranceEuCore](http://hl7.eu/fhir/
 
 #### Begränsningar
 
-Denna struktur är härledd från [AllergyIntoleranceEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-allergyIntolerance-eu-core.html) 
+Denna struktur är härledd från [AllergyIntoleranceEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-allergyIntolerance-eu-core.html) 
 
  
 
@@ -62,11 +62,11 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSAllergyIn
   "resourceType" : "StructureDefinition",
   "id" : "SEEHDSAllergyIntolerance",
   "url" : "https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSAllergyIntolerance",
-  "version" : "0.12.0",
+  "version" : "0.13.0",
   "name" : "SEEHDSAllergyIntolerance",
   "title" : "SE EHDS AllergyIntolerance – Allergi/överkänslighet (GetAlertInformation)",
   "status" : "draft",
-  "date" : "2026-11-18T20:53:46+00:00",
+  "date" : "2026-12-10T10:47:20+00:00",
   "publisher" : "Inera AB",
   "contact" : [{
     "name" : "Inera AB",
@@ -102,7 +102,7 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSAllergyIn
   "kind" : "resource",
   "abstract" : false,
   "type" : "AllergyIntolerance",
-  "baseDefinition" : "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core",
+  "baseDefinition" : "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core|2.0.1",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{

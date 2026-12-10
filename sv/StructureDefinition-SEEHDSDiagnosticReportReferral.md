@@ -1,4 +1,4 @@
-# SE EHDS DiagnosticReport – Konsultationssvar (GetReferralOutcome) - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# SE EHDS DiagnosticReport – Konsultationssvar (GetReferralOutcome) - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## Resursprofil: SE EHDS DiagnosticReport – Konsultationssvar (GetReferralOutcome) 
 
@@ -23,13 +23,13 @@ Du kan också kontrollera [användningar i FHIR IG-statistiken](https://packages
 
 #### Begränsningar
 
-Denna struktur är härledd från [DiagnosticReportEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-diagnosticReport-eu-core.html) 
+Denna struktur är härledd från [DiagnosticReportEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-diagnosticReport-eu-core.html) 
 
 #### Terminologibindningar
 
 #### Begränsningar
 
-Denna struktur är härledd från [DiagnosticReportEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-diagnosticReport-eu-core.html) 
+Denna struktur är härledd från [DiagnosticReportEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-diagnosticReport-eu-core.html) 
 
  **Vy med nyckelelement** 
 
@@ -39,7 +39,7 @@ Denna struktur är härledd från [DiagnosticReportEuCore](http://hl7.eu/fhir/ba
 
  **Differentialvy** 
 
-Denna struktur är härledd från [DiagnosticReportEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-diagnosticReport-eu-core.html) 
+Denna struktur är härledd från [DiagnosticReportEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-diagnosticReport-eu-core.html) 
 
  **ÖgonblicksbildsvyView** 
 
@@ -47,7 +47,7 @@ Denna struktur är härledd från [DiagnosticReportEuCore](http://hl7.eu/fhir/ba
 
 #### Begränsningar
 
-Denna struktur är härledd från [DiagnosticReportEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-diagnosticReport-eu-core.html) 
+Denna struktur är härledd från [DiagnosticReportEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-diagnosticReport-eu-core.html) 
 
  
 
@@ -62,11 +62,11 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSDiagnosti
   "resourceType" : "StructureDefinition",
   "id" : "SEEHDSDiagnosticReportReferral",
   "url" : "https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSDiagnosticReportReferral",
-  "version" : "0.12.0",
+  "version" : "0.13.0",
   "name" : "SEEHDSDiagnosticReportReferral",
   "title" : "SE EHDS DiagnosticReport – Konsultationssvar (GetReferralOutcome)",
   "status" : "draft",
-  "date" : "2026-11-18T20:53:46+00:00",
+  "date" : "2026-12-10T10:47:20+00:00",
   "publisher" : "Inera AB",
   "contact" : [{
     "name" : "Inera AB",
@@ -107,7 +107,7 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSDiagnosti
   "kind" : "resource",
   "abstract" : false,
   "type" : "DiagnosticReport",
-  "baseDefinition" : "http://hl7.eu/fhir/base/StructureDefinition/diagnosticReport-eu-core",
+  "baseDefinition" : "http://hl7.eu/fhir/base/StructureDefinition/diagnosticReport-eu-core|2.0.1",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{

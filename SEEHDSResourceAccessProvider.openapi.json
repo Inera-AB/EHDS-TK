@@ -2,12 +2,12 @@
   "openapi": "3.0.2",
   "info": {
     "title": "SE EHDS Resource Access Provider",
-    "description": "Krav på ett FHIR-API som tillhandahåller data från RIVTA-tjänstekontrakten enligt denna IG.\nBygger på EURIDICE (EU Health Data API) Resource Access Provider och anger vilka profiler i\ndenna IG som resurserna ska följa.",
+    "description": "Krav på ett FHIR-API som tillhandahåller data från RIVTA-tjänstekontrakten enligt denna IG.\nBygger på EURIDICE (EU Health Data API) Resource Access Provider och anger vilka profiler i\ndenna IG som resurserna ska följa.\n\nProvsvar (GetLaboratoryOrderOutcome) är i EURIDICE i första hand dokument, se\nSEEHDSDocumentAccessProvider. DiagnosticReport, Observation och Specimen för provsvar\nfinns här som komplement, så att enskilda analyser kan sökas.",
     "license": {
       "name": "Creative Commons Zero v1.0 Universal",
       "url": "http://spdx.org/licenses/CC0-1.0.html"
     },
-    "version": "0.12.0",
+    "version": "0.13.0",
     "contact": {
       "name": "Inera AB",
       "url": "https://www.inera.se"

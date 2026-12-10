@@ -10,11 +10,11 @@
   "id" : "inera.ehds.ehds-tk",
   "language" : "sv",
   "url" : "https://fhir.inera.se/ig/ehds-tk/ImplementationGuide/inera.ehds.ehds-tk",
-  "version" : "0.12.0",
+  "version" : "0.13.0",
   "name" : "SEEHDSTK",
   "title" : "Inera EHDS Tjänstekontrakt – FHIR Implementation Guide",
   "status" : "draft",
-  "date" : "2026-11-18T20:53:46+00:00",
+  "date" : "2026-12-10T10:47:20+00:00",
   "publisher" : "Inera AB",
   "contact" : [{
     "name" : "Inera AB",
@@ -54,7 +54,25 @@
     "id" : "hl7_fhir_eu_base",
     "uri" : "http://hl7.eu/fhir/base/ImplementationGuide/hl7.fhir.eu.base",
     "packageId" : "hl7.fhir.eu.base",
-    "version" : "2.0.0-ballot"
+    "version" : "2.0.1"
+  },
+  {
+    "id" : "hl7_fhir_eu_laboratory",
+    "uri" : "http://hl7.eu/fhir/laboratory/ImplementationGuide/hl7.fhir.eu.laboratory",
+    "packageId" : "hl7.fhir.eu.laboratory",
+    "version" : "2.1.0"
+  },
+  {
+    "id" : "hl7_fhir_uv_xver_r5_r4",
+    "uri" : "http://hl7.org/fhir/uv/xver/ImplementationGuide/hl7.fhir.uv.xver-r5.r4",
+    "packageId" : "hl7.fhir.uv.xver-r5.r4",
+    "version" : "0.1.0"
+  },
+  {
+    "id" : "ihe_iti_mhd",
+    "uri" : "https://profiles.ihe.net/ITI/MHD/ImplementationGuide/ihe.iti.mhd",
+    "packageId" : "ihe.iti.mhd",
+    "version" : "4.2.5"
   },
   {
     "id" : "hl7_fhir_uv_extensions_r4",
@@ -823,6 +841,22 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "DocumentReference"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "DocumentReference-SEEHDSDocumentReferenceLabExample.html"
+      }],
+      "reference" : {
+        "reference" : "DocumentReference/SEEHDSDocumentReferenceLabExample"
+      },
+      "name" : "Exempel: metadata för provsvarsdokumentet (MHD)",
+      "description" : "DocumentReference som ITI-67 returnerar för provsvaret i SEEHDSBundleLabExample. Dokumentet hämtas från content.attachment.url med ITI-68.",
+      "exampleCanonical" : "https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSDocumentReferenceLab"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Condition"
       },
       {
@@ -859,6 +893,22 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Provenance-SEEHDSProvenanceLabExample.html"
+      }],
+      "reference" : {
+        "reference" : "Provenance/SEEHDSProvenanceLabExample"
+      },
+      "name" : "Exempel: Provenance för provsvarsdokumentet",
+      "description" : "Informationsägarskap för provsvaret. Provenance ligger i metadataskiktet och returneras med DocumentReference via _revinclude=Provenance:target, inte inuti dokumentet.",
+      "exampleCanonical" : "https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSProvenance"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Provenance"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Provenance-SEEHDSProvenanceExample.html"
       }],
       "reference" : {
@@ -867,6 +917,22 @@
       "name" : "Exempel: Provenance med custodian och author",
       "description" : "Visar hur de två agenterna anges så att validering kan avgöra vilken agent som är vilken: vårdgivaren som custodian, och personen som author för vårdenhetens räkning (onBehalfOf).",
       "exampleCanonical" : "https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSProvenance"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Bundle-SEEHDSBundleLabExample.html"
+      }],
+      "reference" : {
+        "reference" : "Bundle/SEEHDSBundleLabExample"
+      },
+      "name" : "Exempel: provsvar som dokument (GetLaboratoryOrderOutcome 4.2)",
+      "description" : "Ett provsvar med två analyser i klinisk kemi, signerat av ansvarig läkare. Visar Composition, DiagnosticReport, Observation, Specimen, Patient, Organization och PractitionerRole i ett dokument. Provenance ligger utanför dokumentet, se SEEHDSProvenanceLabExample.",
+      "exampleCanonical" : "https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSBundleLab"
     },
     {
       "extension" : [{
@@ -2715,6 +2781,22 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-SEEHDSBundleLab.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/SEEHDSBundleLab"
+      },
+      "name" : "SE EHDS Bundle – Provsvarsdokument (GetLaboratoryOrderOutcome)",
+      "description" : "Ett provsvar som FHIR-dokument (Bundle av typen document), ett per `laboratoryOrderOutcome` i\nGetLaboratoryOrderOutcome (v4.2, 4.1 och 3.1). Ärver HL7 Europe Laboratory Report (Bundle-eu-lab),\nsom EURIDICE anger som innehålls-IG för provsvar i dokumentspåret (MHD).\n\nDokumentet hämtas med MHD ITI-68 via [SEEHDSDocumentReferenceLab](StructureDefinition-SEEHDSDocumentReferenceLab.html),\nse [SEEHDSDocumentAccessProvider](CapabilityStatement-SEEHDSDocumentAccessProvider.html).",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "StructureDefinition-SEEHDSCarePlan.html"
       }],
       "reference" : {
@@ -2722,6 +2804,22 @@
       },
       "name" : "SE EHDS CarePlan – Vårdplan (GetCarePlans)",
       "description" : "Profil för vård- och omsorgsplaner mappat från RIVTA-tjänstekontraktet GetCarePlans (clinicalprocess:logistics:logistics v2.0). Täcker NPÖ 2.0 och 1177 Journal 2.0.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-SEEHDSCompositionLab.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/SEEHDSCompositionLab"
+      },
+      "name" : "SE EHDS Composition – Provsvarsdokument (GetLaboratoryOrderOutcome)",
+      "description" : "Composition för ett provsvar som dokument, ett per `laboratoryOrderOutcome` i\nGetLaboratoryOrderOutcome (v4.2, 4.1 och 3.1). Ärver HL7 Europe Laboratory Report\n(Composition-eu-lab) och är första posten i [SEEHDSBundleLab](StructureDefinition-SEEHDSBundleLab.html).\n\nSigneringen (`header.signature` i 4.2 och 4.1, `legalAuthenticator` i 3.1) anges i\n`attester[legalAuthenticator]`, som är dokumentets standardelement för juridisk signering.",
       "exampleBoolean" : false
     },
     {
@@ -2833,7 +2931,23 @@
         "reference" : "StructureDefinition/SEEHDSDiagnosticReportLab"
       },
       "name" : "SE EHDS DiagnosticReport – Provsvar (GetLaboratoryOrderOutcome)",
-      "description" : "Profil för laboratorieresultat mappat från RIVTA-tjänstekontraktet GetLaboratoryOrderOutcome (clinicalprocess:healthcond:actoutcome v4.2). Täcker NPÖ v4.2 och 1177 Journal v4.2.",
+      "description" : "Profil för laboratorieresultat mappat från RIVTA-tjänstekontraktet GetLaboratoryOrderOutcome\n(clinicalprocess:healthcond:actoutcome v4.2, 4.1 och 3.1).\n\nÄrver HL7 Europe Laboratory Report (DiagnosticReport-eu-lab), som är innehålls-IG för provsvar\ni EURIDICE. Ett provsvar är ett dokument ([SEEHDSBundleLab](StructureDefinition-SEEHDSBundleLab.html))\noch DiagnosticReport pekar alltid på dokumentets Composition. Samma DiagnosticReport kan också\nhämtas som resurs, se [Dokumentspåret](mapping-getlaboratoryorderoutcome.html#dokumentsparet).",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CapabilityStatement"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CapabilityStatement-SEEHDSDocumentAccessProvider.html"
+      }],
+      "reference" : {
+        "reference" : "CapabilityStatement/SEEHDSDocumentAccessProvider"
+      },
+      "name" : "SE EHDS Document Access Provider",
+      "description" : "Krav på ett FHIR-API som tillhandahåller dokument från RIVTA-tjänstekontrakten enligt denna IG,\ni EURIDICE:s dokumentspår (IHE MHD). Bygger på EURIDICE (EU Health Data API) Document Access Provider.\n\nGäller i dag provsvar (GetLaboratoryOrderOutcome): ett dokument per `laboratoryOrderOutcome`, som\nsöks via DocumentReference (ITI-67) och hämtas som Bundle (ITI-68). Samma provsvar kan också\nhämtas som resurser enligt SEEHDSResourceAccessProvider.",
       "exampleBoolean" : false
     },
     {
@@ -2850,6 +2964,22 @@
       },
       "name" : "SE EHDS DocumentReference – Anteckningar (GetCareDocumentation)",
       "description" : "Profil för vårdanteckningar mappat från RIVTA-tjänstekontraktet GetCareDocumentation\n(clinicalprocess:healthcond:description v3.0). Täcker NPÖ 3.0 och 1177 Journal 3.0.\n\nAnvänder JoL-header v2.2 (ej PatientSummaryHeader): accessControlHeader för PDL,\nrecord för journaluppgift-metadata, author för dokumentationsansvarig,\nsignature för signeringsinformation.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-SEEHDSDocumentReferenceLab.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/SEEHDSDocumentReferenceLab"
+      },
+      "name" : "SE EHDS DocumentReference – Provsvarsdokument (MHD)",
+      "description" : "Metadata för ett provsvarsdokument ([SEEHDSBundleLab](StructureDefinition-SEEHDSBundleLab.html))\ni EURIDICE:s dokumentspår. Ärver EURIDICE:s EehrxfMhdDocumentReference (IHE MHD Minimal).\nSöks med MHD ITI-67 och pekar på dokumentet, som hämtas med ITI-68.\n\nLagkrav och säkerhet (PDL) hålls i metadataskiktet: vårdgivaren i `custodian`,\n`approvedForPatient` i `meta.security`, och informationsägande vårdenhet i Provenance.",
       "exampleBoolean" : false
     },
     {
@@ -2961,7 +3091,7 @@
         "reference" : "StructureDefinition/SEEHDSObservationLab"
       },
       "name" : "SE EHDS Observation – Laboratoriesvar (GetLaboratoryOrderOutcome)",
-      "description" : "Profil för enskilda laboratorieresultat/analyser mappat från GetLaboratoryOrderOutcome. Används i kombination med SEEHDSDiagnosticReportLab.",
+      "description" : "Profil för enskilda laboratorieresultat/analyser mappat från GetLaboratoryOrderOutcome. Ärver HL7 Europe Laboratory Report (Observation-resultslab-eu-lab). Används i kombination med SEEHDSDiagnosticReportLab, både i provsvarsdokumentet och som resurs.",
       "exampleBoolean" : false
     },
     {
@@ -3073,7 +3203,7 @@
         "reference" : "CapabilityStatement/SEEHDSResourceAccessProvider"
       },
       "name" : "SE EHDS Resource Access Provider",
-      "description" : "Krav på ett FHIR-API som tillhandahåller data från RIVTA-tjänstekontrakten enligt denna IG.\nBygger på EURIDICE (EU Health Data API) Resource Access Provider och anger vilka profiler i\ndenna IG som resurserna ska följa.",
+      "description" : "Krav på ett FHIR-API som tillhandahåller data från RIVTA-tjänstekontrakten enligt denna IG.\nBygger på EURIDICE (EU Health Data API) Resource Access Provider och anger vilka profiler i\ndenna IG som resurserna ska följa.\n\nProvsvar (GetLaboratoryOrderOutcome) är i EURIDICE i första hand dokument, se\nSEEHDSDocumentAccessProvider. DiagnosticReport, Observation och Specimen för provsvar\nfinns här som komplement, så att enskilda analyser kan sökas.",
       "exampleBoolean" : false
     },
     {

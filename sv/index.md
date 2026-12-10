@@ -1,4 +1,4 @@
-# Introduction - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# Introduction - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## Introduction
 
@@ -70,7 +70,8 @@ IG:n riktar sig till systemleverantörer, arkitekter och integrationsspecialiste
 
 | | | |
 | :--- | :--- | :--- |
-| API och åtkomst | EURIDICE (`hl7.fhir.eu.health-data-api`) | Resource Access Provider, patientavgränsade sökningar, MHD för dokument |
+| API och åtkomst | EURIDICE (`hl7.fhir.eu.health-data-api`) | Resource Access Provider och patientavgränsade sökningar; Document Access Provider (MHD) för dokument, i dag provsvar |
+| Innehåll för provsvar | HL7 Europe Laboratory Report (`hl7.fhir.eu.laboratory`) | Parent för provsvarsdokumentet och lab-profilerna, enligt EURIDICE |
 | Datamodell | HL7 Europe Core (`hl7.fhir.eu.base`) | Parent för profilerna där EU Core-profil finns |
 | Konventioner | HL7 Sweden basprofiler (`hl7se.fhir.base`) | Namngivning och identifier-slicing |
 | Innehåll | Ineras TKB:er | Vilken klinisk information som bärs och vilka krav som gäller |
@@ -91,7 +92,10 @@ Alla kodverk och värdemängder som Inera förvaltar finns på [Inera Terminolog
 Denna IG har beroenden till:
 
 * **EURIDICE – EU Health Data API:** `hl7.fhir.eu.health-data-api` 1.0.0-ballot
-* **HL7 Europe Core:** `hl7.fhir.eu.base` 2.0.0-ballot
+* **HL7 Europe Core:** `hl7.fhir.eu.base` 2.0.1
+* **HL7 Europe Laboratory Report:** `hl7.fhir.eu.laboratory` 2.1.0
+* **IHE MHD:** `ihe.iti.mhd` 4.2.5
+* **R5-extensions i R4:** `hl7.fhir.uv.xver-r5.r4` 0.1.0
 * **IHE BALP:** `ihe.iti.balp` 1.1.4
 * **FHIR-extensions:** `hl7.fhir.uv.extensions.r4` 5.3.0
 

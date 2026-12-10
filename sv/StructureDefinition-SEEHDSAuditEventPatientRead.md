@@ -1,4 +1,4 @@
-# SE EHDS AuditEvent – Innehållshämtning med patient (BALP PatientRead) - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# SE EHDS AuditEvent – Innehållshämtning med patient (BALP PatientRead) - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## Resursprofil: SE EHDS AuditEvent – Innehållshämtning med patient (BALP PatientRead) 
 
@@ -62,11 +62,11 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSAuditEven
   "resourceType" : "StructureDefinition",
   "id" : "SEEHDSAuditEventPatientRead",
   "url" : "https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSAuditEventPatientRead",
-  "version" : "0.12.0",
+  "version" : "0.13.0",
   "name" : "SEEHDSAuditEventPatientRead",
   "title" : "SE EHDS AuditEvent – Innehållshämtning med patient (BALP PatientRead)",
   "status" : "draft",
-  "date" : "2026-11-18T20:53:46+00:00",
+  "date" : "2026-12-10T10:47:20+00:00",
   "publisher" : "Inera AB",
   "contact" : [{
     "name" : "Inera AB",

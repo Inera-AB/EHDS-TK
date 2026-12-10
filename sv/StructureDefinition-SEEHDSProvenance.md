@@ -1,11 +1,12 @@
-# SE EHDS Provenance - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# SE EHDS Provenance - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## Resursprofil: SE EHDS Provenance 
 
 **Användningar:**
 
-* Exempel för denna Profil: [Provenance/SEEHDSProvenanceExample](Provenance-SEEHDSProvenanceExample.md)
-* CapabilityStatements som använder denna Profil: [SE EHDS Resource Access Provider](CapabilityStatement-SEEHDSResourceAccessProvider.md)
+* Använd denna Profil: [SE EHDS Bundle – Provsvarsdokument (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSBundleLab.md)
+* Exempel för denna Profil: [Provenance/SEEHDSProvenanceExample](Provenance-SEEHDSProvenanceExample.md) and [Provenance/SEEHDSProvenanceLabExample](Provenance-SEEHDSProvenanceLabExample.md)
+* CapabilityStatements som använder denna Profil: [SE EHDS Document Access Provider](CapabilityStatement-SEEHDSDocumentAccessProvider.md) and [SE EHDS Resource Access Provider](CapabilityStatement-SEEHDSResourceAccessProvider.md)
 
 Du kan också kontrollera [användningar i FHIR IG-statistiken](https://packages2.fhir.org/xig/resource/inera.ehds.ehds-tk|current/StructureDefinition/StructureDefinition-SEEHDSProvenance.json)
 
@@ -62,11 +63,11 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSProvenanc
   "resourceType" : "StructureDefinition",
   "id" : "SEEHDSProvenance",
   "url" : "https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSProvenance",
-  "version" : "0.12.0",
+  "version" : "0.13.0",
   "name" : "SEEHDSProvenance",
   "title" : "SE EHDS Provenance",
   "status" : "draft",
-  "date" : "2026-11-18T20:53:46+00:00",
+  "date" : "2026-12-10T10:47:20+00:00",
   "publisher" : "Inera AB",
   "contact" : [{
     "name" : "Inera AB",
@@ -116,10 +117,6 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSProvenanc
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
-      "id" : "Provenance",
-      "path" : "Provenance"
-    },
-    {
       "id" : "Provenance.target",
       "path" : "Provenance.target",
       "short" : "Referens till resursen som Provenance gäller",

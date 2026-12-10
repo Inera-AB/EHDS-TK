@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Provenance xmlns="http://hl7.org/fhir">
+  <id value="SEEHDSProvenanceLabExample"/>
+  <meta>
+    <profile value="https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSProvenance"/>
+  </meta>
+  <language value="sv"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: Provenance SEEHDSProvenanceLabExample</b></p><a name="SEEHDSProvenanceLabExample"> </a><a name="hcSEEHDSProvenanceLabExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSProvenance.html">SE EHDS Provenance</a></p></div><p>Härkomst för <a href="DocumentReference-SEEHDSDocumentReferenceLabExample.html">DocumentReference: masterIdentifier = UUID:9d6c1e2f-3a4b-4c5d-9e6f-7a8b9c0d1e2f; identifier = urn:oid:1.2.752.129.2.1.2.1#LAB-2026-000123; status = current; type = Laboratory report; category = medical test results, including laboratory and other diagnostic results and related reports; date = 2026-12-01 09:40:00+0100</a></p><p>Sammanfattning</p><table class="grid"><tr><td>Registrerad</td><td>2026-12-01 09:40:00+0100</td></tr></table><p><b>Agenter</b></p><table class="grid"><tr><td><b>Typ</b></td><td><b>vem</b></td><td><b>På uppdrag av</b></td></tr><tr><td><span title="Koder:{http://terminology.hl7.org/CodeSystem/provenance-participant-type custodian}">Custodian</span></td><td>Exempelregionen (Identifier: <code>urn:oid:1.2.752.29.4.19</code>/SE2321000016-15CQ)</td><td/></tr><tr><td><span title="Koder:{http://terminology.hl7.org/CodeSystem/provenance-participant-type author}">Author</span></td><td>Lars Labbläkare (Identifier: <code>urn:oid:1.2.752.29.4.19</code>/SE2321000016-5678)</td><td>Klinisk kemi, Exempelsjukhuset (Identifier: <code>urn:oid:1.2.752.29.4.19</code>/SE2321000016-LAB1)</td></tr></table></div>
+  </text>
+  <target>
+    <reference value="DocumentReference/SEEHDSDocumentReferenceLabExample"/>
+  </target>
+  <recorded value="2026-12-01T09:40:00+01:00"/>
+  <agent>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/provenance-participant-type"/>
+        <code value="custodian"/>
+        <display value="Custodian"/>
+      </coding>
+    </type>
+    <who>
+      <identifier>
+        <system value="urn:oid:1.2.752.29.4.19"/>
+        <value value="SE2321000016-15CQ"/>
+      </identifier>
+      <display value="Exempelregionen"/>
+    </who>
+  </agent>
+  <agent>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/provenance-participant-type"/>
+        <code value="author"/>
+        <display value="Author"/>
+      </coding>
+    </type>
+    <who>
+      <identifier>
+        <system value="urn:oid:1.2.752.29.4.19"/>
+        <value value="SE2321000016-5678"/>
+      </identifier>
+      <display value="Lars Labbläkare"/>
+    </who>
+    <onBehalfOf>
+      <identifier>
+        <system value="urn:oid:1.2.752.29.4.19"/>
+        <value value="SE2321000016-LAB1"/>
+      </identifier>
+      <display value="Klinisk kemi, Exempelsjukhuset"/>
+    </onBehalfOf>
+  </agent>
+</Provenance>

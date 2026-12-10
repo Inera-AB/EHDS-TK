@@ -1,36 +1,36 @@
-# inera.ehds.ehds-tk#0.12.0: Inera EHDS Tjänstekontrakt – FHIR Implementation Guide(sv)
+# inera.ehds.ehds-tk#0.13.0: Inera EHDS Tjänstekontrakt – FHIR Implementation Guide(sv)
 
 ## Pages
 
 * [Introduction](sv/index.md)
-* [Mappningsissues och Designbeslut](sv/mapping-issues.md)
-* [GetImagingOutcome – Bilddiagnostik](sv/mapping-getimagingoutcome.md)
-* [Versionshistorik](sv/version-history.md)
+* [GetCarePlans – Vårdplan](sv/mapping-getcareplans.md)
+* [Examples](sv/examples.md)
 * [Downloads](sv/downloads.md)
-* [GetMedicationHistory – Läkemedel](sv/mapping-getmedicationhistory.md)
-* [DocBook-mappning – clinicalDocumentNoteText och bilagor](sv/guidance-docbook-narrative.md)
-* [GetVaccinationHistory – Vaccinationer](sv/mapping-getvaccinationhistory.md)
-* [GetCareDocumentation – Anteckningar](sv/mapping-getcaredocumentation.md)
-* [GetAlertInformation – Uppmärksamhetsinformation](sv/mapping-getalertinformation.md)
-* [GetLaboratoryOrderOutcome – Provsvar](sv/mapping-getlaboratoryorderoutcome.md)
-* [Sammanfattning av artefakter](sv/artifacts.md)
-* [GetObservations – Tillväxtkurva](sv/mapping-getobservations.md)
-* [Workflow](sv/workflow.md)
 * [GetReferralOutcome – Remisser](sv/mapping-getreferraloutcome.md)
 * [Terminology](sv/terminology.md)
-* [Tjänstekontraktsversioner](sv/contract-versions.md)
-* [GetRequestActivities – Remisstatus](sv/mapping-getrequestactivities.md)
-* [GetFunctionalStatus – Funktionstillstånd och ADL](sv/mapping-getfunctionalstatus.md)
-* [Mappings](sv/mappings.md)
-* [Åtkomstloggar – patientåtkomst och auditloggning](sv/mapping-getaccesslogforpatient.md)
-* [GetMaternityMedicalHistory – Mödravård](sv/mapping-getmaternitymedicalhistory.md)
 * [Sökparametrar](sv/search-parameters.md)
 * [GetCareContacts – Vårdkontakter](sv/mapping-getcarecontacts.md)
-* [Logical Models](sv/logical-models.md)
-* [GetDiagnosis – Diagnoser](sv/mapping-getdiagnosis.md)
+* [GetMaternityMedicalHistory – Mödravård](sv/mapping-getmaternitymedicalhistory.md)
+* [GetFunctionalStatus – Funktionstillstånd och ADL](sv/mapping-getfunctionalstatus.md)
+* [GetCareDocumentation – Anteckningar](sv/mapping-getcaredocumentation.md)
+* [Mappings](sv/mappings.md)
+* [GetVaccinationHistory – Vaccinationer](sv/mapping-getvaccinationhistory.md)
+* [GetLaboratoryOrderOutcome – Provsvar](sv/mapping-getlaboratoryorderoutcome.md)
+* [GetImagingOutcome – Bilddiagnostik](sv/mapping-getimagingoutcome.md)
 * [Profiles](sv/profiles.md)
-* [Examples](sv/examples.md)
-* [GetCarePlans – Vårdplan](sv/mapping-getcareplans.md)
+* [Sammanfattning av artefakter](sv/artifacts.md)
+* [GetDiagnosis – Diagnoser](sv/mapping-getdiagnosis.md)
+* [Tjänstekontraktsversioner](sv/contract-versions.md)
+* [Åtkomstloggar – patientåtkomst och auditloggning](sv/mapping-getaccesslogforpatient.md)
+* [DocBook-mappning – clinicalDocumentNoteText och bilagor](sv/guidance-docbook-narrative.md)
+* [Logical Models](sv/logical-models.md)
+* [Versionshistorik](sv/version-history.md)
+* [Workflow](sv/workflow.md)
+* [GetAlertInformation – Uppmärksamhetsinformation](sv/mapping-getalertinformation.md)
+* [GetRequestActivities – Remisstatus](sv/mapping-getrequestactivities.md)
+* [GetMedicationHistory – Läkemedel](sv/mapping-getmedicationhistory.md)
+* [GetObservations – Tillväxtkurva](sv/mapping-getobservations.md)
+* [Mappningsissues och Designbeslut](sv/mapping-issues.md)
 
 ## Resources
 
@@ -168,8 +168,10 @@
 * [SE EHDS AuditEvent – Sökning och träfflista med patient (BALP PatientQuery)](sv/StructureDefinition-SEEHDSAuditEventPatientQuery.md)
 * [SE EHDS AuditEvent – Innehållshämtning med patient (BALP PatientRead)](sv/StructureDefinition-SEEHDSAuditEventPatientRead.md)
 * [SE EHDS AuditEvent – Läsning av åtkomstloggar (GetAccessLogForPatient)](sv/StructureDefinition-SEEHDSAuditEventReadAccessLog.md)
+* [SE EHDS Bundle – Provsvarsdokument (GetLaboratoryOrderOutcome)](sv/StructureDefinition-SEEHDSBundleLab.md)
 * [SE EHDS CarePlan – Vårdplan (GetCarePlans)](sv/StructureDefinition-SEEHDSCarePlan.md)
 * [SE EHDS Composition – Strukturerad journalanteckning från DocBook (GetCareDocumentation)](sv/StructureDefinition-SEEHDSCompositionCareDocumentation.md)
+* [SE EHDS Composition – Provsvarsdokument (GetLaboratoryOrderOutcome)](sv/StructureDefinition-SEEHDSCompositionLab.md)
 * [SE EHDS Condition – Diagnos (GetDiagnosis)](sv/StructureDefinition-SEEHDSConditionDiagnosis.md)
 * [SE EHDS Condition – Funktionstillstånd och ADL (GetFunctionalStatus)](sv/StructureDefinition-SEEHDSConditionFunctional.md)
 * [SE EHDS Device – Källsystem (GetVaccinationHistory registrationRecord)](sv/StructureDefinition-SEEHDSDevice.md)
@@ -177,6 +179,7 @@
 * [SE EHDS DiagnosticReport – Provsvar (GetLaboratoryOrderOutcome)](sv/StructureDefinition-SEEHDSDiagnosticReportLab.md)
 * [SE EHDS DiagnosticReport – Konsultationssvar (GetReferralOutcome)](sv/StructureDefinition-SEEHDSDiagnosticReportReferral.md)
 * [SE EHDS DocumentReference – Anteckningar (GetCareDocumentation)](sv/StructureDefinition-SEEHDSDocumentReference.md)
+* [SE EHDS DocumentReference – Provsvarsdokument (MHD)](sv/StructureDefinition-SEEHDSDocumentReferenceLab.md)
 * [SE EHDS Encounter – Vårdkontakter (GetCareContacts)](sv/StructureDefinition-SEEHDSEncounter.md)
 * [SE EHDS Flag – Uppmärksamhetsinformation (GetAlertInformation)](sv/StructureDefinition-SEEHDSFlag.md)
 * [SE EHDS ImagingStudy – Bilddiagnostik (GetImagingOutcome)](sv/StructureDefinition-SEEHDSImagingStudy.md)
@@ -218,6 +221,7 @@
 
 ### CapabilityStatements
 
+* [SE EHDS Document Access Provider](sv/CapabilityStatement-SEEHDSDocumentAccessProvider.md)
 * [SE EHDS Resource Access Provider](sv/CapabilityStatement-SEEHDSResourceAccessProvider.md)
 
 ### ConceptMaps
@@ -230,7 +234,10 @@
 
 ### Examples
 
+* [SEEHDSBundleLabExample (Bundle)](sv/Bundle-SEEHDSBundleLabExample.md)
 * [SEEHDSConditionDiagnosisExample (Condition)](sv/Condition-SEEHDSConditionDiagnosisExample.md)
 * [SEEHDSConditionFunctionalExample (Condition)](sv/Condition-SEEHDSConditionFunctionalExample.md)
+* [SEEHDSDocumentReferenceLabExample (DocumentReference)](sv/DocumentReference-SEEHDSDocumentReferenceLabExample.md)
 * [SEEHDSPatientExample (Patient)](sv/Patient-SEEHDSPatientExample.md)
 * [SEEHDSProvenanceExample (Provenance)](sv/Provenance-SEEHDSProvenanceExample.md)
+* [SEEHDSProvenanceLabExample (Provenance)](sv/Provenance-SEEHDSProvenanceLabExample.md)

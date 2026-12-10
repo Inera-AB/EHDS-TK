@@ -1,10 +1,11 @@
-# SE EHDS Observation – Laboratoriesvar (GetLaboratoryOrderOutcome) - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# SE EHDS Observation – Laboratoriesvar (GetLaboratoryOrderOutcome) - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## Resursprofil: SE EHDS Observation – Laboratoriesvar (GetLaboratoryOrderOutcome) 
 
 **Användningar:**
 
-* Referera till denna Profil: [SE EHDS DiagnosticReport – Provsvar (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSDiagnosticReportLab.md)
+* Använd denna Profil: [SE EHDS Bundle – Provsvarsdokument (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSBundleLab.md)
+* Referera till denna Profil: [SE EHDS Composition – Provsvarsdokument (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSCompositionLab.md) and [SE EHDS DiagnosticReport – Provsvar (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSDiagnosticReportLab.md)
 * CapabilityStatements som använder denna Profil: [SE EHDS Resource Access Provider](CapabilityStatement-SEEHDSResourceAccessProvider.md)
 
 Du kan också kontrollera [användningar i FHIR IG-statistiken](https://packages2.fhir.org/xig/resource/inera.ehds.ehds-tk|current/StructureDefinition/StructureDefinition-SEEHDSObservationLab.json)
@@ -23,13 +24,13 @@ Du kan också kontrollera [användningar i FHIR IG-statistiken](https://packages
 
 #### Begränsningar
 
-Denna struktur är härledd från [MedicalTestResultEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-medicalTestResult-eu-core.html) 
+Denna struktur är härledd från [ObservationResultsLaboratoryEu](http://hl7.eu/fhir/laboratory/2.1.0/StructureDefinition-Observation-resultslab-eu-lab.html) 
 
 #### Terminologibindningar
 
 #### Begränsningar
 
-Denna struktur är härledd från [MedicalTestResultEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-medicalTestResult-eu-core.html) 
+Denna struktur är härledd från [ObservationResultsLaboratoryEu](http://hl7.eu/fhir/laboratory/2.1.0/StructureDefinition-Observation-resultslab-eu-lab.html) 
 
  **Vy med nyckelelement** 
 
@@ -39,7 +40,7 @@ Denna struktur är härledd från [MedicalTestResultEuCore](http://hl7.eu/fhir/b
 
  **Differentialvy** 
 
-Denna struktur är härledd från [MedicalTestResultEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-medicalTestResult-eu-core.html) 
+Denna struktur är härledd från [ObservationResultsLaboratoryEu](http://hl7.eu/fhir/laboratory/2.1.0/StructureDefinition-Observation-resultslab-eu-lab.html) 
 
  **ÖgonblicksbildsvyView** 
 
@@ -47,7 +48,7 @@ Denna struktur är härledd från [MedicalTestResultEuCore](http://hl7.eu/fhir/b
 
 #### Begränsningar
 
-Denna struktur är härledd från [MedicalTestResultEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-medicalTestResult-eu-core.html) 
+Denna struktur är härledd från [ObservationResultsLaboratoryEu](http://hl7.eu/fhir/laboratory/2.1.0/StructureDefinition-Observation-resultslab-eu-lab.html) 
 
  
 
@@ -62,11 +63,11 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSObservati
   "resourceType" : "StructureDefinition",
   "id" : "SEEHDSObservationLab",
   "url" : "https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSObservationLab",
-  "version" : "0.12.0",
+  "version" : "0.13.0",
   "name" : "SEEHDSObservationLab",
   "title" : "SE EHDS Observation – Laboratoriesvar (GetLaboratoryOrderOutcome)",
   "status" : "draft",
-  "date" : "2026-11-18T20:53:46+00:00",
+  "date" : "2026-12-10T10:47:20+00:00",
   "publisher" : "Inera AB",
   "contact" : [{
     "name" : "Inera AB",
@@ -75,7 +76,7 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSObservati
       "value" : "https://www.inera.se"
     }]
   }],
-  "description" : "Profil för enskilda laboratorieresultat/analyser mappat från GetLaboratoryOrderOutcome. Används i kombination med SEEHDSDiagnosticReportLab.",
+  "description" : "Profil för enskilda laboratorieresultat/analyser mappat från GetLaboratoryOrderOutcome. Ärver HL7 Europe Laboratory Report (Observation-resultslab-eu-lab). Används i kombination med SEEHDSDiagnosticReportLab, både i provsvarsdokumentet och som resurs.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -117,14 +118,10 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSObservati
   "kind" : "resource",
   "abstract" : false,
   "type" : "Observation",
-  "baseDefinition" : "http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core",
+  "baseDefinition" : "http://hl7.eu/fhir/laboratory/StructureDefinition/Observation-resultslab-eu-lab",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
-      "id" : "Observation",
-      "path" : "Observation"
-    },
-    {
       "id" : "Observation.meta.security",
       "path" : "Observation.meta.security",
       "slicing" : {
@@ -151,6 +148,13 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSObservati
       "mustSupport" : true
     },
     {
+      "id" : "Observation.extension:accredited",
+      "path" : "Observation.extension",
+      "sliceName" : "accredited",
+      "short" : "Ackrediterad analys (groupOfAnalyses.analysis.accredited)",
+      "mustSupport" : true
+    },
+    {
       "id" : "Observation.status",
       "path" : "Observation.status",
       "short" : "Analysstatus (groupOfAnalyses.analysis.status)",
@@ -161,7 +165,6 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSObservati
       "path" : "Observation.category",
       "sliceName" : "laboratory",
       "short" : "Alltid laboratory (laboratoriesvar från GetLaboratoryOrderOutcome)",
-      "min" : 1,
       "mustSupport" : true
     },
     {
@@ -187,6 +190,17 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSObservati
       "mustSupport" : true
     },
     {
+      "id" : "Observation.performer",
+      "path" : "Observation.performer",
+      "short" : "Utförare (groupOfAnalyses.analysis.result.performerSignature). Saknas den: laboratoriets enhet (header.author.orgUnit) som Organization – EU Lab kräver performer",
+      "type" : [{
+        "code" : "Reference",
+        "targetProfile" : ["https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSPractitionerRole",
+        "https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSOrganization"]
+      }],
+      "mustSupport" : true
+    },
+    {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
       "short" : "Analysresultat (groupOfAnalyses.analysis.result.value – AnyValueType, se LAB-001)",
@@ -202,6 +216,12 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSObservati
       "id" : "Observation.note",
       "path" : "Observation.note",
       "short" : "Analyskommentar (groupOfAnalyses.analysis.comment)",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.specimen",
+      "path" : "Observation.specimen",
+      "short" : "Prov (groupOfAnalyses.analysis.specimen) – Specimen-eu-lab",
       "mustSupport" : true
     },
     {

@@ -1,11 +1,12 @@
-# SE EHDS DiagnosticReport – Provsvar (GetLaboratoryOrderOutcome) - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# SE EHDS DiagnosticReport – Provsvar (GetLaboratoryOrderOutcome) - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## Resursprofil: SE EHDS DiagnosticReport – Provsvar (GetLaboratoryOrderOutcome) 
 
 **Användningar:**
 
+* Använd denna Profil: [SE EHDS Bundle – Provsvarsdokument (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSBundleLab.md)
+* Referera till denna Profil: [SE EHDS Composition – Provsvarsdokument (GetLaboratoryOrderOutcome)](StructureDefinition-SEEHDSCompositionLab.md)
 * CapabilityStatements som använder denna Profil: [SE EHDS Resource Access Provider](CapabilityStatement-SEEHDSResourceAccessProvider.md)
-* Denna Profil används inte av några profiler i denna implementationsguide
 
 Du kan också kontrollera [användningar i FHIR IG-statistiken](https://packages2.fhir.org/xig/resource/inera.ehds.ehds-tk|current/StructureDefinition/StructureDefinition-SEEHDSDiagnosticReportLab.json)
 
@@ -23,13 +24,13 @@ Du kan också kontrollera [användningar i FHIR IG-statistiken](https://packages
 
 #### Begränsningar
 
-Denna struktur är härledd från [DiagnosticReportEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-diagnosticReport-eu-core.html) 
+Denna struktur är härledd från [DiagnosticReportLabEu](http://hl7.eu/fhir/laboratory/2.1.0/StructureDefinition-DiagnosticReport-eu-lab.html) 
 
 #### Terminologibindningar
 
 #### Begränsningar
 
-Denna struktur är härledd från [DiagnosticReportEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-diagnosticReport-eu-core.html) 
+Denna struktur är härledd från [DiagnosticReportLabEu](http://hl7.eu/fhir/laboratory/2.1.0/StructureDefinition-DiagnosticReport-eu-lab.html) 
 
  **Vy med nyckelelement** 
 
@@ -39,7 +40,7 @@ Denna struktur är härledd från [DiagnosticReportEuCore](http://hl7.eu/fhir/ba
 
  **Differentialvy** 
 
-Denna struktur är härledd från [DiagnosticReportEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-diagnosticReport-eu-core.html) 
+Denna struktur är härledd från [DiagnosticReportLabEu](http://hl7.eu/fhir/laboratory/2.1.0/StructureDefinition-DiagnosticReport-eu-lab.html) 
 
  **ÖgonblicksbildsvyView** 
 
@@ -47,7 +48,7 @@ Denna struktur är härledd från [DiagnosticReportEuCore](http://hl7.eu/fhir/ba
 
 #### Begränsningar
 
-Denna struktur är härledd från [DiagnosticReportEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-diagnosticReport-eu-core.html) 
+Denna struktur är härledd från [DiagnosticReportLabEu](http://hl7.eu/fhir/laboratory/2.1.0/StructureDefinition-DiagnosticReport-eu-lab.html) 
 
  
 
@@ -62,11 +63,11 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSDiagnosti
   "resourceType" : "StructureDefinition",
   "id" : "SEEHDSDiagnosticReportLab",
   "url" : "https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSDiagnosticReportLab",
-  "version" : "0.12.0",
+  "version" : "0.13.0",
   "name" : "SEEHDSDiagnosticReportLab",
   "title" : "SE EHDS DiagnosticReport – Provsvar (GetLaboratoryOrderOutcome)",
   "status" : "draft",
-  "date" : "2026-11-18T20:53:46+00:00",
+  "date" : "2026-12-10T10:47:20+00:00",
   "publisher" : "Inera AB",
   "contact" : [{
     "name" : "Inera AB",
@@ -75,7 +76,7 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSDiagnosti
       "value" : "https://www.inera.se"
     }]
   }],
-  "description" : "Profil för laboratorieresultat mappat från RIVTA-tjänstekontraktet GetLaboratoryOrderOutcome (clinicalprocess:healthcond:actoutcome v4.2). Täcker NPÖ v4.2 och 1177 Journal v4.2.",
+  "description" : "Profil för laboratorieresultat mappat från RIVTA-tjänstekontraktet GetLaboratoryOrderOutcome\n(clinicalprocess:healthcond:actoutcome v4.2, 4.1 och 3.1).\n\nÄrver HL7 Europe Laboratory Report (DiagnosticReport-eu-lab), som är innehålls-IG för provsvar\ni EURIDICE. Ett provsvar är ett dokument ([SEEHDSBundleLab](StructureDefinition-SEEHDSBundleLab.html))\noch DiagnosticReport pekar alltid på dokumentets Composition. Samma DiagnosticReport kan också\nhämtas som resurs, se [Dokumentspåret](mapping-getlaboratoryorderoutcome.html#dokumentsparet).",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -107,14 +108,10 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSDiagnosti
   "kind" : "resource",
   "abstract" : false,
   "type" : "DiagnosticReport",
-  "baseDefinition" : "http://hl7.eu/fhir/base/StructureDefinition/diagnosticReport-eu-core",
+  "baseDefinition" : "http://hl7.eu/fhir/laboratory/StructureDefinition/DiagnosticReport-eu-lab",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
-      "id" : "DiagnosticReport",
-      "path" : "DiagnosticReport"
-    },
-    {
       "id" : "DiagnosticReport.meta.source",
       "path" : "DiagnosticReport.meta.source",
       "short" : "Källsystem HSA-id (header.sourceSystemId) – https://tjanstekatalogen.inera.se/Endpoint/{hsaId} (GENERAL-005)",
@@ -147,6 +144,27 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSDiagnosti
       "mustSupport" : true
     },
     {
+      "id" : "DiagnosticReport.extension:DiagnosticReportCompositionR5",
+      "path" : "DiagnosticReport.extension",
+      "sliceName" : "DiagnosticReportCompositionR5",
+      "short" : "Provsvarsdokumentets Composition (SEEHDSCompositionLab)",
+      "mustSupport" : true
+    },
+    {
+      "id" : "DiagnosticReport.extension:DiagnosticReportCompositionR5.value[x]",
+      "path" : "DiagnosticReport.extension.value[x]",
+      "type" : [{
+        "code" : "Reference",
+        "targetProfile" : ["https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSCompositionLab"]
+      }]
+    },
+    {
+      "id" : "DiagnosticReport.identifier",
+      "path" : "DiagnosticReport.identifier",
+      "short" : "Journaluppgiftens id (header.record.id) samt beställnings-id och laboratoriets id. header.record.id ska vara samma som Composition.identifier (EU Lab dr-comp-identifier)",
+      "mustSupport" : true
+    },
+    {
       "id" : "DiagnosticReport.status",
       "path" : "DiagnosticReport.status",
       "short" : "Svarstatus – härledd (inget statusfält i TKBn)",
@@ -162,7 +180,32 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSDiagnosti
     {
       "id" : "DiagnosticReport.code",
       "path" : "DiagnosticReport.code",
-      "short" : "Beställningskod (laboratoryOrderOutcome.body.type)",
+      "short" : "LOINC 11502-2 Laboratory report och beställningstypen (laboratoryOrderOutcome.body.type)",
+      "mustSupport" : true
+    },
+    {
+      "id" : "DiagnosticReport.code.coding",
+      "path" : "DiagnosticReport.code.coding",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "pattern",
+          "path" : "$this"
+        }],
+        "rules" : "open"
+      },
+      "min" : 1
+    },
+    {
+      "id" : "DiagnosticReport.code.coding:reportType",
+      "path" : "DiagnosticReport.code.coding",
+      "sliceName" : "reportType",
+      "short" : "Alltid LOINC 11502-2, samma kodning som Composition.type (EU Lab dr-comp-type)",
+      "min" : 1,
+      "max" : "1",
+      "patternCoding" : {
+        "system" : "http://loinc.org",
+        "code" : "11502-2"
+      },
       "mustSupport" : true
     },
     {
@@ -174,18 +217,6 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSDiagnosti
         "targetProfile" : ["https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSPatient"]
       }],
       "mustSupport" : true
-    },
-    {
-      "id" : "DiagnosticReport.effective[x]",
-      "path" : "DiagnosticReport.effective[x]",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "type",
-          "path" : "$this"
-        }],
-        "ordered" : false,
-        "rules" : "open"
-      }
     },
     {
       "id" : "DiagnosticReport.effective[x]:effectiveDateTime",
@@ -228,7 +259,7 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSDiagnosti
     {
       "id" : "DiagnosticReport.specimen",
       "path" : "DiagnosticReport.specimen",
-      "short" : "Provmaterial (groupOfAnalyses.analysis.specimen.material)",
+      "short" : "Provmaterial (groupOfAnalyses.analysis.specimen) – Specimen-eu-lab",
       "mustSupport" : true
     },
     {

@@ -1,11 +1,13 @@
 SEEHDSTK : Validation Results
 =========================================
 
-err = 0, warn = 133, info = 378, broken links = 0
+err = 0, warn = 145, info = 520, broken links = 0
 $--
 Generated $--. FHIR version $-- for inera.ehds.ehds-tk#$-- (canonical = https://fhir.inera.se/ig/ehds-tk)
  Build Errors : 0 / 0 / 0
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/CapabilityStatement-SEEHDSResourceAccessProvider : 0 / 1 / 3
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/Bundle-SEEHDSBundleLabExample : 0 / 9 / 37
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/CapabilityStatement-SEEHDSDocumentAccessProvider : 0 / 0 / 3
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/CapabilityStatement-SEEHDSResourceAccessProvider : 0 / 0 / 3
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/CodeSystem-assessmentcategory-cs : 0 / 1 / 2
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/CodeSystem-clinicaldocumentnotecode-cs : 0 / 1 / 2
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/CodeSystem-deliverycode-cs : 0 / 1 / 2
@@ -24,28 +26,33 @@ Generated $--. FHIR version $-- for inera.ehds.ehds-tk#$-- (canonical = https://
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/CodeSystem-typeofprescription-cs : 0 / 1 / 2
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/CodeSystem-typeofresultcode-cs : 0 / 1 / 2
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/ConceptMap-observation-status-map : 0 / 1 / 5
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/Condition-SEEHDSConditionDiagnosisExample : 0 / 2 / 5
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/Condition-SEEHDSConditionFunctionalExample : 0 / 1 / 3
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/ImplementationGuide-inera.ehds.ehds-tk : 0 / 2 / 3
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/Condition-SEEHDSConditionDiagnosisExample : 0 / 3 / 5
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/Condition-SEEHDSConditionFunctionalExample : 0 / 2 / 3
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/DocumentReference-SEEHDSDocumentReferenceLabExample : 0 / 4 / 4
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/ImplementationGuide-inera.ehds.ehds-tk : 0 / 1 / 3
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/Patient-SEEHDSPatientExample : 0 / 1 / 1
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/Provenance-SEEHDSProvenanceExample : 0 / 3 / 1
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSAllergyIntolerance : 0 / 7 / 5
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/Provenance-SEEHDSProvenanceLabExample : 0 / 3 / 1
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSAllergyIntolerance : 0 / 7 / 9
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSAuditEventPatientQuery : 0 / 1 / 5
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSAuditEventPatientRead : 0 / 1 / 5
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSAuditEventReadAccessLog : 0 / 1 / 3
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSBundleLab : 0 / 0 / 10
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSCarePlan : 0 / 1 / 3
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSCompositionCareDocumentation : 0 / 1 / 6
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSConditionDiagnosis : 0 / 2 / 14
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSConditionFunctional : 0 / 2 / 6
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSCompositionCareDocumentation : 0 / 1 / 25
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSCompositionLab : 0 / 0 / 18
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSConditionDiagnosis : 0 / 2 / 18
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSConditionFunctional : 0 / 2 / 10
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSDevice : 0 / 1 / 3
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSDiagnosticReportImaging : 0 / 1 / 5
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSDiagnosticReportLab : 0 / 1 / 5
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSDiagnosticReportReferral : 0 / 1 / 5
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSDiagnosticReportImaging : 0 / 1 / 13
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSDiagnosticReportLab : 0 / 0 / 12
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSDiagnosticReportReferral : 0 / 1 / 13
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSDocumentReference : 0 / 1 / 3
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSDocumentReferenceLab : 0 / 0 / 5
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSEncounter : 0 / 1 / 4
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSFlag : 0 / 1 / 8
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSImagingStudy : 0 / 4 / 3
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSImmunization : 0 / 6 / 4
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSImmunization : 0 / 6 / 18
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSLMAccessLog : 0 / 0 / 4
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSLMAccessLogV11 : 0 / 0 / 3
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSLMAlertInformation : 0 / 0 / 3
@@ -71,14 +78,14 @@ Generated $--. FHIR version $-- for inera.ehds.ehds-tk#$-- (canonical = https://
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSLMRequestActivitiesV10 : 0 / 2 / 3
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSLMVaccinationHistory : 0 / 0 / 3
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSLMVaccinationHistoryV10 : 0 / 0 / 3
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSMedicationStatement : 0 / 2 / 3
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSMedicationStatement : 0 / 2 / 8
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSObservationBase : 0 / 1 / 3
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSObservationGrowth : 0 / 1 / 3
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSObservationLab : 0 / 1 / 5
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSObservationLab : 0 / 0 / 17
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSObservationMaternity : 0 / 1 / 3
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSOrganization : 0 / 1 / 7
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSPatient : 0 / 0 / 10
- /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSPractitionerRole : 0 / 1 / 3
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSOrganization : 0 / 0 / 12
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSPatient : 0 / 0 / 15
+ /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSPractitionerRole : 0 / 0 / 6
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSProvenance : 0 / 0 / 5
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSRivAnyURI : 0 / 0 / 3
  /home/runner/work/EHDS-TK/EHDS-TK/fsh-generated/resources/StructureDefinition-SEEHDSRivBase64Binary : 0 / 0 / 3
@@ -184,9 +191,34 @@ Generated $--. FHIR version $-- for inera.ehds.ehds-tk#$-- (canonical = https://
 == n/a ==
 
 
+== fsh-generated/resources/Bundle-SEEHDSBundleLabExample.json ==
+INFORMATION: Bundle/SEEHDSBundleLabExample: Bundle.entry[0].resource/*Composition/SEEHDSCompositionLabExample*/.section[0]: Detta element matchar ingen känd skiva defined in the profile https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSCompositionLab|0.13.0 (detta kanske inte är ett problem, men du bör kontrollera att det inte är avsett att matcha en skiva)
+WARNING: Bundle/SEEHDSBundleLabExample: Bundle.entry[0].resource/*Composition/SEEHDSCompositionLabExample*/.identifier.system: Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.129.2.1.2.1'
+INFORMATION: Bundle/SEEHDSBundleLabExample: Bundle.entry[0].resource/*Composition/SEEHDSCompositionLabExample*/.section[0].code.coding[0].display: There are no valid display names found for the code http://loinc.org#18719-5 for language(s) 'sv'. The display is 'Chemistry studies (set)' which is a valid display for the default language
+INFORMATION: Bundle/SEEHDSBundleLabExample: Bundle.entry[0].resource/*Composition/SEEHDSCompositionLabExample*/.type.coding[0].display: There are no valid display names found for the code http://loinc.org#11502-2 for language(s) 'sv'. The display is 'Laboratory report' which is a valid display for the default language
+INFORMATION: Bundle/SEEHDSBundleLabExample: Bundle.entry[1].resource/*DiagnosticReport/SEEHDSDiagnosticReportLabExample*/.category[0]: Detta element matchar ingen känd skiva defined in the profile https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSDiagnosticReportLab|0.13.0 (detta kanske inte är ett problem, men du bör kontrollera att det inte är avsett att matcha en skiva)
+WARNING: Bundle/SEEHDSBundleLabExample: Bundle.entry[1].resource/*DiagnosticReport/SEEHDSDiagnosticReportLabExample*/.extension[0].value.ofType(Reference): Hittade flera matchande profiler för urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e02 bland val: http://hl7.org/fhir/5.0/StructureDefinition/profile-Composition|0.1.0, http://hl7.org/fhir/StructureDefinition/Composition|4.0.1
+WARNING: Bundle/SEEHDSBundleLabExample: Bundle.entry[1].resource/*DiagnosticReport/SEEHDSDiagnosticReportLabExample*/.identifier[0].system: Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.129.2.1.2.1'
+INFORMATION: Bundle/SEEHDSBundleLabExample: Bundle.entry[1].resource/*DiagnosticReport/SEEHDSDiagnosticReportLabExample*/.code.coding[0].display: There are no valid display names found for the code http://loinc.org#11502-2 for language(s) 'sv'. The display is 'Laboratory report' which is a valid display for the default language
+INFORMATION: Bundle/SEEHDSBundleLabExample: Bundle.entry[2].resource/*Observation/SEEHDSObservationLabHbExample*/.code.coding[0].display: There are no valid display names found for the code http://npu-terminology.org#NPU28309 for language(s) 'sv'. The display is 'B—Haemoglobin; mass c. = ? g/L' which is a valid display for the default language
+INFORMATION: Bundle/SEEHDSBundleLabExample: Bundle.entry[3].resource/*Observation/SEEHDSObservationLabKreaExample*/.code.coding[0].display: There are no valid display names found for the code http://npu-terminology.org#NPU04998 for language(s) 'sv'. The display is 'P—Creatininium; subst.c.(enz.) = ? µmol/L' which is a valid display for the default language
+INFORMATION: Bundle/SEEHDSBundleLabExample: Bundle.entry[3].resource/*Observation/SEEHDSObservationLabKreaExample*/.interpretation[0].coding[0].display: Inga giltiga visningsnamn hittades för koden http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation#H för språk 'sv'. Visningen är 'High' vilket är standardspråksvisningen
+WARNING: Bundle/SEEHDSBundleLabExample: Bundle.entry[4].resource/*Patient/SEEHDSLabPatientInline*/.identifier[0].system: Ingen definition kunde hittas för URL-värdet 'http://electronichealth.se/identifier/personnummer'
+WARNING: Bundle/SEEHDSBundleLabExample: Bundle.entry[5].resource/*Specimen/SEEHDSLabSpecimenInline*/.identifier[0].system: Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.129.2.1.2.1'
+INFORMATION: Bundle/SEEHDSBundleLabExample: Bundle.entry[5].resource/*Specimen/SEEHDSLabSpecimenInline*/.type.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#119297000 for language(s) 'sv'. The display is 'Blood specimen' which is a valid display for the default language
+WARNING: Bundle/SEEHDSBundleLabExample: Bundle.entry[6].resource/*Organization/SEEHDSLabOrgUnitInline*/.identifier[0].system: Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.29.4.19'
+WARNING: Bundle/SEEHDSBundleLabExample: Bundle.entry[7].resource/*Organization/SEEHDSLabCareProviderInline*/.identifier[0].system: Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.29.4.19'
+WARNING: Bundle/SEEHDSBundleLabExample: Bundle.entry[8].resource/*PractitionerRole/SEEHDSLabSignerInline*/.identifier[0].system: Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.29.4.19'
+WARNING: Bundle/SEEHDSBundleLabExample: Bundle.entry[10]: Post 'urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e03' kan inte nås genom framåttraversering från Composition. Endast Provenance är godkänd att användas på detta sätt (R4 avsnitt 3.3.1)
+
+
+== fsh-generated/resources/CapabilityStatement-SEEHDSDocumentAccessProvider.json ==
+INFORMATION: CapabilityStatement/SEEHDSDocumentAccessProvider: CapabilityStatement.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
+INFORMATION: Resource: The resource CapabilityStatement/SEEHDSDocumentAccessProvider could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
 == fsh-generated/resources/CapabilityStatement-SEEHDSResourceAccessProvider.json ==
 INFORMATION: CapabilityStatement/SEEHDSResourceAccessProvider: CapabilityStatement.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
-WARNING: CapabilityStatement/SEEHDSResourceAccessProvider: CapabilityStatement.instantiates[0]: En definition kunde inte hittas för kanonisk URL 'http://hl7.eu/fhir/health-data-api/CapabilityStatement/resource-access-provider-eu-api'
 INFORMATION: Resource: The resource CapabilityStatement/SEEHDSResourceAccessProvider could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
@@ -286,7 +318,8 @@ INFORMATION: Resource: The resource ConceptMap/observation-status-map could usef
 == fsh-generated/resources/Condition-SEEHDSConditionDiagnosisExample.json ==
 INFORMATION: Condition/SEEHDSConditionDiagnosisExample: Condition.meta.source: Ingen definition kunde hittas för URL-värdet 'https://tjanstekatalogen.inera.se/Endpoint/SE2321000016-4HK5'
 WARNING: Condition/SEEHDSConditionDiagnosisExample: Condition.code.coding[0].system: A definition for CodeSystem 'https://terminologitjansten.inera.se/inera-kodverksforvaltning/kodverk/icd-10-se' could not be found, so the code cannot be validated
-INFORMATION: Condition/SEEHDSConditionDiagnosisExample: Condition.code: Ingen av de angivna codings finns i värdemängden 'Problems - IPS' (http://hl7.org/fhir/uv/ips/ValueSet/problems-uv-ips|2.0.0), och en coding rekommenderas komma från denna värdemängd (koder = https://terminologitjansten.inera.se/inera-kodverksforvaltning/kodverk/icd-10-se#E11.9)
+INFORMATION: Condition/SEEHDSConditionDiagnosisExample: Condition.code: Ingen av de angivna codings finns i värdemängden 'Problems - IPS' (http://hl7.org/fhir/uv/ips/ValueSet/problems-uv-ips|2.0.1), och en coding rekommenderas komma från denna värdemängd (koder = https://terminologitjansten.inera.se/inera-kodverksforvaltning/kodverk/icd-10-se#E11.9)
+WARNING: Condition/SEEHDSConditionDiagnosisExample: Condition.code: ValueSet 'http://terminology.ehdsi.eu/ValueSet/eHDSIIllnessandDisorder' hittades inte
 WARNING: Condition/SEEHDSConditionDiagnosisExample: Condition.subject.identifier.system: Ingen definition kunde hittas för URL-värdet 'http://electronichealth.se/identifier/personnummer'
 INFORMATION: Condition/SEEHDSConditionDiagnosisExample: Condition.stage[0].summary.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#90734009 for language(s) 'sv'. The display is 'Chronic (qualifier value)' which is a valid display for the default language
 INFORMATION: Condition/SEEHDSConditionDiagnosisExample: Condition.stage[0].type.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#263502005 for language(s) 'sv'. The display is 'Clinical course (attribute)' which is a valid display for the default language
@@ -294,14 +327,24 @@ INFORMATION: Condition/SEEHDSConditionDiagnosisExample: Condition.stage[0].type.
 
 == fsh-generated/resources/Condition-SEEHDSConditionFunctionalExample.json ==
 INFORMATION: Condition/SEEHDSConditionFunctionalExample: Condition.meta.source: Ingen definition kunde hittas för URL-värdet 'https://tjanstekatalogen.inera.se/Endpoint/SE2321000016-4HK5'
-INFORMATION: Condition/SEEHDSConditionFunctionalExample: Condition.code: Ingen av de angivna codings finns i värdemängden 'Problems - IPS' (http://hl7.org/fhir/uv/ips/ValueSet/problems-uv-ips|2.0.0), och en coding rekommenderas komma från denna värdemängd (koder = https://fhir.inera.se/clinicalprocess-healthcond-description/CodeSystem/assessmentcategory-cs#pad-pad)
+INFORMATION: Condition/SEEHDSConditionFunctionalExample: Condition.code: Ingen av de angivna codings finns i värdemängden 'Problems - IPS' (http://hl7.org/fhir/uv/ips/ValueSet/problems-uv-ips|2.0.1), och en coding rekommenderas komma från denna värdemängd (koder = https://fhir.inera.se/clinicalprocess-healthcond-description/CodeSystem/assessmentcategory-cs#pad-pad)
+WARNING: Condition/SEEHDSConditionFunctionalExample: Condition.code: ValueSet 'http://terminology.ehdsi.eu/ValueSet/eHDSIIllnessandDisorder' hittades inte
 WARNING: Condition/SEEHDSConditionFunctionalExample: Condition.subject.identifier.system: Ingen definition kunde hittas för URL-värdet 'http://electronichealth.se/identifier/personnummer'
+
+
+== fsh-generated/resources/DocumentReference-SEEHDSDocumentReferenceLabExample.json ==
+INFORMATION: DocumentReference/SEEHDSDocumentReferenceLabExample: DocumentReference.identifier[0]: Detta element matchar ingen känd skiva defined in the profile https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSDocumentReferenceLab|0.13.0 (detta kanske inte är ett problem, men du bör kontrollera att det inte är avsett att matcha en skiva)
+WARNING: DocumentReference/SEEHDSDocumentReferenceLabExample: DocumentReference.identifier[0].system: Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.129.2.1.2.1'
+INFORMATION: DocumentReference/SEEHDSDocumentReferenceLabExample: DocumentReference.status: Reference to draft CodeSystem http://hl7.org/fhir/document-reference-status|4.0.1 from active ValueSet https://profiles.ihe.net/ITI/MHD/ValueSet/DocumentReferenceStats|4.2.5
+INFORMATION: DocumentReference/SEEHDSDocumentReferenceLabExample: DocumentReference.category[0]: Referens till utkast CodeSystem http://hl7.eu/fhir/health-data-api/CodeSystem/eehrxf-document-priority-category-cs|1.0.0-ballot
+WARNING: DocumentReference/SEEHDSDocumentReferenceLabExample: DocumentReference.author[0].identifier.system: Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.29.4.19'
+WARNING: DocumentReference/SEEHDSDocumentReferenceLabExample: DocumentReference.authenticator.identifier.system: Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.29.4.19'
+WARNING: DocumentReference/SEEHDSDocumentReferenceLabExample: DocumentReference.custodian.identifier.system: Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.29.4.19'
 
 
 == fsh-generated/resources/ImplementationGuide-inera.ehds.ehds-tk.json ==
 INFORMATION: ImplementationGuide/inera.ehds.ehds-tk: ImplementationGuide.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
-WARNING: ImplementationGuide/inera.ehds.ehds-tk: ImplementationGuide.dependsOn[2]: ImplementationGuide använder paketet hl7.fhir.eu.base#2.0.0-ballot släppt 2025-12-19, men den senaste lämpliga versionen är 2.0.1. Denna referens börjar bli gammal och den nyare versionen bör övervägas
-WARNING: ImplementationGuide/inera.ehds.ehds-tk: ImplementationGuide.dependsOn[3]: ImplementationGuide använder paketet hl7.fhir.uv.extensions.r4#5.3.0 släppt 2026-05-16, men den senaste lämpliga versionen är 5.4.0. Denna referens börjar bli gammal och den nyare versionen bör övervägas
+WARNING: ImplementationGuide/inera.ehds.ehds-tk: ImplementationGuide.dependsOn[6]: ImplementationGuide använder paketet hl7.fhir.uv.extensions.r4#5.3.0 släppt 2026-05-16, men den senaste lämpliga versionen är 5.4.1. Denna referens börjar bli gammal och den nyare versionen bör övervägas
 INFORMATION: Resource: The resource ImplementationGuide/inera.ehds.ehds-tk could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
@@ -315,16 +358,26 @@ WARNING: Provenance/SEEHDSProvenanceExample: Provenance.agent[1].who.identifier.
 WARNING: Provenance/SEEHDSProvenanceExample: Provenance.agent[1].onBehalfOf.identifier.system: Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.29.4.19'
 
 
+== fsh-generated/resources/Provenance-SEEHDSProvenanceLabExample.json ==
+WARNING: Provenance/SEEHDSProvenanceLabExample: Provenance.agent[0].who.identifier.system: Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.29.4.19'
+WARNING: Provenance/SEEHDSProvenanceLabExample: Provenance.agent[1].who.identifier.system: Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.29.4.19'
+WARNING: Provenance/SEEHDSProvenanceLabExample: Provenance.agent[1].onBehalfOf.identifier.system: Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.29.4.19'
+
+
 == fsh-generated/resources/StructureDefinition-SEEHDSAllergyIntolerance.json ==
+INFORMATION: StructureDefinition.baseDefinition: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition.snapshot.element[17].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/allergyintolerance-abatement to 5.3.0 from choices of 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
+INFORMATION: StructureDefinition.snapshot.element[30].binding.valueSet: Pinned the version of http://hl7.org/fhir/uv/ips/ValueSet/allergies-intolerances-uv-ips to 2.0.1 from choices of 2.0.0 (hl7.fhir.uv.ips#2.0.0), 2.0.1 (hl7.fhir.uv.ips#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[30].binding.additional[1].valueSet: Pinned the version of http://hl7.org/fhir/uv/ips/ValueSet/whoatc-uv-ips to 2.0.1 from choices of 2.0.0 (hl7.fhir.uv.ips#2.0.0), 2.0.1 (hl7.fhir.uv.ips#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[54].binding.valueSet: Pinned the version of http://hl7.org/fhir/uv/ips/ValueSet/allergy-reaction-uv-ips to 2.0.1 from choices of 2.0.0 (hl7.fhir.uv.ips#2.0.0), 2.0.1 (hl7.fhir.uv.ips#2.0.1)
 INFORMATION: StructureDefinition/SEEHDSAllergyIntolerance: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
 INFORMATION: StructureDefinition/SEEHDSAllergyIntolerance: StructureDefinition.snapshot.element[13].binding.extension[0]: extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.3.0 är föråldrad med noteringen: 'Use additionalBinding extension or element instead'
 WARNING: StructureDefinition/SEEHDSAllergyIntolerance: StructureDefinition.snapshot.element[30].binding.extension[0].extension[1].value.ofType(canonical): En definition kunde inte hittas för kanonisk URL 'http://terminology.ehdsi.eu/ValueSet/eHDSIAllergenNoDrug'
 WARNING: StructureDefinition/SEEHDSAllergyIntolerance: StructureDefinition.snapshot.element[30].binding.extension[0]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained. (extension.where(url='key').exists())' at AllergyIntolerance.code
 WARNING: StructureDefinition/SEEHDSAllergyIntolerance: StructureDefinition.snapshot.element[30].binding.extension[1]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained. (extension.where(url='key').exists())' at AllergyIntolerance.code
-WARNING: StructureDefinition/SEEHDSAllergyIntolerance: StructureDefinition.snapshot.element[54].binding.valueSet: En definition kunde inte hittas för kanonisk URL 'http://terminology.ehdsi.eu/ValueSet/eHDSIAllergenNoDrug'
-WARNING: StructureDefinition/SEEHDSAllergyIntolerance: StructureDefinition.snapshot.element[55].binding.extension[0].extension[1].value.ofType(canonical): En definition kunde inte hittas för kanonisk URL 'http://terminology.ehdsi.eu/ValueSet/eHDSIReactionAllergy'
-WARNING: StructureDefinition/SEEHDSAllergyIntolerance: StructureDefinition.snapshot.element[55].binding.extension[0]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained. (extension.where(url='key').exists())' at AllergyIntolerance.reaction.manifestation
+WARNING: StructureDefinition/SEEHDSAllergyIntolerance: StructureDefinition.snapshot.element[53].binding.valueSet: En definition kunde inte hittas för kanonisk URL 'http://terminology.ehdsi.eu/ValueSet/eHDSIAllergenNoDrug'
+WARNING: StructureDefinition/SEEHDSAllergyIntolerance: StructureDefinition.snapshot.element[54].binding.extension[0].extension[1].value.ofType(canonical): En definition kunde inte hittas för kanonisk URL 'http://terminology.ehdsi.eu/ValueSet/eHDSIReactionAllergy'
+WARNING: StructureDefinition/SEEHDSAllergyIntolerance: StructureDefinition.snapshot.element[54].binding.extension[0]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained. (extension.where(url='key').exists())' at AllergyIntolerance.reaction.manifestation
 INFORMATION: Resource: The resource StructureDefinition/SEEHDSAllergyIntolerance could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSAllergyIntolerance'): The Implementation Guide contains no examples for this profile
 
@@ -351,6 +404,18 @@ INFORMATION: Resource: The resource StructureDefinition/SEEHDSAuditEventReadAcce
 WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSAuditEventReadAccessLog'): The Implementation Guide contains no examples for this profile
 
 
+== fsh-generated/resources/StructureDefinition-SEEHDSBundleLab.json ==
+INFORMATION: StructureDefinition.snapshot.element[277].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[341].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/bodyStructure-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[405].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/location-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[533].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[565].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[597].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[629].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/medicationStatement-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition/SEEHDSBundleLab: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
+INFORMATION: Resource: The resource StructureDefinition/SEEHDSBundleLab could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
 == fsh-generated/resources/StructureDefinition-SEEHDSCarePlan.json ==
 INFORMATION: StructureDefinition/SEEHDSCarePlan: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/SEEHDSCarePlan could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
@@ -358,36 +423,83 @@ WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/Struc
 
 
 == fsh-generated/resources/StructureDefinition-SEEHDSCompositionCareDocumentation.json ==
-INFORMATION: StructureDefinition.snapshot.element[78].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/note to 5.3.0 from choices of 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
+INFORMATION: StructureDefinition.baseDefinition: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/composition-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[17].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-Composition.version to 0.1.0 from choices of 0.0.1-snapshot-2 (hl7.fhir.uv.xver-r5.r4#0.0.1-snapshot-2), 0.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+INFORMATION: StructureDefinition.snapshot.element[22].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/StructureDefinition/information-recipient to 1.3.1 from choices of 1.2.0 (hl7.fhir.eu.extensions.r4#1.2.0), 1.3.1 (hl7.fhir.eu.extensions.r4#1.3.1)
+INFORMATION: StructureDefinition.snapshot.element[26].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[26].type[0].targetProfile[1]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[26].type[0].targetProfile[2]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[26].type[0].targetProfile[4]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/patient-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[27].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/extensions/StructureDefinition/composition-diagnosticReportReference to 1.3.1 from choices of 1.2.0 (hl7.fhir.eu.extensions.r4#1.2.0), 1.3.1 (hl7.fhir.eu.extensions.r4#1.3.1)
+INFORMATION: StructureDefinition.snapshot.element[45].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/patient-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[45].type[0].targetProfile[2]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[45].type[0].targetProfile[3]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[45].type[0].targetProfile[4]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[52].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[52].type[0].targetProfile[1]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[59].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[59].type[0].targetProfile[1]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[60].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[77].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/note to 5.3.0 from choices of 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
+INFORMATION: StructureDefinition.snapshot.element[87].constraint[1].source: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/composition-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[87].constraint[2].source: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/composition-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition/SEEHDSCompositionCareDocumentation: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
-INFORMATION: StructureDefinition/SEEHDSCompositionCareDocumentation: StructureDefinition.snapshot.element[75].short: Strängvärdet innehåller text som ser ut som inbäddade HTML-taggar. Om detta innehåll renderas till HTML utan lämplig efterbearbetning kan det vara en säkerhetsrisk
+INFORMATION: StructureDefinition/SEEHDSCompositionCareDocumentation: StructureDefinition.snapshot.element[74].short: Strängvärdet innehåller text som ser ut som inbäddade HTML-taggar. Om detta innehåll renderas till HTML utan lämplig efterbearbetning kan det vara en säkerhetsrisk
 INFORMATION: StructureDefinition/SEEHDSCompositionCareDocumentation: StructureDefinition.differential.element[10].short: Strängvärdet innehåller text som ser ut som inbäddade HTML-taggar. Om detta innehåll renderas till HTML utan lämplig efterbearbetning kan det vara en säkerhetsrisk
 INFORMATION: Resource: The resource StructureDefinition/SEEHDSCompositionCareDocumentation could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSCompositionCareDocumentation'): The Implementation Guide contains no examples for this profile
 
 
+== fsh-generated/resources/StructureDefinition-SEEHDSCompositionLab.json ==
+INFORMATION: StructureDefinition.snapshot.element[17].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-Composition.version to 0.1.0 from choices of 0.0.1-snapshot-2 (hl7.fhir.uv.xver-r5.r4#0.0.1-snapshot-2), 0.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+INFORMATION: StructureDefinition.snapshot.element[22].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/StructureDefinition/information-recipient to 1.3.1 from choices of 1.2.0 (hl7.fhir.eu.extensions.r4#1.2.0), 1.3.1 (hl7.fhir.eu.extensions.r4#1.3.1)
+INFORMATION: StructureDefinition.snapshot.element[26].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[26].type[0].targetProfile[1]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[26].type[0].targetProfile[2]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[26].type[0].targetProfile[4]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/patient-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[27].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/extensions/StructureDefinition/composition-diagnosticReportReference to 1.3.1 from choices of 1.2.0 (hl7.fhir.eu.extensions.r4#1.2.0), 1.3.1 (hl7.fhir.eu.extensions.r4#1.3.1)
+INFORMATION: StructureDefinition.snapshot.element[47].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/patient-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[47].type[0].targetProfile[2]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[47].type[0].targetProfile[3]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[47].type[0].targetProfile[4]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[61].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[61].type[0].targetProfile[1]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition/SEEHDSCompositionLab: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
+INFORMATION: StructureDefinition/SEEHDSCompositionLab: StructureDefinition.snapshot.element[76].slicing.discriminator[0]: Diskriminatortypen 'pattern' är föråldrad i R5+. För framtida kompatibilitet kan du överväga att använda type=value med ett pattern[x] istället (om detta inte är en ärvd uppdelning)
+INFORMATION: Resource: The resource StructureDefinition/SEEHDSCompositionLab could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSCompositionLab'): The Implementation Guide contains no explicitly linked examples for this profile
+
+
 == fsh-generated/resources/StructureDefinition-SEEHDSConditionDiagnosis.json ==
+INFORMATION: StructureDefinition.baseDefinition: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition.snapshot.element[17].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/condition-assertedDate to 5.3.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
 INFORMATION: StructureDefinition.snapshot.element[22].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact to 5.3.0 from choices of 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
 INFORMATION: StructureDefinition.snapshot.element[23].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/condition-related to 5.3.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
+INFORMATION: StructureDefinition.snapshot.element[60].binding.valueSet: Pinned the version of http://hl7.org/fhir/uv/ips/ValueSet/problems-uv-ips to 2.0.1 from choices of 2.0.0 (hl7.fhir.uv.ips#2.0.0), 2.0.1 (hl7.fhir.uv.ips#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[73].constraint[1].source: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition.snapshot.element[76].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/bodySite to 5.3.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
+INFORMATION: StructureDefinition.snapshot.element[80].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/bodyStructure-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition.differential.element[5].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/condition-related to 5.3.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
 INFORMATION: StructureDefinition/SEEHDSConditionDiagnosis: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
 WARNING: StructureDefinition/SEEHDSConditionDiagnosis: StructureDefinition.snapshot.element[60].binding.extension[0].extension[1].value.ofType(canonical): En definition kunde inte hittas för kanonisk URL 'http://terminology.ehdsi.eu/ValueSet/eHDSIIllnessandDisorder'
 WARNING: StructureDefinition/SEEHDSConditionDiagnosis: StructureDefinition.snapshot.element[60].binding.extension[0]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained. (extension.where(url='key').exists())' at Condition.code
-INFORMATION: StructureDefinition/SEEHDSConditionDiagnosis: StructureDefinition.snapshot.element[113].pattern.ofType(CodeableConcept).coding[0].display: There are no valid display names found for the code http://snomed.info/sct#90734009 for language(s) 'sv'. The display is 'Chronic (qualifier value)' which is a valid display for the default language
-INFORMATION: StructureDefinition/SEEHDSConditionDiagnosis: StructureDefinition.snapshot.element[115].pattern.ofType(CodeableConcept).coding[0].display: There are no valid display names found for the code http://snomed.info/sct#263502005 for language(s) 'sv'. The display is 'Clinical course (attribute)' which is a valid display for the default language
+INFORMATION: StructureDefinition/SEEHDSConditionDiagnosis: StructureDefinition.snapshot.element[107].pattern.ofType(CodeableConcept).coding[0].display: There are no valid display names found for the code http://snomed.info/sct#90734009 for language(s) 'sv'. The display is 'Chronic (qualifier value)' which is a valid display for the default language
+INFORMATION: StructureDefinition/SEEHDSConditionDiagnosis: StructureDefinition.snapshot.element[109].pattern.ofType(CodeableConcept).coding[0].display: There are no valid display names found for the code http://snomed.info/sct#263502005 for language(s) 'sv'. The display is 'Clinical course (attribute)' which is a valid display for the default language
 INFORMATION: StructureDefinition/SEEHDSConditionDiagnosis: StructureDefinition.differential.element[30].pattern.ofType(CodeableConcept).coding[0].display: There are no valid display names found for the code http://snomed.info/sct#90734009 for language(s) 'sv'. The display is 'Chronic (qualifier value)' which is a valid display for the default language
 INFORMATION: StructureDefinition/SEEHDSConditionDiagnosis: StructureDefinition.differential.element[31].pattern.ofType(CodeableConcept).coding[0].display: There are no valid display names found for the code http://snomed.info/sct#263502005 for language(s) 'sv'. The display is 'Clinical course (attribute)' which is a valid display for the default language
 INFORMATION: StructureDefinition/SEEHDSConditionDiagnosis: StructureDefinition.differential.element[28].slicing.discriminator[0]: Diskriminatortypen 'pattern' är föråldrad i R5+. För framtida kompatibilitet kan du överväga att använda type=value med ett pattern[x] istället (om detta inte är en ärvd uppdelning)
-INFORMATION: StructureDefinition/SEEHDSConditionDiagnosis: StructureDefinition.snapshot.element[102].slicing.discriminator[0]: Diskriminatortypen 'pattern' är föråldrad i R5+. För framtida kompatibilitet kan du överväga att använda type=value med ett pattern[x] istället (om detta inte är en ärvd uppdelning)
+INFORMATION: StructureDefinition/SEEHDSConditionDiagnosis: StructureDefinition.snapshot.element[96].slicing.discriminator[0]: Diskriminatortypen 'pattern' är föråldrad i R5+. För framtida kompatibilitet kan du överväga att använda type=value med ett pattern[x] istället (om detta inte är en ärvd uppdelning)
 INFORMATION: Resource: The resource StructureDefinition/SEEHDSConditionDiagnosis could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/StructureDefinition-SEEHDSConditionFunctional.json ==
+INFORMATION: StructureDefinition.baseDefinition: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition.snapshot.element[17].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/condition-assertedDate to 5.3.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
 INFORMATION: StructureDefinition.snapshot.element[22].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact to 5.3.0 from choices of 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
+INFORMATION: StructureDefinition.snapshot.element[49].binding.valueSet: Pinned the version of http://hl7.org/fhir/uv/ips/ValueSet/problems-uv-ips to 2.0.1 from choices of 2.0.0 (hl7.fhir.uv.ips#2.0.0), 2.0.1 (hl7.fhir.uv.ips#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[50].constraint[1].source: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition.snapshot.element[53].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/bodySite to 5.3.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
+INFORMATION: StructureDefinition.snapshot.element[57].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/bodyStructure-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition/SEEHDSConditionFunctional: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
 WARNING: StructureDefinition/SEEHDSConditionFunctional: StructureDefinition.snapshot.element[49].binding.extension[0].extension[1].value.ofType(canonical): En definition kunde inte hittas för kanonisk URL 'http://terminology.ehdsi.eu/ValueSet/eHDSIIllnessandDisorder'
 WARNING: StructureDefinition/SEEHDSConditionFunctional: StructureDefinition.snapshot.element[49].binding.extension[0]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained. (extension.where(url='key').exists())' at Condition.code
@@ -401,24 +513,46 @@ WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/Struc
 
 
 == fsh-generated/resources/StructureDefinition-SEEHDSDiagnosticReportImaging.json ==
+INFORMATION: StructureDefinition.baseDefinition: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/diagnosticReport-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[17].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-DiagnosticReport.composition to 0.1.0 from choices of 0.0.1-snapshot-2 (hl7.fhir.uv.xver-r5.r4#0.0.1-snapshot-2), 0.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+INFORMATION: StructureDefinition.snapshot.element[21].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/composition-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[22].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-DiagnosticReport.note to 0.1.0 from choices of 0.0.1-snapshot-2 (hl7.fhir.uv.xver-r5.r4#0.0.1-snapshot-2), 0.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
 INFORMATION: StructureDefinition.snapshot.element[29].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/annotationType to 5.3.0 from choices of 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
 INFORMATION: StructureDefinition.snapshot.element[33].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v2-0364 to 3.0.0 from choices of 2.0.0 (hl7.terminology.r4#7.0.1), 3.0.0 (hl7.terminology.r4#7.5.0)
+INFORMATION: StructureDefinition.snapshot.element[51].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[51].type[0].targetProfile[1]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[51].type[0].targetProfile[2]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[52].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition/SEEHDSDiagnosticReportImaging: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/SEEHDSDiagnosticReportImaging could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSDiagnosticReportImaging'): The Implementation Guide contains no examples for this profile
 
 
 == fsh-generated/resources/StructureDefinition-SEEHDSDiagnosticReportLab.json ==
-INFORMATION: StructureDefinition.snapshot.element[29].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/annotationType to 5.3.0 from choices of 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
-INFORMATION: StructureDefinition.snapshot.element[33].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v2-0364 to 3.0.0 from choices of 2.0.0 (hl7.terminology.r4#7.0.1), 3.0.0 (hl7.terminology.r4#7.5.0)
+INFORMATION: StructureDefinition.snapshot.element[17].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-DiagnosticReport.composition to 0.1.0 from choices of 0.0.1-snapshot-2 (hl7.fhir.uv.xver-r5.r4#0.0.1-snapshot-2), 0.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+INFORMATION: StructureDefinition.snapshot.element[22].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-DiagnosticReport.note to 0.1.0 from choices of 0.0.1-snapshot-2 (hl7.fhir.uv.xver-r5.r4#0.0.1-snapshot-2), 0.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+INFORMATION: StructureDefinition.snapshot.element[59].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[59].type[0].targetProfile[1]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[59].type[0].targetProfile[2]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[60].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition/SEEHDSDiagnosticReportLab: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
+INFORMATION: StructureDefinition/SEEHDSDiagnosticReportLab: StructureDefinition.differential.element[9].slicing.discriminator[0]: Diskriminatortypen 'pattern' är föråldrad i R5+. För framtida kompatibilitet kan du överväga att använda type=value med ett pattern[x] istället (om detta inte är en ärvd uppdelning)
+INFORMATION: StructureDefinition/SEEHDSDiagnosticReportLab: StructureDefinition.snapshot.element[48].slicing.discriminator[0]: Diskriminatortypen 'pattern' är föråldrad i R5+. För framtida kompatibilitet kan du överväga att använda type=value med ett pattern[x] istället (om detta inte är en ärvd uppdelning)
 INFORMATION: Resource: The resource StructureDefinition/SEEHDSDiagnosticReportLab could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSDiagnosticReportLab'): The Implementation Guide contains no examples for this profile
+INFORMATION: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSDiagnosticReportLab'): The Implementation Guide contains no explicitly linked examples for this profile
 
 
 == fsh-generated/resources/StructureDefinition-SEEHDSDiagnosticReportReferral.json ==
+INFORMATION: StructureDefinition.baseDefinition: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/diagnosticReport-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[17].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-DiagnosticReport.composition to 0.1.0 from choices of 0.0.1-snapshot-2 (hl7.fhir.uv.xver-r5.r4#0.0.1-snapshot-2), 0.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+INFORMATION: StructureDefinition.snapshot.element[21].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/composition-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[22].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-DiagnosticReport.note to 0.1.0 from choices of 0.0.1-snapshot-2 (hl7.fhir.uv.xver-r5.r4#0.0.1-snapshot-2), 0.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
 INFORMATION: StructureDefinition.snapshot.element[29].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/annotationType to 5.3.0 from choices of 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
 INFORMATION: StructureDefinition.snapshot.element[33].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v2-0364 to 3.0.0 from choices of 2.0.0 (hl7.terminology.r4#7.0.1), 3.0.0 (hl7.terminology.r4#7.5.0)
+INFORMATION: StructureDefinition.snapshot.element[50].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[50].type[0].targetProfile[1]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[50].type[0].targetProfile[2]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[51].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition/SEEHDSDiagnosticReportReferral: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/SEEHDSDiagnosticReportReferral could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSDiagnosticReportReferral'): The Implementation Guide contains no examples for this profile
@@ -428,6 +562,13 @@ WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/Struc
 INFORMATION: StructureDefinition/SEEHDSDocumentReference: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/SEEHDSDocumentReference could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSDocumentReference'): The Implementation Guide contains no examples for this profile
+
+
+== fsh-generated/resources/StructureDefinition-SEEHDSDocumentReferenceLab.json ==
+INFORMATION: StructureDefinition/SEEHDSDocumentReferenceLab: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
+INFORMATION: StructureDefinition/SEEHDSDocumentReferenceLab: StructureDefinition.snapshot.element[24].pattern.ofType(CodeableConcept): Referens till utkast CodeSystem http://hl7.eu/fhir/health-data-api/CodeSystem/eehrxf-document-priority-category-cs|1.0.0-ballot
+INFORMATION: StructureDefinition/SEEHDSDocumentReferenceLab: StructureDefinition.differential.element[7].pattern.ofType(CodeableConcept): Referens till utkast CodeSystem http://hl7.eu/fhir/health-data-api/CodeSystem/eehrxf-document-priority-category-cs|1.0.0-ballot
+INFORMATION: Resource: The resource StructureDefinition/SEEHDSDocumentReferenceLab could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/StructureDefinition-SEEHDSEncounter.json ==
@@ -443,7 +584,7 @@ INFORMATION: StructureDefinition.snapshot.element[18].type[0].profile[0]: Pinned
 INFORMATION: StructureDefinition.snapshot.element[19].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/note to 5.3.0 from choices of 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
 INFORMATION: StructureDefinition/SEEHDSFlag: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
 INFORMATION: StructureDefinition/SEEHDSFlag: StructureDefinition.differential.element[20].slicing.discriminator[0]: Diskriminatortypen 'pattern' är föråldrad i R5+. För framtida kompatibilitet kan du överväga att använda type=value med ett pattern[x] istället (om detta inte är en ärvd uppdelning)
-INFORMATION: StructureDefinition/SEEHDSFlag: StructureDefinition.snapshot.element[36].slicing.discriminator[0]: Diskriminatortypen 'pattern' är föråldrad i R5+. För framtida kompatibilitet kan du överväga att använda type=value med ett pattern[x] istället (om detta inte är en ärvd uppdelning)
+INFORMATION: StructureDefinition/SEEHDSFlag: StructureDefinition.snapshot.element[45].slicing.discriminator[0]: Diskriminatortypen 'pattern' är föråldrad i R5+. För framtida kompatibilitet kan du överväga att använda type=value med ett pattern[x] istället (om detta inte är en ärvd uppdelning)
 INFORMATION: Resource: The resource StructureDefinition/SEEHDSFlag could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSFlag'): The Implementation Guide contains no examples for this profile
 
@@ -458,13 +599,27 @@ WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/Struc
 
 
 == fsh-generated/resources/StructureDefinition-SEEHDSImmunization.json ==
+INFORMATION: StructureDefinition.baseDefinition: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/immunization-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[17].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-Immunization.administeredProduct to 0.1.0 from choices of 0.0.1-snapshot-2 (hl7.fhir.uv.xver-r5.r4#0.0.1-snapshot-2), 0.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+INFORMATION: StructureDefinition.snapshot.element[34].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[37].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-Immunization.informationSource to 0.1.0 from choices of 0.0.1-snapshot-2 (hl7.fhir.uv.xver-r5.r4#0.0.1-snapshot-2), 0.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+INFORMATION: StructureDefinition.snapshot.element[54].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/patient-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[54].type[0].targetProfile[1]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[54].type[0].targetProfile[2]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[54].type[0].targetProfile[4]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[65].binding.valueSet: Pinned the version of http://hl7.org/fhir/uv/ips/ValueSet/vaccines-uv-ips to 2.0.1 from choices of 2.0.0 (hl7.fhir.uv.ips#2.0.0), 2.0.1 (hl7.fhir.uv.ips#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[65].binding.additional[0].valueSet: Pinned the version of http://hl7.org/fhir/uv/ips/ValueSet/vaccines-whoatc-uv-ips to 2.0.1 from choices of 2.0.0 (hl7.fhir.uv.ips#2.0.0), 2.0.1 (hl7.fhir.uv.ips#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[72].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/extensions/StructureDefinition/periods-of-life to 1.3.1 from choices of 1.2.0 (hl7.fhir.eu.extensions.r4#1.2.0), 1.3.1 (hl7.fhir.eu.extensions.r4#1.3.1)
+INFORMATION: StructureDefinition.snapshot.element[76].binding.valueSet: Pinned the version of http://hl7.eu/fhir/base/ValueSet/periodsOfLife-eu to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[82].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/location-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[140].binding.valueSet: Pinned the version of http://hl7.org/fhir/uv/ips/ValueSet/target-diseases-uv-ips to 2.0.1 from choices of 2.0.0 (hl7.fhir.uv.ips#2.0.0), 2.0.1 (hl7.fhir.uv.ips#2.0.1)
 INFORMATION: StructureDefinition/SEEHDSImmunization: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
-WARNING: StructureDefinition/SEEHDSImmunization: StructureDefinition.snapshot.element[45].binding.extension[0]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained. (extension.where(url='key').exists())' at Immunization.vaccineCode
-WARNING: StructureDefinition/SEEHDSImmunization: StructureDefinition.snapshot.element[45].binding.extension[1].extension[1].value.ofType(canonical): En definition kunde inte hittas för kanonisk URL 'http://terminology.ehdsi.eu/ValueSet/eHDSIVaccine'
-WARNING: StructureDefinition/SEEHDSImmunization: StructureDefinition.snapshot.element[45].binding.extension[1]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained. (extension.where(url='key').exists())' at Immunization.vaccineCode
-INFORMATION: StructureDefinition/SEEHDSImmunization: StructureDefinition.snapshot.element[57].type[0].extension[1]: extension http://hl7.org/fhir/StructureDefinition/regex|5.3.0 är föråldrad med noteringen: 'This was deprecated in favor of using a constraint on the element using FHIRPath, since constraints allow for the provision of a human readable message associated with the regex'
-WARNING: StructureDefinition/SEEHDSImmunization: StructureDefinition.snapshot.element[115].binding.extension[0].extension[1].value.ofType(canonical): En definition kunde inte hittas för kanonisk URL 'http://terminology.ehdsi.eu/ValueSet/eHDSIIllnessandDisorder'
-WARNING: StructureDefinition/SEEHDSImmunization: StructureDefinition.snapshot.element[115].binding.extension[0]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained. (extension.where(url='key').exists())' at Immunization.protocolApplied.targetDisease
+WARNING: StructureDefinition/SEEHDSImmunization: StructureDefinition.snapshot.element[65].binding.extension[0]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained. (extension.where(url='key').exists())' at Immunization.vaccineCode
+WARNING: StructureDefinition/SEEHDSImmunization: StructureDefinition.snapshot.element[65].binding.extension[1].extension[1].value.ofType(canonical): En definition kunde inte hittas för kanonisk URL 'http://terminology.ehdsi.eu/ValueSet/eHDSIVaccine'
+WARNING: StructureDefinition/SEEHDSImmunization: StructureDefinition.snapshot.element[65].binding.extension[1]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained. (extension.where(url='key').exists())' at Immunization.vaccineCode
+INFORMATION: StructureDefinition/SEEHDSImmunization: StructureDefinition.snapshot.element[77].type[0].extension[1]: extension http://hl7.org/fhir/StructureDefinition/regex|5.3.0 är föråldrad med noteringen: 'This was deprecated in favor of using a constraint on the element using FHIRPath, since constraints allow for the provision of a human readable message associated with the regex'
+WARNING: StructureDefinition/SEEHDSImmunization: StructureDefinition.snapshot.element[140].binding.extension[0].extension[1].value.ofType(canonical): En definition kunde inte hittas för kanonisk URL 'http://terminology.ehdsi.eu/ValueSet/eHDSIIllnessandDisorder'
+WARNING: StructureDefinition/SEEHDSImmunization: StructureDefinition.snapshot.element[140].binding.extension[0]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained. (extension.where(url='key').exists())' at Immunization.protocolApplied.targetDisease
 INFORMATION: Resource: The resource StructureDefinition/SEEHDSImmunization could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSImmunization'): The Implementation Guide contains no examples for this profile
 
@@ -602,6 +757,11 @@ INFORMATION: Resource: The resource StructureDefinition/SEEHDSLMVaccinationHisto
 
 
 == fsh-generated/resources/StructureDefinition-SEEHDSMedicationStatement.json ==
+INFORMATION: StructureDefinition.baseDefinition: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/medicationStatement-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[17].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-MedicationStatement.adherence to 0.1.0 from choices of 0.0.1-snapshot-2 (hl7.fhir.uv.xver-r5.r4#0.0.1-snapshot-2), 0.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+INFORMATION: StructureDefinition.snapshot.element[38].binding.additional[0].valueSet: Pinned the version of http://hl7.eu/fhir/base/ValueSet/medicationIntendedUse-eu to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[39].type[1].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[39].binding.valueSet: Pinned the version of http://hl7.org/fhir/uv/ips/ValueSet/medication-uv-ips to 2.0.1 from choices of 2.0.0 (hl7.fhir.uv.ips#2.0.0), 2.0.1 (hl7.fhir.uv.ips#2.0.1)
 INFORMATION: StructureDefinition/SEEHDSMedicationStatement: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
 WARNING: StructureDefinition/SEEHDSMedicationStatement: StructureDefinition.snapshot.element[38].binding.extension[0]: Constraint failed: ext-ab-1: 'Additional Bindings SHOULD have a key to allow a binding to be constrained. (extension.where(url='key').exists())' at MedicationStatement.category
 INFORMATION: Resource: The resource StructureDefinition/SEEHDSMedicationStatement could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
@@ -621,11 +781,22 @@ WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/Struc
 
 
 == fsh-generated/resources/StructureDefinition-SEEHDSObservationLab.json ==
-INFORMATION: StructureDefinition.snapshot.element[62].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/iso21090-uncertainty to 5.3.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
-INFORMATION: StructureDefinition.snapshot.element[106].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/iso21090-uncertainty to 5.3.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
+INFORMATION: StructureDefinition.snapshot.element[0].constraint[7].source: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[17].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.bodyStructure to 0.1.0 from choices of 0.0.1-snapshot-2 (hl7.fhir.uv.xver-r5.r4#0.0.1-snapshot-2), 0.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+INFORMATION: StructureDefinition.snapshot.element[18].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy to 0.1.0 from choices of 0.0.1-snapshot-2 (hl7.fhir.uv.xver-r5.r4#0.0.1-snapshot-2), 0.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+INFORMATION: StructureDefinition.snapshot.element[25].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[38].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.value to 0.1.0 from choices of 0.0.1-snapshot-2 (hl7.fhir.uv.xver-r5.r4#0.0.1-snapshot-2), 0.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+INFORMATION: StructureDefinition.snapshot.element[60].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/patient-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[60].type[0].targetProfile[4]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/location-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[91].binding.valueSet: Pinned the version of http://hl7.org/fhir/uv/ips/ValueSet/results-coded-values-laboratory-pathology-uv-ips to 2.0.1 from choices of 2.0.0 (hl7.fhir.uv.ips#2.0.0), 2.0.1 (hl7.fhir.uv.ips#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[112].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[113].constraint[1].source: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[116].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.component.value to 0.1.0 from choices of 0.0.1-snapshot-2 (hl7.fhir.uv.xver-r5.r4#0.0.1-snapshot-2), 0.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+INFORMATION: StructureDefinition.snapshot.element[142].binding.valueSet: Pinned the version of http://hl7.org/fhir/uv/ips/ValueSet/results-coded-values-laboratory-pathology-uv-ips to 2.0.1 from choices of 2.0.0 (hl7.fhir.uv.ips#2.0.0), 2.0.1 (hl7.fhir.uv.ips#2.0.1)
 INFORMATION: StructureDefinition/SEEHDSObservationLab: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
+INFORMATION: StructureDefinition/SEEHDSObservationLab: StructureDefinition.snapshot.element[54].slicing.discriminator[0]: Diskriminatortypen 'pattern' är föråldrad i R5+. För framtida kompatibilitet kan du överväga att använda type=value med ett pattern[x] istället (om detta inte är en ärvd uppdelning)
 INFORMATION: Resource: The resource StructureDefinition/SEEHDSObservationLab could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSObservationLab'): The Implementation Guide contains no examples for this profile
+INFORMATION: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSObservationLab'): The Implementation Guide contains no explicitly linked examples for this profile
 
 
 == fsh-generated/resources/StructureDefinition-SEEHDSObservationMaternity.json ==
@@ -635,36 +806,47 @@ WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/Struc
 
 
 == fsh-generated/resources/StructureDefinition-SEEHDSOrganization.json ==
+INFORMATION: StructureDefinition.baseDefinition: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[0].constraint[6].source: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/organization-eu to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[33].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/Address-eu to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition.snapshot.element[42].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetName to 5.3.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
 INFORMATION: StructureDefinition.snapshot.element[43].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-houseNumber to 5.3.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
 INFORMATION: StructureDefinition.snapshot.element[44].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-postBox to 5.3.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
 INFORMATION: StructureDefinition.snapshot.element[53].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/iso21090-codedString to 5.3.0 from choices of 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
+INFORMATION: StructureDefinition.snapshot.element[60].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition/SEEHDSOrganization: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/SEEHDSOrganization could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSOrganization'): The Implementation Guide contains no examples for this profile
+INFORMATION: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSOrganization'): The Implementation Guide contains no explicitly linked examples for this profile
 
 
 == fsh-generated/resources/StructureDefinition-SEEHDSPatient.json ==
+INFORMATION: StructureDefinition.baseDefinition: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/patient-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition.snapshot.element[8].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/patient-birthPlace to 5.3.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
+INFORMATION: StructureDefinition.snapshot.element[12].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/Address-eu to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition.snapshot.element[13].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/patient-sexParameterForClinicalUse to 5.3.0 from choices of 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
 INFORMATION: StructureDefinition.snapshot.element[14].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/individual-genderIdentity to 5.3.0 from choices of 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
 INFORMATION: StructureDefinition.snapshot.element[15].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/individual-pronouns to 5.3.0 from choices of 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
 INFORMATION: StructureDefinition.snapshot.element[16].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/patient-citizenship to 5.3.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
 INFORMATION: StructureDefinition.snapshot.element[17].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/patient-nationality to 5.3.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
 INFORMATION: StructureDefinition.snapshot.element[18].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/patient-birthTime to 5.3.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (hl7.fhir.uv.extensions.r4#5.3.0)
+INFORMATION: StructureDefinition.snapshot.element[49].constraint[1].source: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/patient-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[63].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/Address-eu to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[74].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/Address-eu to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition/SEEHDSPatient: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/SEEHDSPatient could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/StructureDefinition-SEEHDSPractitionerRole.json ==
+INFORMATION: StructureDefinition.baseDefinition: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
+INFORMATION: StructureDefinition.snapshot.element[21].type[0].targetProfile[0]: Pinned the version of http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core to 2.0.1 from choices of 2.0.0-ballot (hl7.fhir.eu.base#2.0.0-ballot), 2.0.1 (hl7.fhir.eu.base#2.0.1)
 INFORMATION: StructureDefinition/SEEHDSPractitionerRole: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/SEEHDSPractitionerRole could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-WARNING: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSPractitionerRole'): The Implementation Guide contains no examples for this profile
+INFORMATION: StructureDefinition.where(url = 'https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSPractitionerRole'): The Implementation Guide contains no explicitly linked examples for this profile
 
 
 == fsh-generated/resources/StructureDefinition-SEEHDSProvenance.json ==
 INFORMATION: StructureDefinition/SEEHDSProvenance: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
-INFORMATION: StructureDefinition/SEEHDSProvenance: StructureDefinition.differential.element[3].slicing.discriminator[0]: Diskriminatortypen 'pattern' är föråldrad i R5+. För framtida kompatibilitet kan du överväga att använda type=value med ett pattern[x] istället (om detta inte är en ärvd uppdelning)
+INFORMATION: StructureDefinition/SEEHDSProvenance: StructureDefinition.differential.element[2].slicing.discriminator[0]: Diskriminatortypen 'pattern' är föråldrad i R5+. För framtida kompatibilitet kan du överväga att använda type=value med ett pattern[x] istället (om detta inte är en ärvd uppdelning)
 INFORMATION: StructureDefinition/SEEHDSProvenance: StructureDefinition.snapshot.element[16].slicing.discriminator[0]: Diskriminatortypen 'pattern' är föråldrad i R5+. För framtida kompatibilitet kan du överväga att använda type=value med ett pattern[x] istället (om detta inte är en ärvd uppdelning)
 INFORMATION: Resource: The resource StructureDefinition/SEEHDSProvenance could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 

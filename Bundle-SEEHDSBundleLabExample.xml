@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="SEEHDSBundleLabExample"/>
+  <meta>
+    <profile value="https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSBundleLab"/>
+  </meta>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:uuid:9d6c1e2f-3a4b-4c5d-9e6f-7a8b9c0d1e2f"/>
+  </identifier>
+  <type value="document"/>
+  <timestamp value="2026-12-01T10:05:00+01:00"/>
+  <entry>
+    <fullUrl value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e02"/>
+    <resource>
+      <Composition>
+        <id value="SEEHDSCompositionLabExample"/>
+        <meta>
+          <profile value="https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSCompositionLab"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Composition_SEEHDSCompositionLabExample"> </a><p class="res-header-id"><b>Genererad berättande text: Composition SEEHDSCompositionLabExample</b></p><a name="SEEHDSCompositionLabExample"> </a><a name="hcSEEHDSCompositionLabExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSCompositionLab.html">SE EHDS Composition – Provsvarsdokument (GetLaboratoryOrderOutcome)</a></p></div><p><b>identifier</b>: <code>urn:oid:1.2.752.129.2.1.2.1</code>/LAB-2026-000123</p><p><b>status</b>: Final</p><p><b>type</b>: <span title="Koder:{http://loinc.org 11502-2}">Laboratory report</span></p><p><b>date</b>: 2026-12-01 09:40:00+0100</p><p><b>author</b>: <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e09">Lars Labbläkare at Klinisk kemi, Exempelsjukhuset (urn:oid:1.2.752.29.4.19#SE2321000016-LAB1) (urn:oid:1.2.752.29.4.19#SE2321000016-5678)</a></p><p><b>title</b>: Provsvar klinisk kemi</p><h3>Attesters</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Mode</b></td><td><b>Time</b></td><td><b>Party</b></td></tr><tr><td style="display: none">*</td><td>Legal</td><td>2026-12-01 09:45:00+0100</td><td><a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e09">Lars Labbläkare at Klinisk kemi, Exempelsjukhuset (urn:oid:1.2.752.29.4.19#SE2321000016-LAB1) (urn:oid:1.2.752.29.4.19#SE2321000016-5678)</a></td></tr></table><p><b>custodian</b>: <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e08">Exempelregionen (urn:oid:1.2.752.29.4.19#SE2321000016-15CQ)</a></p></div>
+        </text>
+        <identifier>
+          <system value="urn:oid:1.2.752.129.2.1.2.1"/>
+          <value value="LAB-2026-000123"/>
+        </identifier>
+        <status value="final"/>
+        <type>
+          <coding>
+            <system value="http://loinc.org"/>
+            <code value="11502-2"/>
+            <display value="Laboratory report"/>
+          </coding>
+        </type>
+        <subject>
+          <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e01"/>
+        </subject>
+        <date value="2026-12-01T09:40:00+01:00"/>
+        <author>
+          <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e09"/>
+        </author>
+        <title value="Provsvar klinisk kemi"/>
+        <attester>
+          <mode value="legal"/>
+          <time value="2026-12-01T09:45:00+01:00"/>
+          <party>
+            <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e09"/>
+          </party>
+        </attester>
+        <custodian>
+          <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e08"/>
+        </custodian>
+        <section>
+          <title value="Blodstatus och njurfunktion"/>
+          <code>
+            <coding>
+              <system value="http://loinc.org"/>
+              <code value="18719-5"/>
+              <display value="Chemistry studies (set)"/>
+            </coding>
+          </code>
+          <text>
+            <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><table><tr><th>Analys</th><th>Resultat</th></tr><tr><td>B-Hemoglobin</td><td>141 g/L</td></tr><tr><td>P-Kreatinin</td><td>118 µmol/L (H)</td></tr></table></div>
+          </text>
+          <entry>
+            <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e04"/>
+          </entry>
+          <entry>
+            <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e05"/>
+          </entry>
+        </section>
+      </Composition>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e03"/>
+    <resource>
+      <DiagnosticReport>
+        <id value="SEEHDSDiagnosticReportLabExample"/>
+        <meta>
+          <profile value="https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSDiagnosticReportLab"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="DiagnosticReport_SEEHDSDiagnosticReportLabExample"> </a><p class="res-header-id"><b>Genererad berättande text: DiagnosticReport SEEHDSDiagnosticReportLabExample</b></p><a name="SEEHDSDiagnosticReportLabExample"> </a><a name="hcSEEHDSDiagnosticReportLabExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSDiagnosticReportLab.html">SE EHDS DiagnosticReport – Provsvar (GetLaboratoryOrderOutcome)</a></p></div><h2><span title="Koder:{http://loinc.org 11502-2}">Klinisk kemi</span> (<span title="Koder:{http://terminology.hl7.org/CodeSystem/v2-0074 CH}">Chemistry</span>) </h2><table class="grid"><tr><td>Subjekt</td><td>Tolvan Tolvansson  (inget angivet kön), Födelsedatum: 1912-12-12 ( http://electronichealth.se/identifier/personnummer#191212121212)</td></tr><tr><td>När för</td><td>2026-12-01 07:55:00+0100</td></tr><tr><td>Rapporterad</td><td>2026-12-01 09:40:00+0100</td></tr><tr><td>Utförare</td><td> <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e07">Klinisk kemi, Exempelsjukhuset (urn:oid:1.2.752.29.4.19#SE2321000016-LAB1)</a></td></tr><tr><td>Identifierare</td><td> <code>urn:oid:1.2.752.129.2.1.2.1</code>/LAB-2026-000123</td></tr></table><p><b>Rapportdetaljer</b></p><table class="grid"><tr><td><b>Kod</b></td><td><b>Värde</b></td><td><b>Referensintervall</b></td><td><b>Flaggor</b></td></tr><tr><td><a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e04"><span title="Koder:{http://npu-terminology.org NPU28309}">B-Hemoglobin</span></a></td><td>141 g/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodg/L = 'g/L')</span></td><td>117 g/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodg/L = 'g/L')</span> - 153 g/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodg/L = 'g/L')</span></td><td>Final</td></tr><tr><td><a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e05"><span title="Koder:{http://npu-terminology.org NPU04998}">P-Kreatinin</span></a></td><td>118 µmol/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodumol/L = 'umol/L')</span></td><td>45 µmol/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodumol/L = 'umol/L')</span> - 90 µmol/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodumol/L = 'umol/L')</span></td><td>Final, <span title="Koder:{http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation H}">High</span></td></tr></table></div>
+        </text>
+        <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-DiagnosticReport.composition">
+          <valueReference>
+            <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e02"/>
+          </valueReference>
+        </extension>
+        <identifier>
+          <system value="urn:oid:1.2.752.129.2.1.2.1"/>
+          <value value="LAB-2026-000123"/>
+        </identifier>
+        <status value="final"/>
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v2-0074"/>
+            <code value="CH"/>
+            <display value="Chemistry"/>
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://loinc.org"/>
+            <code value="11502-2"/>
+            <display value="Laboratory report"/>
+          </coding>
+          <text value="Klinisk kemi"/>
+        </code>
+        <subject>
+          <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e01"/>
+        </subject>
+        <effectiveDateTime value="2026-12-01T07:55:00+01:00"/>
+        <issued value="2026-12-01T09:40:00.000+01:00"/>
+        <performer>
+          <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e07"/>
+        </performer>
+        <specimen>
+          <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e06"/>
+        </specimen>
+        <result>
+          <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e04"/>
+        </result>
+        <result>
+          <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e05"/>
+        </result>
+      </DiagnosticReport>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e04"/>
+    <resource>
+      <Observation>
+        <id value="SEEHDSObservationLabHbExample"/>
+        <meta>
+          <profile value="https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSObservationLab"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Observation_SEEHDSObservationLabHbExample"> </a><p class="res-header-id"><b>Genererad berättande text: Observation SEEHDSObservationLabHbExample</b></p><a name="SEEHDSObservationLabHbExample"> </a><a name="hcSEEHDSObservationLabHbExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSObservationLab.html">SE EHDS Observation – Laboratoriesvar (GetLaboratoryOrderOutcome)</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Koder:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}">Laboratory</span></p><p><b>code</b>: <span title="Koder:{http://npu-terminology.org NPU28309}">B-Hemoglobin</span></p><p><b>subject</b>: <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e01">Tolvan Tolvansson  (inget angivet kön), Födelsedatum: 1912-12-12 ( http://electronichealth.se/identifier/personnummer#191212121212)</a></p><p><b>effective</b>: 2026-12-01 07:55:00+0100</p><p><b>performer</b>: <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e07">Klinisk kemi, Exempelsjukhuset (urn:oid:1.2.752.29.4.19#SE2321000016-LAB1)</a></p><p><b>value</b>: 141 g/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodg/L = 'g/L')</span></p><p><b>specimen</b>: <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e06">Specimen: identifier = urn:oid:1.2.752.129.2.1.2.1#PROV-778899; type = Venblod</a></p><h3>ReferenceRanges</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Low</b></td><td><b>High</b></td></tr><tr><td style="display: none">*</td><td>117 g/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodg/L = 'g/L')</span></td><td>153 g/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodg/L = 'g/L')</span></td></tr></table></div>
+        </text>
+        <status value="final"/>
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/observation-category"/>
+            <code value="laboratory"/>
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://npu-terminology.org"/>
+            <code value="NPU28309"/>
+            <display value="B—Haemoglobin; mass c. = ? g/L"/>
+          </coding>
+          <text value="B-Hemoglobin"/>
+        </code>
+        <subject>
+          <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e01"/>
+        </subject>
+        <effectiveDateTime value="2026-12-01T07:55:00+01:00"/>
+        <performer>
+          <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e07"/>
+        </performer>
+        <valueQuantity>
+          <value value="141"/>
+          <unit value="g/L"/>
+          <system value="http://unitsofmeasure.org"/>
+          <code value="g/L"/>
+        </valueQuantity>
+        <specimen>
+          <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e06"/>
+        </specimen>
+        <referenceRange>
+          <low>
+            <value value="117"/>
+            <unit value="g/L"/>
+            <system value="http://unitsofmeasure.org"/>
+            <code value="g/L"/>
+          </low>
+          <high>
+            <value value="153"/>
+            <unit value="g/L"/>
+            <system value="http://unitsofmeasure.org"/>
+            <code value="g/L"/>
+          </high>
+        </referenceRange>
+      </Observation>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e05"/>
+    <resource>
+      <Observation>
+        <id value="SEEHDSObservationLabKreaExample"/>
+        <meta>
+          <profile value="https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSObservationLab"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Observation_SEEHDSObservationLabKreaExample"> </a><p class="res-header-id"><b>Genererad berättande text: Observation SEEHDSObservationLabKreaExample</b></p><a name="SEEHDSObservationLabKreaExample"> </a><a name="hcSEEHDSObservationLabKreaExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSObservationLab.html">SE EHDS Observation – Laboratoriesvar (GetLaboratoryOrderOutcome)</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Koder:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}">Laboratory</span></p><p><b>code</b>: <span title="Koder:{http://npu-terminology.org NPU04998}">P-Kreatinin</span></p><p><b>subject</b>: <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e01">Tolvan Tolvansson  (inget angivet kön), Födelsedatum: 1912-12-12 ( http://electronichealth.se/identifier/personnummer#191212121212)</a></p><p><b>effective</b>: 2026-12-01 07:55:00+0100</p><p><b>performer</b>: <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e07">Klinisk kemi, Exempelsjukhuset (urn:oid:1.2.752.29.4.19#SE2321000016-LAB1)</a></p><p><b>value</b>: 118 µmol/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodumol/L = 'umol/L')</span></p><p><b>interpretation</b>: <span title="Koder:{http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation H}">High</span></p><p><b>specimen</b>: <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e06">Specimen: identifier = urn:oid:1.2.752.129.2.1.2.1#PROV-778899; type = Venblod</a></p><h3>ReferenceRanges</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Low</b></td><td><b>High</b></td></tr><tr><td style="display: none">*</td><td>45 µmol/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodumol/L = 'umol/L')</span></td><td>90 µmol/L<span style="background: LightGoldenRodYellow"> (Detaljer: UCUM  kodumol/L = 'umol/L')</span></td></tr></table></div>
+        </text>
+        <status value="final"/>
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/observation-category"/>
+            <code value="laboratory"/>
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://npu-terminology.org"/>
+            <code value="NPU04998"/>
+            <display value="P—Creatininium; subst.c.(enz.) = ? µmol/L"/>
+          </coding>
+          <text value="P-Kreatinin"/>
+        </code>
+        <subject>
+          <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e01"/>
+        </subject>
+        <effectiveDateTime value="2026-12-01T07:55:00+01:00"/>
+        <performer>
+          <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e07"/>
+        </performer>
+        <valueQuantity>
+          <value value="118"/>
+          <unit value="µmol/L"/>
+          <system value="http://unitsofmeasure.org"/>
+          <code value="umol/L"/>
+        </valueQuantity>
+        <interpretation>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"/>
+            <code value="H"/>
+            <display value="High"/>
+          </coding>
+        </interpretation>
+        <specimen>
+          <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e06"/>
+        </specimen>
+        <referenceRange>
+          <low>
+            <value value="45"/>
+            <unit value="µmol/L"/>
+            <system value="http://unitsofmeasure.org"/>
+            <code value="umol/L"/>
+          </low>
+          <high>
+            <value value="90"/>
+            <unit value="µmol/L"/>
+            <system value="http://unitsofmeasure.org"/>
+            <code value="umol/L"/>
+          </high>
+        </referenceRange>
+      </Observation>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e01"/>
+    <resource>
+      <Patient>
+        <id value="SEEHDSLabPatientInline"/>
+        <meta>
+          <profile value="https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSPatient"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Patient_SEEHDSLabPatientInline"> </a><p class="res-header-id"><b>Genererad berättande text: Patient SEEHDSLabPatientInline</b></p><a name="SEEHDSLabPatientInline"> </a><a name="hcSEEHDSLabPatientInline"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSPatient.html">SE EHDS Patient</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Tolvan Tolvansson  (inget angivet kön), Födelsedatum: 1912-12-12 ( http://electronichealth.se/identifier/personnummer#191212121212)</p><hr/></div>
+        </text>
+        <identifier>
+          <system value="http://electronichealth.se/identifier/personnummer"/>
+          <value value="191212121212"/>
+        </identifier>
+        <name>
+          <family value="Tolvansson"/>
+          <given value="Tolvan"/>
+        </name>
+        <birthDate value="1912-12-12"/>
+      </Patient>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e06"/>
+    <resource>
+      <Specimen>
+        <id value="SEEHDSLabSpecimenInline"/>
+        <meta>
+          <profile value="http://hl7.eu/fhir/laboratory/StructureDefinition/Specimen-eu-lab"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Specimen_SEEHDSLabSpecimenInline"> </a><p class="res-header-id"><b>Genererad berättande text: Specimen SEEHDSLabSpecimenInline</b></p><a name="SEEHDSLabSpecimenInline"> </a><a name="hcSEEHDSLabSpecimenInline"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="http://hl7.eu/fhir/laboratory/2.1.0/StructureDefinition-Specimen-eu-lab.html">Specimen: Laboratory</a></p></div><p><b>identifier</b>: <code>urn:oid:1.2.752.129.2.1.2.1</code>/PROV-778899</p><p><b>type</b>: <span title="Koder:{http://snomed.info/sct 119297000}">Venblod</span></p><p><b>subject</b>: <a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e01">Tolvan Tolvansson  (inget angivet kön), Födelsedatum: 1912-12-12 ( http://electronichealth.se/identifier/personnummer#191212121212)</a></p><h3>Collections</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Collected[x]</b></td></tr><tr><td style="display: none">*</td><td>2026-12-01 07:55:00+0100</td></tr></table></div>
+        </text>
+        <identifier>
+          <system value="urn:oid:1.2.752.129.2.1.2.1"/>
+          <value value="PROV-778899"/>
+        </identifier>
+        <type>
+          <coding>
+            <system value="http://snomed.info/sct"/>
+            <code value="119297000"/>
+            <display value="Blood specimen"/>
+          </coding>
+          <text value="Venblod"/>
+        </type>
+        <subject>
+          <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e01"/>
+        </subject>
+        <collection>
+          <collectedDateTime value="2026-12-01T07:55:00+01:00"/>
+        </collection>
+      </Specimen>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e07"/>
+    <resource>
+      <Organization>
+        <id value="SEEHDSLabOrgUnitInline"/>
+        <meta>
+          <profile value="https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSOrganization"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Organization_SEEHDSLabOrgUnitInline"> </a><p class="res-header-id"><b>Genererad berättande text: Organization SEEHDSLabOrgUnitInline</b></p><a name="SEEHDSLabOrgUnitInline"> </a><a name="hcSEEHDSLabOrgUnitInline"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSOrganization.html">SE EHDS Organization – Organisationsenhet</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Klinisk kemi, Exempelsjukhuset (urn:oid:1.2.752.29.4.19#SE2321000016-LAB1)</p><hr/></div>
+        </text>
+        <identifier>
+          <system value="urn:oid:1.2.752.29.4.19"/>
+          <value value="SE2321000016-LAB1"/>
+        </identifier>
+        <name value="Klinisk kemi, Exempelsjukhuset"/>
+      </Organization>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e08"/>
+    <resource>
+      <Organization>
+        <id value="SEEHDSLabCareProviderInline"/>
+        <meta>
+          <profile value="https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSOrganization"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Organization_SEEHDSLabCareProviderInline"> </a><p class="res-header-id"><b>Genererad berättande text: Organization SEEHDSLabCareProviderInline</b></p><a name="SEEHDSLabCareProviderInline"> </a><a name="hcSEEHDSLabCareProviderInline"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSOrganization.html">SE EHDS Organization – Organisationsenhet</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Exempelregionen (urn:oid:1.2.752.29.4.19#SE2321000016-15CQ)</p><hr/></div>
+        </text>
+        <identifier>
+          <system value="urn:oid:1.2.752.29.4.19"/>
+          <value value="SE2321000016-15CQ"/>
+        </identifier>
+        <name value="Exempelregionen"/>
+      </Organization>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e09"/>
+    <resource>
+      <PractitionerRole>
+        <id value="SEEHDSLabSignerInline"/>
+        <meta>
+          <profile value="https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSPractitionerRole"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="PractitionerRole_SEEHDSLabSignerInline"> </a><p class="res-header-id"><b>Genererad berättande text: PractitionerRole SEEHDSLabSignerInline</b></p><a name="SEEHDSLabSignerInline"> </a><a name="hcSEEHDSLabSignerInline"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-SEEHDSPractitionerRole.html">SE EHDS PractitionerRole – Hälso- och sjukvårdspersonal i uppdrag</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Lars Labbläkare at Klinisk kemi, Exempelsjukhuset (urn:oid:1.2.752.29.4.19#SE2321000016-LAB1) (urn:oid:1.2.752.29.4.19#SE2321000016-5678)</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="The practitioner who is able to provide the services in this role">Practitioner:</td><td colspan="3">Lars Labbläkare</td></tr><tr><td style="background-color: #f3f5da" title="The organization where the practitioner performs the roles">Organization:</td><td colspan="3"><a href="Bundle-SEEHDSBundleLabExample.html#urn-uuid-5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e07">Klinisk kemi, Exempelsjukhuset (urn:oid:1.2.752.29.4.19#SE2321000016-LAB1)</a></td></tr></table></div>
+        </text>
+        <identifier>
+          <system value="urn:oid:1.2.752.29.4.19"/>
+          <value value="SE2321000016-5678"/>
+        </identifier>
+        <practitioner>
+          <display value="Lars Labbläkare"/>
+        </practitioner>
+        <organization>
+          <reference value="urn:uuid:5b2f3c4d-1a2b-4c3d-8e9f-0a1b2c3d4e07"/>
+        </organization>
+      </PractitionerRole>
+    </resource>
+  </entry>
+</Bundle>

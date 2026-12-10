@@ -4,7 +4,7 @@
   <id value="SEEHDSCompositionCareDocumentation"/>
   <language value="sv"/>
   <text>
-    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: StructureDefinition SEEHDSCompositionCareDocumentation</b></p><a name="SEEHDSCompositionCareDocumentation"> </a><a name="hcSEEHDSCompositionCareDocumentation"> </a><table border="0" cellpadding="0" cellspacing="0" class="xhtTableBorder0"><tr class="xhtRowBorder1"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Elementets logiska namn">Namn</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Information om användningen av elementet">Flaggor</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Lägsta och högsta antal gånger elementet kan förekomma i instansen">Kard.</a></th><th scope="col" style="; width: 100px" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Referens till elementets typ">Typ</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Ytterligare information om elementet">Beskrivning &amp; begränsningar</a><span style="float: right"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC" alt="doco" style="background-color: inherit"/></a></span></th></tr><tr class="xhtRowBorder0 xhtRowEven"><td style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resurs" class="hierarchy"/> <a href="StructureDefinition-SEEHDSCompositionCareDocumentation-definitions.html#Composition">Composition</a><a name="Composition"> </a></td><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">0</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">*</span></td><td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-composition-eu-core.html">CompositionEuCore</a></td><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">A set of resources composed into a single coherent clinical statement with clinical attestation</span></td></tr>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: StructureDefinition SEEHDSCompositionCareDocumentation</b></p><a name="SEEHDSCompositionCareDocumentation"> </a><a name="hcSEEHDSCompositionCareDocumentation"> </a><table border="0" cellpadding="0" cellspacing="0" class="xhtTableBorder0"><tr class="xhtRowBorder1"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Elementets logiska namn">Namn</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Information om användningen av elementet">Flaggor</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Lägsta och högsta antal gånger elementet kan förekomma i instansen">Kard.</a></th><th scope="col" style="; width: 100px" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Referens till elementets typ">Typ</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Ytterligare information om elementet">Beskrivning &amp; begränsningar</a><span style="float: right"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC" alt="doco" style="background-color: inherit"/></a></span></th></tr><tr class="xhtRowBorder0 xhtRowEven"><td style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resurs" class="hierarchy"/> <a href="StructureDefinition-SEEHDSCompositionCareDocumentation-definitions.html#Composition">Composition</a><a name="Composition"> </a></td><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">0</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">*</span></td><td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.eu/fhir/base/2.0.1/StructureDefinition-composition-eu-core.html">CompositionEuCore(2.0.1)</a></td><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">A set of resources composed into a single coherent clinical statement with clinical attestation</span></td></tr>
 <tr class="xhtRowBorder0 xhtRowOdd"><td style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_element.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Element" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition.</span><a href="StructureDefinition-SEEHDSCompositionCareDocumentation-definitions.html#Composition.meta">meta</a><a name="Composition.meta"> </a></td><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0"/></tr>
 <tr class="xhtRowBorder0 xhtRowEven"><td style="background-image: url(tbl_bck103.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice.png" alt="" style="background-color: white; background-color: inherit" title="Skivdefinition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition.meta.</span><a href="StructureDefinition-SEEHDSCompositionCareDocumentation-definitions.html#Composition.meta.security" class="xhtPieceItalic">Skivor för security</a><a name="Composition.meta.security"> </a></td><td style="" class="hierarchy xhtCellBorder0"><span style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="Detta element måste stödjas" class="xhtPieceItalic">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> Detta element måste stödjas. </span></td><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceItalic"/><span class="xhtPieceItalic xhtPieceDeEmphasized">0</span><span class="xhtPieceItalic xhtPieceDeEmphasized">..</span><span class="xhtPieceItalic xhtPieceDeEmphasized">*</span></td><td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Coding" class="xhtPieceItalic xhtPieceDeEmphasized">Coding</a></td><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceItalic xhtPieceDeEmphasized">Security Labels applied to this resource</span><br class="xhtPieceItalic"/><span class="xhtPieceBold xhtPieceItalic">Skiva: </span><span class="xhtPieceItalic">Oordnad, Öppen av value:code</span><br class="xhtPieceItalic"/><span class="xhtPieceBold xhtPieceItalic">Slicing Note: </span><span class="xhtPieceItalic">The rules on this element (including its children) apply to all the slices, but are not repeated in them</span></td></tr>
 <tr class="xhtRowBorder0 xhtRowOdd"><td style="background-image: url(tbl_bck1024.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Skivobjekt" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition.meta.Skivor för security.</span><a href="StructureDefinition-SEEHDSCompositionCareDocumentation-definitions.html#Composition.meta.security:nopat" title="Skiva nopat: Anges när approvedForPatient i tjänstekontraktets header är false. Utelämnas när värdet är true. Koden är NOPAT från v3-ActCode (inte NOPATIENT, som inte finns i kodverket).">security:nopat</a><a name="Composition.meta.security:nopat"> </a></td><td style="" class="hierarchy xhtCellBorder0"><span style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="Detta element måste stödjas">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> Detta element måste stödjas. </span></td><td style="" class="hierarchy xhtCellBorder0">0..1</td><td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Coding" class="xhtPieceDeEmphasized">Coding</a></td><td style="" class="hierarchy xhtCellBorder0">Ej för patient (approvedForPatient = false i TK-headern) – se PDL-001<br/><span class="xhtPieceBold">Obligatoriskt mönster: </span><div><pre class="json"><code>{
@@ -26,11 +26,11 @@
 <tr><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Förklaring för detta format"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC" alt="doco" style="background-color: inherit"/> Dokumentation för detta format</a></td></tr></table></div>
   </text>
   <url value="https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSCompositionCareDocumentation"/>
-  <version value="0.12.0"/>
+  <version value="0.13.0"/>
   <name value="SEEHDSCompositionCareDocumentation"/>
   <title value="SE EHDS Composition – Strukturerad journalanteckning från DocBook (GetCareDocumentation)"/>
   <status value="draft"/>
-  <date value="2026-11-18T20:53:46+00:00"/>
+  <date value="2026-12-10T10:47:20+00:00"/>
   <publisher value="Inera AB"/>
   <contact>
     <name value="Inera AB"/>
@@ -76,11 +76,11 @@
   <kind value="resource"/>
   <abstract value="false"/>
   <type value="Composition"/>
-  <baseDefinition value="http://hl7.eu/fhir/base/StructureDefinition/composition-eu-core"/>
+  <baseDefinition value="http://hl7.eu/fhir/base/StructureDefinition/composition-eu-core|2.0.1"/>
   <derivation value="constraint"/>
   <snapshot>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version">
-      <valueString value="2.0.0-ballot"/>
+      <valueString value="2.0.1"/>
     </extension>
     <element id="Composition">
       <path value="Composition"/>
@@ -532,7 +532,7 @@
     </element>
     <element id="Composition.language">
       <path value="Composition.language"/>
-      <short value="Language of the resource content"/>
+      <short value="Language of the composition content"/>
       <definition value="The base language in which the resource is written."/>
       <comment value="Language is provided to support indexing and accessibility (typically, services such as text to speech use the language tag). The html language tag in the narrative applies  to the narrative. The language tag on the resource may be used to specify the language of other presentations generated from the data in the resource. Not all the content has to be in the base language. The Resource.language should not be assumed to apply to the narrative automatically. If a language is specified, it should it also be specified on the div element in the html (see rules in HTML5 for information about the relationship between xml:lang and the html lang attribute)."/>
       <min value="0"/>
@@ -670,8 +670,9 @@
     <element id="Composition.extension:version">
       <path value="Composition.extension"/>
       <sliceName value="version"/>
-      <short value="An explicitly assigned identifer of a variation of the content in the Composition"/>
-      <definition value="This cross-version extension represents Composition.version from http://hl7.org/fhir/StructureDefinition/Composition|5.0.0 for use in FHIR R4."/>
+      <short value="R5: An explicitly assigned identifer of a variation of the content in the Composition (new)"/>
+      <definition value="R5: `Composition.version` (new:string)"/>
+      <comment value="Element `Composition.version` has a context of Composition based on following the parent source element upwards and mapping to `Composition`.&#xA;Element `Composition.version` has no mapping targets in FHIR R4. Typically, this is because the element has been added (is a new element).&#xA;While each resource, including the composition itself, has its own version identifier, this is a formal identifier for the logical version of the Composition as a whole. It would remain constant if the resources were moved to a new server, and all got new individual resource versions, for example."/>
       <min value="0"/>
       <max value="1"/>
       <base>
@@ -681,7 +682,7 @@
       </base>
       <type>
         <code value="Extension"/>
-        <profile value="http://hl7.org/fhir/5.0/StructureDefinition/extension-Composition.version"/>
+        <profile value="http://hl7.org/fhir/5.0/StructureDefinition/extension-Composition.version|0.1.0"/>
       </type>
       <condition value="ele-1"/>
       <constraint>
@@ -799,7 +800,8 @@
     <element id="Composition.extension:version.value[x]">
       <path value="Composition.extension.value[x]"/>
       <short value="An explicitly assigned identifer of a variation of the content in the Composition"/>
-      <definition value="This cross-version extension represents Composition.version from http://hl7.org/fhir/StructureDefinition/Composition|5.0.0 for use in FHIR R4."/>
+      <definition value="An explicitly assigned identifer of a variation of the content in the Composition."/>
+      <comment value="While each resource, including the composition itself, has its own version identifier, this is a formal identifier for the logical version of the Composition as a whole. It would remain constant if the resources were moved to a new server, and all got new individual resource versions, for example."/>
       <min value="0"/>
       <max value="1"/>
       <base>
@@ -839,7 +841,7 @@
       </base>
       <type>
         <code value="Extension"/>
-        <profile value="http://hl7.eu/fhir/StructureDefinition/information-recipient"/>
+        <profile value="http://hl7.eu/fhir/StructureDefinition/information-recipient|1.3.1"/>
       </type>
       <condition value="ele-1"/>
       <constraint>
@@ -967,11 +969,11 @@
       </base>
       <type>
         <code value="Reference"/>
-        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core"/>
-        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core"/>
-        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core"/>
+        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core|2.0.1"/>
+        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core|2.0.1"/>
+        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core|2.0.1"/>
         <targetProfile value="http://hl7.org/fhir/StructureDefinition/Device"/>
-        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/patient-eu-core"/>
+        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/patient-eu-core|2.0.1"/>
         <targetProfile value="http://hl7.org/fhir/StructureDefinition/RelatedPerson"/>
       </type>
       <constraint>
@@ -1003,7 +1005,7 @@
       </base>
       <type>
         <code value="Extension"/>
-        <profile value="http://hl7.eu/fhir/extensions/StructureDefinition/composition-diagnosticReportReference"/>
+        <profile value="http://hl7.eu/fhir/extensions/StructureDefinition/composition-diagnosticReportReference|1.3.1"/>
       </type>
       <condition value="ele-1"/>
       <constraint>
@@ -1070,7 +1072,7 @@
     <element id="Composition.identifier">
       <path value="Composition.identifier"/>
       <short value="Journaluppgiftens id (careDocumentation.header.record.id) – samma som DocumentReference.masterIdentifier"/>
-      <definition value="Identifiers assigned to this report by the performer or other systems. Should remain stable across versions of the report."/>
+      <definition value="Identifiers assigned to this document by the performer or other systems. Should remain stable across versions of the report."/>
       <comment value="Similar to ClinicalDocument/setId in CDA. See discussion in resource definition for how these relate."/>
       <min value="1"/>
       <max value="1"/>
@@ -1228,14 +1230,6 @@
     </element>
     <element id="Composition.category">
       <path value="Composition.category"/>
-      <slicing>
-        <discriminator>
-          <type value="value"/>
-          <path value="$this"/>
-        </discriminator>
-        <ordered value="false"/>
-        <rules value="open"/>
-      </slicing>
       <short value="Document Category"/>
       <definition value="A categorization for the type of the composition - helps for indexing and searching. This may be implied by or derived from the code specified in the Composition Type."/>
       <comment value="This is a metadata field from [XDS/MHD](http://wiki.ihe.net/index.php?title=Mobile_access_to_Health_Documents_(MHD))."/>
@@ -1267,58 +1261,6 @@
         <strength value="example"/>
         <description value="High-level kind of a clinical document at a macro level."/>
         <valueSet value="http://hl7.org/fhir/ValueSet/document-classcodes|4.0.1"/>
-      </binding>
-      <mapping>
-        <identity value="workflow"/>
-        <map value="Event.subject"/>
-      </mapping>
-      <mapping>
-        <identity value="w5"/>
-        <map value="FiveWs.class"/>
-      </mapping>
-      <mapping>
-        <identity value="rim"/>
-        <map value=".outboundRelationship[typeCode=&quot;COMP].target[classCode=&quot;LIST&quot;, moodCode=&quot;EVN&quot;].code"/>
-      </mapping>
-      <mapping>
-        <identity value="cda"/>
-        <map value="n/a"/>
-      </mapping>
-      <mapping>
-        <identity value="fhirdocumentreference"/>
-        <map value="DocumenttReference.category"/>
-      </mapping>
-    </element>
-    <element id="Composition.category:ehds-category">
-      <path value="Composition.category"/>
-      <sliceName value="ehds-category"/>
-      <short value="EHDS Priority Category"/>
-      <definition value="A categorization for the type of the composition - helps for indexing and searching. This may be implied by or derived from the code specified in the Composition Type."/>
-      <comment value="This is a metadata field from [XDS/MHD](http://wiki.ihe.net/index.php?title=Mobile_access_to_Health_Documents_(MHD))."/>
-      <requirements value="Helps humans to assess whether the composition is of interest when viewing an index of compositions or documents."/>
-      <min value="0"/>
-      <max value="*"/>
-      <base>
-        <path value="Composition.category"/>
-        <min value="0"/>
-        <max value="*"/>
-      </base>
-      <type>
-        <code value="CodeableConcept"/>
-      </type>
-      <constraint>
-        <key value="ele-1"/>
-        <severity value="error"/>
-        <human value="All FHIR elements must have a @value or children"/>
-        <expression value="hasValue() or (children().count() &gt; id.count())"/>
-        <xpath value="@value|f:*|h:div"/>
-        <source value="http://hl7.org/fhir/StructureDefinition/Element"/>
-      </constraint>
-      <isModifier value="false"/>
-      <isSummary value="true"/>
-      <binding>
-        <strength value="required"/>
-        <valueSet value="http://hl7.eu/fhir/base/ValueSet/ehdsCategories-eu"/>
       </binding>
       <mapping>
         <identity value="workflow"/>
@@ -1864,11 +1806,11 @@
       </base>
       <type>
         <code value="Reference"/>
-        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/patient-eu-core"/>
+        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/patient-eu-core|2.0.1"/>
         <targetProfile value="http://hl7.org/fhir/StructureDefinition/RelatedPerson"/>
-        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core"/>
-        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core"/>
-        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core"/>
+        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core|2.0.1"/>
+        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core|2.0.1"/>
+        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core|2.0.1"/>
       </type>
       <constraint>
         <key value="ele-1"/>
@@ -2123,7 +2065,7 @@
       <short value="Who attested the composition"/>
       <definition value="Who attested the composition in the specified way."/>
       <requirements value="Identifies who has taken on the responsibility for accuracy of the composition content."/>
-      <min value="0"/>
+      <min value="1"/>
       <max value="1"/>
       <base>
         <path value="Composition.attester.party"/>
@@ -2132,8 +2074,8 @@
       </base>
       <type>
         <code value="Reference"/>
-        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core"/>
-        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core"/>
+        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core|2.0.1"/>
+        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core|2.0.1"/>
       </type>
       <constraint>
         <key value="ele-1"/>
@@ -2158,9 +2100,9 @@
         <map value=".authenticator.assignedEnttty"/>
       </mapping>
     </element>
-    <element id="Composition.attester:resultValidator">
+    <element id="Composition.attester:validator">
       <path value="Composition.attester"/>
-      <sliceName value="resultValidator"/>
+      <sliceName value="validator"/>
       <short value="Attests to accuracy of composition"/>
       <definition value="A participant who has attested to the accuracy of the composition/document."/>
       <comment value="Only list each attester once."/>
@@ -2198,7 +2140,7 @@
         <map value="DocumentReference.authenticator"/>
       </mapping>
     </element>
-    <element id="Composition.attester:resultValidator.id">
+    <element id="Composition.attester:validator.id">
       <path value="Composition.attester.id"/>
       <representation value="xmlAttr"/>
       <short value="Unique id for inter-element referencing"/>
@@ -2223,7 +2165,7 @@
         <map value="n/a"/>
       </mapping>
     </element>
-    <element id="Composition.attester:resultValidator.extension">
+    <element id="Composition.attester:validator.extension">
       <path value="Composition.attester.extension"/>
       <short value="Additional content defined by implementations"/>
       <definition value="May be used to represent additional information that is not part of the basic definition of the element. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension."/>
@@ -2263,7 +2205,7 @@
         <map value="n/a"/>
       </mapping>
     </element>
-    <element id="Composition.attester:resultValidator.modifierExtension">
+    <element id="Composition.attester:validator.modifierExtension">
       <path value="Composition.attester.modifierExtension"/>
       <short value="Extensions that cannot be ignored even if unrecognized"/>
       <definition value="May be used to represent additional information that is not part of the basic definition of the element and that modifies the understanding of the element in which it is contained and/or the understanding of the containing element's descendants. Usually modifier elements provide negation or qualification. To make the use of extensions safe and manageable, there is a strict set of governance applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension. Applications processing a resource are required to check for modifier extensions.&#xA;&#xA;Modifier extensions SHALL NOT change the meaning of any elements on Resource or DomainResource (including cannot change the meaning of modifierExtension itself)."/>
@@ -2306,7 +2248,7 @@
         <map value="N/A"/>
       </mapping>
     </element>
-    <element id="Composition.attester:resultValidator.mode">
+    <element id="Composition.attester:validator.mode">
       <path value="Composition.attester.mode"/>
       <short value="personal | professional | legal | official"/>
       <definition value="The type of attestation the authenticator offers."/>
@@ -2349,7 +2291,7 @@
         <map value="implied by .authenticator/.legalAuthenticator"/>
       </mapping>
     </element>
-    <element id="Composition.attester:resultValidator.time">
+    <element id="Composition.attester:validator.time">
       <path value="Composition.attester.time"/>
       <short value="When the composition was attested"/>
       <definition value="When the composition was attested by the party."/>
@@ -2383,12 +2325,12 @@
         <map value=".authenticator.time"/>
       </mapping>
     </element>
-    <element id="Composition.attester:resultValidator.party">
+    <element id="Composition.attester:validator.party">
       <path value="Composition.attester.party"/>
       <short value="Who attested the composition"/>
       <definition value="Who attested the composition in the specified way."/>
       <requirements value="Identifies who has taken on the responsibility for accuracy of the composition content."/>
-      <min value="0"/>
+      <min value="1"/>
       <max value="1"/>
       <base>
         <path value="Composition.attester.party"/>
@@ -2397,8 +2339,8 @@
       </base>
       <type>
         <code value="Reference"/>
-        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core"/>
-        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core"/>
+        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core|2.0.1"/>
+        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core|2.0.1"/>
       </type>
       <constraint>
         <key value="ele-1"/>
@@ -2438,7 +2380,7 @@
       </base>
       <type>
         <code value="Reference"/>
-        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core"/>
+        <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core|2.0.1"/>
       </type>
       <constraint>
         <key value="ele-1"/>
@@ -2845,7 +2787,7 @@
     </element>
     <element id="Composition.event.code">
       <path value="Composition.event.code"/>
-      <short value="Code(s) that apply to the event being documented"/>
+      <short value="Event code"/>
       <definition value="This list of codes represents the main clinical acts, such as a colonoscopy or an appendectomy, being documented. In some cases, the event is inherent in the typeCode, such as a &quot;History and Physical Report&quot; in which the procedure being documented is necessarily a &quot;History and Physical&quot; act."/>
       <comment value="An event can further specialize the act inherent in the typeCode, such as where it is simply &quot;Procedure Report&quot; and the procedure was a &quot;colonoscopy&quot;. If one or more eventCodes are included, they SHALL NOT conflict with the values inherent in the classCode, practiceSettingCode or typeCode, as such a conflict would create an ambiguous situation. This short list of codes is provided to be used as key words for certain types of queries."/>
       <min value="0"/>
@@ -2891,7 +2833,7 @@
     </element>
     <element id="Composition.event.period">
       <path value="Composition.event.period"/>
-      <short value="The period covered by the documentation"/>
+      <short value="Event period"/>
       <definition value="The period of time covered by the documentation. There is no assertion that the documentation is a complete representation for this period, only that it documents events during this time."/>
       <min value="0"/>
       <max value="1"/>
@@ -3093,11 +3035,13 @@
         <code value="Extension"/>
         <profile value="http://hl7.org/fhir/StructureDefinition/note|5.3.0"/>
       </type>
+      <condition value="ele-1"/>
       <constraint>
         <key value="ele-1"/>
         <severity value="error"/>
         <human value="All FHIR elements must have a @value or children"/>
         <expression value="hasValue() or (children().count() &gt; id.count())"/>
+        <xpath value="@value|f:*|h:div"/>
         <source value="http://hl7.org/fhir/StructureDefinition/Element"/>
       </constraint>
       <constraint>
@@ -3105,6 +3049,7 @@
         <severity value="error"/>
         <human value="Must have either extensions or value[x], not both"/>
         <expression value="extension.exists() != value.exists()"/>
+        <xpath value="exists(f:extension)!=exists(f:*[starts-with(local-name(.), 'value')])"/>
         <source value="http://hl7.org/fhir/StructureDefinition/Extension"/>
       </constraint>
       <isModifier value="false"/>
@@ -3486,7 +3431,7 @@
         <human value="The narrative SHALL contain only the basic html formatting elements and attributes described in chapters 7-11 (except section 4 of chapter 9) and 15 of the HTML 4.0 standard, &lt;a&gt; elements (either name or href), images and internally contained style attributes"/>
         <expression value="htmlChecks()"/>
         <xpath value="not(descendant-or-self::*[not(local-name(.)=('a', 'abbr', 'acronym', 'b', 'big', 'blockquote', 'br', 'caption', 'cite', 'code', 'col', 'colgroup', 'dd', 'dfn', 'div', 'dl', 'dt', 'em', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'hr', 'i', 'img', 'li', 'ol', 'p', 'pre', 'q', 'samp', 'small', 'span', 'strong', 'sub', 'sup', 'table', 'tbody', 'td', 'tfoot', 'th', 'thead', 'tr', 'tt', 'ul', 'var'))]) and not(descendant-or-self::*/@*[not(name(.)=('abbr', 'accesskey', 'align', 'alt', 'axis', 'bgcolor', 'border', 'cellhalign', 'cellpadding', 'cellspacing', 'cellvalign', 'char', 'charoff', 'charset', 'cite', 'class', 'colspan', 'compact', 'coords', 'dir', 'frame', 'headers', 'height', 'href', 'hreflang', 'hspace', 'id', 'lang', 'longdesc', 'name', 'nowrap', 'rel', 'rev', 'rowspan', 'rules', 'scope', 'shape', 'span', 'src', 'start', 'style', 'summary', 'tabindex', 'title', 'type', 'valign', 'value', 'vspace', 'width'))])"/>
-        <source value="http://hl7.eu/fhir/base/StructureDefinition/composition-eu-core"/>
+        <source value="http://hl7.eu/fhir/base/StructureDefinition/composition-eu-core|2.0.1"/>
       </constraint>
       <constraint>
         <key value="txt-2"/>
@@ -3494,7 +3439,7 @@
         <human value="The narrative SHALL have some non-whitespace content"/>
         <expression value="htmlChecks()"/>
         <xpath value="descendant::text()[normalize-space(.)!=''] or descendant::h:img[@src]"/>
-        <source value="http://hl7.eu/fhir/base/StructureDefinition/composition-eu-core"/>
+        <source value="http://hl7.eu/fhir/base/StructureDefinition/composition-eu-core|2.0.1"/>
       </constraint>
       <isModifier value="false"/>
       <isSummary value="false"/>

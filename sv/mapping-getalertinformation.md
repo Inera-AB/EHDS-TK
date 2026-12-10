@@ -1,4 +1,4 @@
-# GetAlertInformation – Uppmärksamhetsinformation - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# GetAlertInformation – Uppmärksamhetsinformation - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## GetAlertInformation – Uppmärksamhetsinformation
 

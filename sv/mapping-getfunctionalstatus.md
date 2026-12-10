@@ -1,4 +1,4 @@
-# GetFunctionalStatus – Funktionstillstånd och ADL - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# GetFunctionalStatus – Funktionstillstånd och ADL - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## GetFunctionalStatus – Funktionstillstånd och ADL
 

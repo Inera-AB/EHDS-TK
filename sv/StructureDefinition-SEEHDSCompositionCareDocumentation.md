@@ -1,4 +1,4 @@
-# SE EHDS Composition – Strukturerad journalanteckning från DocBook (GetCareDocumentation) - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# SE EHDS Composition – Strukturerad journalanteckning från DocBook (GetCareDocumentation) - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## Resursprofil: SE EHDS Composition – Strukturerad journalanteckning från DocBook (GetCareDocumentation) 
 
@@ -23,13 +23,13 @@ Du kan också kontrollera [användningar i FHIR IG-statistiken](https://packages
 
 #### Begränsningar
 
-Denna struktur är härledd från [CompositionEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-composition-eu-core.html) 
+Denna struktur är härledd från [CompositionEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-composition-eu-core.html) 
 
 #### Terminologibindningar
 
 #### Begränsningar
 
-Denna struktur är härledd från [CompositionEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-composition-eu-core.html) 
+Denna struktur är härledd från [CompositionEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-composition-eu-core.html) 
 
  **Vy med nyckelelement** 
 
@@ -39,7 +39,7 @@ Denna struktur är härledd från [CompositionEuCore](http://hl7.eu/fhir/base/2.
 
  **Differentialvy** 
 
-Denna struktur är härledd från [CompositionEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-composition-eu-core.html) 
+Denna struktur är härledd från [CompositionEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-composition-eu-core.html) 
 
  **ÖgonblicksbildsvyView** 
 
@@ -47,7 +47,7 @@ Denna struktur är härledd från [CompositionEuCore](http://hl7.eu/fhir/base/2.
 
 #### Begränsningar
 
-Denna struktur är härledd från [CompositionEuCore](http://hl7.eu/fhir/base/2.0.0-ballot/StructureDefinition-composition-eu-core.html) 
+Denna struktur är härledd från [CompositionEuCore](http://hl7.eu/fhir/base/2.0.1/StructureDefinition-composition-eu-core.html) 
 
  
 
@@ -62,11 +62,11 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSCompositi
   "resourceType" : "StructureDefinition",
   "id" : "SEEHDSCompositionCareDocumentation",
   "url" : "https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSCompositionCareDocumentation",
-  "version" : "0.12.0",
+  "version" : "0.13.0",
   "name" : "SEEHDSCompositionCareDocumentation",
   "title" : "SE EHDS Composition – Strukturerad journalanteckning från DocBook (GetCareDocumentation)",
   "status" : "draft",
-  "date" : "2026-11-18T20:53:46+00:00",
+  "date" : "2026-12-10T10:47:20+00:00",
   "publisher" : "Inera AB",
   "contact" : [{
     "name" : "Inera AB",
@@ -112,7 +112,7 @@ Andra representationer av profilen: [CSV](../StructureDefinition-SEEHDSCompositi
   "kind" : "resource",
   "abstract" : false,
   "type" : "Composition",
-  "baseDefinition" : "http://hl7.eu/fhir/base/StructureDefinition/composition-eu-core",
+  "baseDefinition" : "http://hl7.eu/fhir/base/StructureDefinition/composition-eu-core|2.0.1",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{

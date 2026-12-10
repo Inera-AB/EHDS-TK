@@ -1,4 +1,4 @@
-# SE EHDS Resource Access Provider - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.12.0
+# SE EHDS Resource Access Provider - Inera EHDS Tjänstekontrakt – FHIR Implementation Guide v0.13.0
 
 ## CapabilityStatement: SE EHDS Resource Access Provider 
 
@@ -13,7 +13,7 @@
   "resourceType" : "CapabilityStatement",
   "id" : "SEEHDSResourceAccessProvider",
   "url" : "https://fhir.inera.se/ig/ehds-tk/CapabilityStatement/SEEHDSResourceAccessProvider",
-  "version" : "0.12.0",
+  "version" : "0.13.0",
   "name" : "SEEHDSResourceAccessProvider",
   "title" : "SE EHDS Resource Access Provider",
   "status" : "draft",
@@ -27,7 +27,7 @@
       "value" : "https://www.inera.se"
     }]
   }],
-  "description" : "Krav på ett FHIR-API som tillhandahåller data från RIVTA-tjänstekontrakten enligt denna IG.\nBygger på EURIDICE (EU Health Data API) Resource Access Provider och anger vilka profiler i\ndenna IG som resurserna ska följa.",
+  "description" : "Krav på ett FHIR-API som tillhandahåller data från RIVTA-tjänstekontrakten enligt denna IG.\nBygger på EURIDICE (EU Health Data API) Resource Access Provider och anger vilka profiler i\ndenna IG som resurserna ska följa.\n\nProvsvar (GetLaboratoryOrderOutcome) är i EURIDICE i första hand dokument, se\nSEEHDSDocumentAccessProvider. DiagnosticReport, Observation och Specimen för provsvar\nfinns här som komplement, så att enskilda analyser kan sökas.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -36,7 +36,7 @@
     }]
   }],
   "kind" : "requirements",
-  "instantiates" : ["http://hl7.eu/fhir/health-data-api/CapabilityStatement/resource-access-provider-eu-api"],
+  "instantiates" : ["http://hl7.eu/fhir/health-data-api/CapabilityStatement/EEHRxF-ResourceAccessProvider"],
   "fhirVersion" : "4.0.1",
   "format" : ["json", "xml"],
   "rest" : [{
@@ -89,7 +89,12 @@
     },
     {
       "type" : "Composition",
-      "supportedProfile" : ["https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSCompositionCareDocumentation"]
+      "supportedProfile" : ["https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSCompositionCareDocumentation",
+      "https://fhir.inera.se/ig/ehds-tk/StructureDefinition/SEEHDSCompositionLab"]
+    },
+    {
+      "type" : "Specimen",
+      "supportedProfile" : ["http://hl7.eu/fhir/laboratory/StructureDefinition/Specimen-eu-lab"]
     },
     {
       "type" : "CarePlan",
