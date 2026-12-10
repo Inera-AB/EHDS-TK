@@ -6,7 +6,7 @@ description: >-
   FHIR IG som beskriver hur Ineras RIVTA-tjänstekontrakt mappas till FHIR för
   att informationsförsörja NPÖ och 1177 Journal.
 status: draft
-version: 0.12.0
+version: 0.13.0
 fhirVersion: 4.0.1
 copyrightYear: 2024+
 releaseLabel: ci-build
@@ -20,8 +20,17 @@ dependencies:
   # EURIDICE – EU Health Data API (IHE Europe/HL7 Europe). IG:n utlovar att vara en giltig profilering av denna.
   hl7.fhir.eu.health-data-api: 1.0.0-ballot
   # HL7 Europe Core – EURIDICE anger att datamodeller för resursåtkomst ärver från EU Core.
-  # Samma version som health-data-api 1.0.0-ballot beror på.
-  hl7.fhir.eu.base: 2.0.0-ballot
+  # health-data-api 1.0.0-ballot beror på 2.0.0-ballot, men 2.0.1 är den senaste publicerade 2.0-versionen.
+  # HL7 Europe Laboratory Report 2.1.0 kräver 2.0.1. Se version-history.md (0.13.0).
+  hl7.fhir.eu.base: 2.0.1
+  # HL7 Europe Laboratory Report – innehålls-IG för provsvar (Medical Test Results) i EURIDICE:s
+  # dokumentspår. Grund för lab-dokumentet (Bundle, Composition, DiagnosticReport, Observation).
+  hl7.fhir.eu.laboratory: 2.1.0
+  # R5-extensions i R4 (t.ex. DiagnosticReport.composition, som EU Lab kräver). Samma version som EU Lab beror på.
+  hl7.fhir.uv.xver-r5.r4: 0.1.0
+  # IHE MHD – EURIDICE:s DocumentReference-profil (EehrxfMhdDocumentReference) ärver MHD Minimal.
+  # Samma serie (4.2.x) som health-data-api 1.0.0-ballot beror på.
+  ihe.iti.mhd: 4.2.5
   # FHIR-extensions (t.ex. condition-related, flag-detail).
   hl7.fhir.uv.extensions.r4: 5.3.0
   # IHE Basic Audit Log Patterns – grund för loggprofilerna (auditloggning).

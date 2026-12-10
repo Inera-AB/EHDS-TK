@@ -4,6 +4,7 @@ Sidan beskriver ändringarna mellan publicerade versioner av denna Implementatio
 
 | Version | Datum | Status | Beskrivning |
 |---------|-------|--------|-------------|
+| 0.13.0 | 2026-12-09 | Draft | Provsvar (GetLaboratoryOrderOutcome) följer EURIDICE:s dokumentspår: ett dokument enligt HL7 Europe Laboratory Report per svar, som söks och hämtas med MHD. DiagnosticReport och Observation finns kvar som sökbara resurser. |
 | 0.12.0 | 2026-11-18 | Draft | HD/BY och pad-pad/fun-fun ligger i samma `category` som FHIR:s standardkod, så att valideringen inte varnar, och klinisk status antas inte längre vara `active` för diagnoser och funktionstillstånd när slutdatum saknas. |
 | 0.11.0 | 2026-11-18 | Draft | Provenance följer FHIR:s referensmodell: `agent[author].who` är den ansvariga personen och vårdenheten (accountableCareUnit) ligger i `agent[author].onBehalfOf`, i alla tjänstekontrakt och versioner. |
 | 0.10.0 | 2026-11-18 | Draft | ICD-10-SE anges med url:en i Ineras terminologitjänst i stället för `https://www.icd10.se/`, `Condition.category` använder FHIR:s kodverk `condition-category` för diagnoser och funktionstillstånd, kronisk diagnos anges med SNOMED CT i `Condition.stage`, och alla kliniska profiler visar `NOPAT` i `meta.security`. |
@@ -23,6 +24,24 @@ Sidan beskriver ändringarna mellan publicerade versioner av denna Implementatio
 ---
 
 ### Ändringslogg
+
+#### 0.13.0 — 2026-12-09 (Draft)
+
+**Provsvar som dokument (LAB-005)**
+
+- EURIDICE placerar Medical Test Results i dokumentspåret (Document Exchange, IHE MHD) med HL7 Europe Laboratory Report (EU Lab) som innehålls-IG. I EU Lab måste DiagnosticReport peka på en Composition. Ett provsvar är därför nu ett dokument, och samma DiagnosticReport och Observation kan dessutom hämtas som resurser. Se [Dokumentspåret](mapping-getlaboratoryorderoutcome.html#dokumentsparet).
+- Nya profiler: [SEEHDSBundleLab](StructureDefinition-SEEHDSBundleLab.html) (Bundle-eu-lab), [SEEHDSCompositionLab](StructureDefinition-SEEHDSCompositionLab.html) (Composition-eu-lab) och [SEEHDSDocumentReferenceLab](StructureDefinition-SEEHDSDocumentReferenceLab.html) (EURIDICE:s EehrxfMhdDocumentReference).
+- [SEEHDSDiagnosticReportLab](StructureDefinition-SEEHDSDiagnosticReportLab.html) ärver nu DiagnosticReport-eu-lab och [SEEHDSObservationLab](StructureDefinition-SEEHDSObservationLab.html) ärver Observation-resultslab-eu-lab. DiagnosticReport pekar alltid på dokumentets Composition och har LOINC `11502-2` i `code`. Observation kräver `performer`, och saknas utföraren anges laboratoriets enhet.
+- Ny [SEEHDSDocumentAccessProvider](CapabilityStatement-SEEHDSDocumentAccessProvider.html) enligt EURIDICE:s Document Access Provider (ITI-67 och ITI-68). [SEEHDSResourceAccessProvider](CapabilityStatement-SEEHDSResourceAccessProvider.html) har fått Specimen och SEEHDSCompositionLab, och `instantiates` pekar nu på EURIDICE:s rätta url (`EEHRxF-ResourceAccessProvider`).
+- Signeringen (`header.signature` och `legalAuthenticator` i 3.1) ligger i `Composition.attester[legalAuthenticator]`. De lokala extensionerna `signatureId` och `signatureTime` på DiagnosticReport, som nämndes i mappningen men aldrig definierades, behövs inte. `signature.byRole` blir `PractitionerRole.code` (LAB-004 stängd).
+- PDL-skiktet ligger i dokumentets metadata: vårdgivaren i `DocumentReference.custodian`, `NOPAT` i `meta.security` och vårdenheten i Provenance, som pekar på DocumentReference och inte ligger i dokumentet.
+- Nya exempel: [SEEHDSBundleLabExample](Bundle-SEEHDSBundleLabExample.html), [SEEHDSDocumentReferenceLabExample](DocumentReference-SEEHDSDocumentReferenceLabExample.html) och [SEEHDSProvenanceLabExample](Provenance-SEEHDSProvenanceLabExample.html).
+
+**Beroenden**
+
+- Nya: `hl7.fhir.eu.laboratory` 2.1.0, `ihe.iti.mhd` 4.2.5 och `hl7.fhir.uv.xver-r5.r4` 0.1.0.
+- `hl7.fhir.eu.base` 2.0.0-ballot → 2.0.1, eftersom EU Lab 2.1.0 kräver 2.0.1. `hl7.fhir.eu.health-data-api` 1.0.0-ballot beror fortfarande på 2.0.0-ballot. I 2.0.1 heter Flag-profilen `flag-patient-eu-core`, och [SEEHDSFlag](StructureDefinition-SEEHDSFlag.html) ärver den.
+- `DocumentReference.content.format` är inte fast i SEEHDSDocumentReferenceLab. FHIR-validatorn underkänner i dag EURIDICE:s format-kod för EU Lab mot IHE:s formatcode-värdemängd, också i EURIDICE:s eget exempel.
 
 #### 0.12.0 — 2026-11-18 (Draft)
 

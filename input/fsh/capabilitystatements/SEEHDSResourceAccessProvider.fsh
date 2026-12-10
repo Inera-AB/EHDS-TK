@@ -6,6 +6,10 @@ Description: """
   Krav på ett FHIR-API som tillhandahåller data från RIVTA-tjänstekontrakten enligt denna IG.
   Bygger på EURIDICE (EU Health Data API) Resource Access Provider och anger vilka profiler i
   denna IG som resurserna ska följa.
+
+  Provsvar (GetLaboratoryOrderOutcome) är i EURIDICE i första hand dokument, se
+  SEEHDSDocumentAccessProvider. DiagnosticReport, Observation och Specimen för provsvar
+  finns här som komplement, så att enskilda analyser kan sökas.
 """
 * name = "SEEHDSResourceAccessProvider"
 * status = #draft
@@ -13,7 +17,7 @@ Description: """
 * date = "2026-10-05"
 * publisher = "Inera AB"
 * kind = #requirements
-* instantiates = "http://hl7.eu/fhir/health-data-api/CapabilityStatement/resource-access-provider-eu-api"
+* instantiates = "http://hl7.eu/fhir/health-data-api/CapabilityStatement/EEHRxF-ResourceAccessProvider"
 * fhirVersion = #4.0.1
 * format[+] = #json
 * format[+] = #xml
@@ -46,6 +50,9 @@ Description: """
 * rest[=].resource[=].supportedProfile[+] = Canonical(SEEHDSDocumentReference)
 * rest[=].resource[+].type = #Composition
 * rest[=].resource[=].supportedProfile[+] = Canonical(SEEHDSCompositionCareDocumentation)
+* rest[=].resource[=].supportedProfile[+] = Canonical(SEEHDSCompositionLab)
+* rest[=].resource[+].type = #Specimen
+* rest[=].resource[=].supportedProfile[+] = Canonical($SpecimenEuLab)
 * rest[=].resource[+].type = #CarePlan
 * rest[=].resource[=].supportedProfile[+] = Canonical(SEEHDSCarePlan)
 * rest[=].resource[+].type = #ImagingStudy

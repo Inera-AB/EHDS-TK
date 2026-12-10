@@ -22,7 +22,7 @@ Description: """
 """
 
 // ─── AllergyIntolerance-länk (standard R4-extension; R5: supportingInfo) ─────
-// flag-detail ärvs från EU Core (flag-eu-core) som flagDetailExt
+// flag-detail ärvs från EU Core (flag-patient-eu-core) som flagDetailExt
 // PDL-001: approvedForPatient = false → meta.security v3-ActCode#NOPAT
 * insert PdlNoPat
 

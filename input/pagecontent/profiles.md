@@ -2,7 +2,7 @@ Denna sida listar alla FHIR-profiler definierade i denna IG, grupperade per FHIR
 
 Profilerna ärver HL7 Europe Core där en EU Core-profil finns, annars FHIR-basresursen, så att de är en giltig profilering av EURIDICE. De heter `SEEHDS…` med `Id` lika med namnet, enligt de svenska basprofilernas konvention. Se [Vad IG:n utlovar](index.html#loften).
 
-Kraven på API:et anges i [SEEHDSResourceAccessProvider](CapabilityStatement-SEEHDSResourceAccessProvider.html), som utgår från EURIDICE:s Resource Access Provider.
+Kraven på API:et anges i [SEEHDSResourceAccessProvider](CapabilityStatement-SEEHDSResourceAccessProvider.html), som utgår från EURIDICE:s Resource Access Provider, och för dokument i [SEEHDSDocumentAccessProvider](CapabilityStatement-SEEHDSDocumentAccessProvider.html), som utgår från EURIDICE:s Document Access Provider (MHD).
 
 ---
 
@@ -23,7 +23,7 @@ Kraven på API:et anges i [SEEHDSResourceAccessProvider](CapabilityStatement-SEE
 |---|---|---|
 | [SEEHDSConditionDiagnosis](StructureDefinition-SEEHDSConditionDiagnosis.html) | EU Core Condition (condition-eu-core) | GetDiagnosis |
 | [SEEHDSAllergyIntolerance](StructureDefinition-SEEHDSAllergyIntolerance.html) | EU Core AllergyIntolerance (allergyIntolerance-eu-core) | GetAlertInformation (allergi/överkänslighet) |
-| [SEEHDSFlag](StructureDefinition-SEEHDSFlag.html) | EU Core Flag (flag-eu-core) | GetAlertInformation (varning) |
+| [SEEHDSFlag](StructureDefinition-SEEHDSFlag.html) | EU Core Flag: Patient (flag-patient-eu-core) | GetAlertInformation (varning) |
 | [SEEHDSMedicationStatement](StructureDefinition-SEEHDSMedicationStatement.html) | EU Core MedicationStatement (medicationStatement-eu-core) | GetMedicationHistory |
 | [SEEHDSImmunization](StructureDefinition-SEEHDSImmunization.html) | EU Core Immunization (immunization-eu-core) | GetVaccinationHistory |
 | [SEEHDSConditionFunctional](StructureDefinition-SEEHDSConditionFunctional.html) | EU Core Condition (condition-eu-core) | GetFunctionalStatus |
@@ -39,8 +39,13 @@ Kraven på API:et anges i [SEEHDSResourceAccessProvider](CapabilityStatement-SEE
 
 | Profil | Basresurs | Tjänstekontrakt |
 |---|---|---|
-| [SEEHDSDiagnosticReportLab](StructureDefinition-SEEHDSDiagnosticReportLab.html) | EU Core DiagnosticReport (diagnosticReport-eu-core) | GetLaboratoryOrderOutcome |
-| [SEEHDSObservationLab](StructureDefinition-SEEHDSObservationLab.html) | EU Core MedicalTestResult (medicalTestResult-eu-core) | GetLaboratoryOrderOutcome |
+| [SEEHDSBundleLab](StructureDefinition-SEEHDSBundleLab.html) | EU Lab Bundle (Bundle-eu-lab) | GetLaboratoryOrderOutcome – provsvaret som dokument |
+| [SEEHDSCompositionLab](StructureDefinition-SEEHDSCompositionLab.html) | EU Lab Composition (Composition-eu-lab) | GetLaboratoryOrderOutcome – dokumentets Composition, med signeringen i `attester` |
+| [SEEHDSDiagnosticReportLab](StructureDefinition-SEEHDSDiagnosticReportLab.html) | EU Lab DiagnosticReport (DiagnosticReport-eu-lab) | GetLaboratoryOrderOutcome |
+| [SEEHDSObservationLab](StructureDefinition-SEEHDSObservationLab.html) | EU Lab Observation (Observation-resultslab-eu-lab) | GetLaboratoryOrderOutcome |
+| [SEEHDSDocumentReferenceLab](StructureDefinition-SEEHDSDocumentReferenceLab.html) | EURIDICE EehrxfMhdDocumentReference (IHE MHD Minimal) | GetLaboratoryOrderOutcome – dokumentets metadata (MHD ITI-67) |
+
+Provsvar följer EURIDICE:s dokumentspår, se [Dokumentspåret](mapping-getlaboratoryorderoutcome.html#dokumentsparet).
 
 ---
 
